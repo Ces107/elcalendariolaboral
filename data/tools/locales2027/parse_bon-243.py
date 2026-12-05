@@ -77,7 +77,7 @@ def nth(wd, n, month):
 
 
 def last(wd, month):
-    d = dt.date(2027, month + 1, 1) - dt.timedelta(days=1)
+    d = (dt.date(2027, month + 1, 1) if month < 12 else dt.date(2028, 1, 1)) - dt.timedelta(days=1)
     return d - dt.timedelta(days=(d.weekday() - wd) % 7)
 
 
