@@ -3654,10 +3654,25 @@
    "province": "Madrid",
    "region": "madrid",
    "capital": false,
-   "status": "unpublished",
-   "holidays": null,
-   "source": null,
-   "note": "The official agenda of the ordinary Pleno of 15-10-2026 (item 14, 'propuesta para establecer los festivos locales de 2027') is published, but the agenda gives no dates, and the acta or certificate is not out yet (the 2026 certificate was posted on transparencia.ssreyes.org). Press pointers: PressNorte (16-10-2026) and Diario de Sanse (16-10-2026) report the Pleno approved 20 January (San Sebastián Mártir, a Wednesday) and 28 August (Cristo de los Remedios, a Saturday)."
+   "status": "ayuntamiento",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": "San Sebastián Mártir",
+     "text": "Establecer para el año 2027, las dos fiestas locales: El miércoles 20 de enero de 2027: Festividad de San Sebastián Mártir. El sábado 28 de agosto de 2027: Festividad del Santísimo Cristo de los Remedios."
+    },
+    {
+     "date": "2027-08-28",
+     "name": "Santísimo Cristo de los Remedios",
+     "text": "Establecer para el año 2027, las dos fiestas locales: El miércoles 20 de enero de 2027: Festividad de San Sebastián Mártir. El sábado 28 de agosto de 2027: Festividad del Santísimo Cristo de los Remedios."
+    }
+   ],
+   "source": {
+    "title": "Ayuntamiento de San Sebastián de los Reyes, acta del Pleno ordinario de 15 de octubre de 2026 (Acta PLE 2026/13, firmada 23-11-2026), punto 14 'Propuesta para establecer los festivos locales de 2027', aprobada 25-0 (portal de transparencia)",
+    "url": "https://transparencia.ssreyes.org/documents/1678104/4964822/Acta+PLE-15_10_2026-11+%281%29.pdf/9a444cf5-0612-dc40-6c70-8af35185ffa0",
+    "checked": "2026-11-27"
+   },
+   "note": "Signed minutes of the ordinary Pleno of 15-10-2026, item 14, approved 25-0; sent to the Dirección General de Trabajo for the BOCM resolution (not yet published, checked 2026-11-27). 28 August 2027 is a Saturday."
   },
   {
    "slug": "pozuelo-de-alarcon",

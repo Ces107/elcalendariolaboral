@@ -1,6 +1,6 @@
 {
  "year": 2027,
- "updated": "2026-11-27",
+ "updated": "2026-12-05",
  "about": "Fiestas locales de 2027 por municipio (clave: código INE de 5 cifras). Solo publicadas oficialmente: boletín (BOP/autonómico) o acuerdo del ayuntamiento publicado por el propio ayuntamiento. 'name' es null cuando la publicación da solo la fecha. 'localities' recoge días que solo rigen en una parte del municipio. Los municipios sin publicación oficial no aparecen.",
  "status_values": {
   "boletin": "publicado en boletín oficial",
@@ -51,6 +51,11 @@
    "title": "Acuerdo del Consejo de Gobierno, de fecha 24 de septiembre de 2026, relativo aprobación del Calendario Laboral para el año 2027 (BOME Extraordinario nº 43, 30-09-2026, BOME-AX-2026-108)",
    "url": "https://bomemelilla.es/bome/descargar/BOME-AX-2026-108.pdf",
    "published": "2026-09-30"
+  },
+  "bon-243": {
+   "title": "Resolución 584/2026, de 19 de noviembre, del director general de Economía Social y Trabajo, por la que se determinan las fiestas locales para el año 2027 en el ámbito de la Comunidad Foral de Navarra (BON núm. 243, 04-12-2026); 3 de diciembre común a toda Navarra por la Resolución 232/2026, de 13 de mayo (BON núm. 103, 28-05-2026)",
+   "url": "https://bon.navarra.es/es/anuncio/-/texto/2026/243/20",
+   "published": "2026-12-04"
   },
   "bop-albacete-137": {
    "title": "Resolución de la Delegación Provincial de la Consejería de Economía, Empresas y Empleo en Albacete acordando el calendario de fiestas laborales locales para el año 2027 en la provincia de Albacete (BOP Albacete núm. 137, 25-11-2026, anuncio 32.620)",
@@ -67185,6 +67190,6662 @@
    "status": "boletin",
    "source": "borm-171",
    "note": "The resolution gives dates only, without festivity names."
+  },
+  "31001": {
+   "name": "Abáigar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31002": {
+   "name": "Abárzuza/Abartzuza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31003": {
+   "name": "Abaurregaina/Abaurrea Alta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31004": {
+   "name": "Abaurrepea/Abaurrea Baja",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31005": {
+   "name": "Aberin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31006": {
+   "name": "Ablitas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31007": {
+   "name": "Adiós",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31008": {
+   "name": "Aguilar de Codés",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-10",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31009": {
+   "name": "Aibar/Oibar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-06",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31010": {
+   "name": "Altsasu/Alsasua",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31011": {
+   "name": "Allín/Allin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Aramendía",
+     "holidays": [
+      {
+       "date": "2027-09-18",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Tercer sábado de septiembre'."
+    },
+    {
+     "name": "Arbeiza",
+     "holidays": [
+      {
+       "date": "2027-08-21",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Tercer sábado de agosto'."
+    },
+    {
+     "name": "Echávarri",
+     "holidays": [
+      {
+       "date": "2027-08-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Galdeano",
+     "holidays": [
+      {
+       "date": "2027-07-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Larrión",
+     "holidays": [
+      {
+       "date": "2027-08-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Muneta",
+     "holidays": [
+      {
+       "date": "2027-09-11",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Segundo sábado de septiembre'."
+    },
+    {
+     "name": "Zubielqui",
+     "holidays": [
+      {
+       "date": "2027-08-18",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31012": {
+   "name": "Allo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31013": {
+   "name": "Améscoa Baja",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Ecala",
+     "holidays": [
+      {
+       "date": "2027-09-24",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Último viernes de septiembre'."
+    }
+   ]
+  },
+  "31014": {
+   "name": "Ancín/Antzin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-10-13",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Mendilibarri",
+     "holidays": [
+      {
+       "date": "2027-11-30",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31015": {
+   "name": "Andosilla",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31016": {
+   "name": "Ansoáin/Antsoain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-17",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Viernes anterior al tercer domingo de septiembre'."
+  },
+  "31017": {
+   "name": "Anue",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Egozkue",
+     "holidays": [
+      {
+       "date": "2027-10-04",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Etsain",
+     "holidays": [
+      {
+       "date": "2027-08-07",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Primer sábado de agosto'."
+    },
+    {
+     "name": "Leazkue",
+     "holidays": [
+      {
+       "date": "2027-08-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Olagüe",
+     "holidays": [
+      {
+       "date": "2027-06-25",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31018": {
+   "name": "Añorbe",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31019": {
+   "name": "Aoiz/Agoitz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31020": {
+   "name": "Araitz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Gaintza",
+     "holidays": [
+      {
+       "date": "2027-11-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Intza",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31021": {
+   "name": "Aranarache/Aranaratxe",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31022": {
+   "name": "Arantza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The municipality's own day is printed as 'Viernes de carnaval' and is not converted to a date."
+  },
+  "31023": {
+   "name": "Aranguren",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-25",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Laquidain",
+     "holidays": [
+      {
+       "date": "2027-06-25",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31024": {
+   "name": "Arano",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31025": {
+   "name": "Arakil",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Ekai",
+     "holidays": [
+      {
+       "date": "2027-10-04",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Errotz",
+     "holidays": [
+      {
+       "date": "2027-05-12",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Etxarren",
+     "holidays": [
+      {
+       "date": "2027-01-26",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Etxeberri",
+     "holidays": [
+      {
+       "date": "2027-09-13",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Izurdiaga",
+     "holidays": [
+      {
+       "date": "2027-08-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Urritzola",
+     "holidays": [
+      {
+       "date": "2027-07-05",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31026": {
+   "name": "Aras",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31027": {
+   "name": "Arbizu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31028": {
+   "name": "Arce/Artzi",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Imizcoz",
+     "holidays": [
+      {
+       "date": "2027-10-04",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Nagore",
+     "holidays": [
+      {
+       "date": "2027-01-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Saragüeta",
+     "holidays": [
+      {
+       "date": "2027-08-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Urdiroz",
+     "holidays": [
+      {
+       "date": "2027-12-01",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Uriz",
+     "holidays": [
+      {
+       "date": "2027-12-01",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31029": {
+   "name": "Los Arcos",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31030": {
+   "name": "Arellano",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-03-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31031": {
+   "name": "Areso",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31032": {
+   "name": "Arguedas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31033": {
+   "name": "Aria",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31034": {
+   "name": "Aribe",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-09",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31035": {
+   "name": "Armañanzas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31036": {
+   "name": "Arróniz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31037": {
+   "name": "Arruazu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31038": {
+   "name": "Artajona",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31039": {
+   "name": "Artazu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31040": {
+   "name": "Atetz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Beunza",
+     "holidays": [
+      {
+       "date": "2027-06-21",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ciganda",
+     "holidays": [
+      {
+       "date": "2027-09-06",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Eguaras",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Erice",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31041": {
+   "name": "Ayegui/Aiegi",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31042": {
+   "name": "Azagra",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31043": {
+   "name": "Azuelo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-04-23",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31044": {
+   "name": "Bakaiku",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31045": {
+   "name": "Barásoain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31046": {
+   "name": "Barbarin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31047": {
+   "name": "Bargota",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31048": {
+   "name": "Barillas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-05",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31049": {
+   "name": "Basaburua",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Igoa",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Itsaso",
+     "holidays": [
+      {
+       "date": "2027-09-14",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Jauntsarats",
+     "holidays": [
+      {
+       "date": "2027-08-16",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Orokieta",
+     "holidays": [
+      {
+       "date": "2027-08-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Udabe",
+     "holidays": [
+      {
+       "date": "2027-10-07",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31050": {
+   "name": "Baztan",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-10-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31051": {
+   "name": "Beire",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-25",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31052": {
+   "name": "Belascoáin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31053": {
+   "name": "Berbinzana",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31054": {
+   "name": "Bertizarana",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Legasa",
+     "holidays": [
+      {
+       "date": "2027-08-28",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Narbarte",
+     "holidays": [
+      {
+       "date": "2027-08-23",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Oieregi",
+     "holidays": [
+      {
+       "date": "2027-06-24",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31055": {
+   "name": "Betelu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31056": {
+   "name": "Biurrun-Olcoz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Biurrun",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Olcoz",
+     "holidays": [
+      {
+       "date": "2027-09-29",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31057": {
+   "name": "Buñuel",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31058": {
+   "name": "Auritz/Burguete",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-07",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31059": {
+   "name": "Burgui/Burgi",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Lunes de Pentecostés'."
+  },
+  "31060": {
+   "name": "Burlada/Burlata",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31061": {
+   "name": "El Busto",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31062": {
+   "name": "Cabanillas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31063": {
+   "name": "Cabredo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31064": {
+   "name": "Cadreita",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31065": {
+   "name": "Caparroso",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-04-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31066": {
+   "name": "Cárcar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31067": {
+   "name": "Carcastillo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-09",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31068": {
+   "name": "Cascante",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-25",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31069": {
+   "name": "Cáseda",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-05",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31070": {
+   "name": "Castejón",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-28",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31071": {
+   "name": "Castillonuevo/Gazteluberri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-12",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31072": {
+   "name": "Cintruénigo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31073": {
+   "name": "Ziordia",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31074": {
+   "name": "Cirauqui/Zirauki",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31075": {
+   "name": "Ciriza/Ziritza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31076": {
+   "name": "Cizur",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Larraya",
+     "holidays": [
+      {
+       "date": "2027-11-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Sagüés",
+     "holidays": [
+      {
+       "date": "2027-09-29",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31077": {
+   "name": "Corella",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31078": {
+   "name": "Cortes",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31079": {
+   "name": "Desojo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31080": {
+   "name": "Dicastillo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31081": {
+   "name": "Donamaria",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31082": {
+   "name": "Etxalar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-09",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Martes de carnaval'."
+  },
+  "31083": {
+   "name": "Echarri/Etxarri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31084": {
+   "name": "Etxarri Aranatz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-14",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31085": {
+   "name": "Etxauri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-10",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31086": {
+   "name": "Valle de Egüés/Eguesibar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Ardanaz",
+     "holidays": [
+      {
+       "date": "2027-01-22",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Azpa",
+     "holidays": [
+      {
+       "date": "2027-11-12",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Elcano",
+     "holidays": [
+      {
+       "date": "2027-10-08",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Elía",
+     "holidays": [
+      {
+       "date": "2027-08-19",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Eransus",
+     "holidays": [
+      {
+       "date": "2027-05-06",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Festividad de la Ascensión'."
+    },
+    {
+     "name": "Ibiricu",
+     "holidays": [
+      {
+       "date": "2027-06-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Olaz",
+     "holidays": [
+      {
+       "date": "2027-06-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Sagüés",
+     "holidays": [
+      {
+       "date": "2027-04-19",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31087": {
+   "name": "Elgorriaga",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31088": {
+   "name": "Valle de Elorz/Elortzibar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Guerendiáin",
+     "holidays": [
+      {
+       "date": "2027-06-24",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Imarcoain",
+     "holidays": [
+      {
+       "date": "2027-11-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Noáin",
+     "holidays": [
+      {
+       "date": "2027-09-29",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31089": {
+   "name": "Enériz/Eneritz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31090": {
+   "name": "Eratsun",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-13",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31091": {
+   "name": "Ergoiena",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Lizarraga",
+     "holidays": [
+      {
+       "date": "2027-11-23",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Unanu",
+     "holidays": [
+      {
+       "date": "2027-06-29",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31092": {
+   "name": "Erro",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-07",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Esnotz",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31093": {
+   "name": "Ezcároz/Ezkaroze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31094": {
+   "name": "Eslava",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31095": {
+   "name": "Esparza de Salazar/Espartza Zaraitzu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31096": {
+   "name": "Espronceda",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31097": {
+   "name": "Estella-Lizarra",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-25",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31098": {
+   "name": "Esteribar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Akerreta",
+     "holidays": [
+      {
+       "date": "2027-09-13",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Errea",
+     "holidays": [
+      {
+       "date": "2027-10-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ezkirotz",
+     "holidays": [
+      {
+       "date": "2027-09-20",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Gendulain",
+     "holidays": [
+      {
+       "date": "2027-10-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ilarratz",
+     "holidays": [
+      {
+       "date": "2027-01-20",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Inbuluzketa",
+     "holidays": [
+      {
+       "date": "2027-11-12",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iragi",
+     "holidays": [
+      {
+       "date": "2027-09-17",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Irotz",
+     "holidays": [
+      {
+       "date": "2027-06-02",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Irure",
+     "holidays": [
+      {
+       "date": "2027-09-10",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Saigots",
+     "holidays": [
+      {
+       "date": "2027-05-31",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Sarasibar",
+     "holidays": [
+      {
+       "date": "2027-12-24",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31099": {
+   "name": "Etayo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31100": {
+   "name": "Eulate",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-25",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31101": {
+   "name": "Ezcabarte",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Arre",
+     "holidays": [
+      {
+       "date": "2027-11-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Azoz",
+     "holidays": [
+      {
+       "date": "2027-08-10",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Garrués",
+     "holidays": [
+      {
+       "date": "2027-12-09",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Makirriain",
+     "holidays": [
+      {
+       "date": "2027-11-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Oricáin",
+     "holidays": [
+      {
+       "date": "2027-07-26",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Orrio",
+     "holidays": [
+      {
+       "date": "2027-06-24",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Osa",
+     "holidays": [
+      {
+       "date": "2027-10-04",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31102": {
+   "name": "Ezkurra",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-01",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31103": {
+   "name": "Ezprogui",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31104": {
+   "name": "Falces",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-09",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31105": {
+   "name": "Fitero",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-03-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31106": {
+   "name": "Fontellas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-04",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31107": {
+   "name": "Funes",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31108": {
+   "name": "Fustiñana",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-06",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31109": {
+   "name": "Galar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Esparza",
+     "holidays": [
+      {
+       "date": "2027-09-16",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Esquiroz",
+     "holidays": [
+      {
+       "date": "2027-08-19",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Olaz Subiza",
+     "holidays": [
+      {
+       "date": "2027-09-09",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31110": {
+   "name": "Gallipienzo/Galipentzu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31111": {
+   "name": "Gallués/Galoze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Izal",
+     "holidays": [
+      {
+       "date": "2027-01-23",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Uscarrés",
+     "holidays": [
+      {
+       "date": "2027-01-22",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31112": {
+   "name": "Garaioa",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31113": {
+   "name": "Garde",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31114": {
+   "name": "Garínoain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31115": {
+   "name": "Garralda",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31116": {
+   "name": "Genevilla",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-10-21",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31117": {
+   "name": "Goizueta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-09",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Martes de carnaval'."
+  },
+  "31118": {
+   "name": "Val de Goñi/Goñerri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-07",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Munárriz",
+     "holidays": [
+      {
+       "date": "2027-12-13",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31119": {
+   "name": "Güesa/Gorza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Igal",
+     "holidays": [
+      {
+       "date": "2027-01-22",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31120": {
+   "name": "Guesálaz/Gesalatz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Estenoz",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Irujo",
+     "holidays": [
+      {
+       "date": "2027-11-22",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Irurre",
+     "holidays": [
+      {
+       "date": "2027-08-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iturgoyen",
+     "holidays": [
+      {
+       "date": "2027-12-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Izurzu",
+     "holidays": [
+      {
+       "date": "2027-12-02",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Muzqui",
+     "holidays": [
+      {
+       "date": "2027-01-25",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Vidaurre",
+     "holidays": [
+      {
+       "date": "2027-07-28",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31121": {
+   "name": "Guirguillano",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Echarren",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31122": {
+   "name": "Huarte/Uharte",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Tercer lunes de septiembre'."
+  },
+  "31123": {
+   "name": "Uharte Arakil",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31124": {
+   "name": "Ibargoiti",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Izco",
+     "holidays": [
+      {
+       "date": "2027-10-04",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Sengáriz",
+     "holidays": [
+      {
+       "date": "2027-10-04",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31125": {
+   "name": "Igúzquiza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-28",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Labeaga",
+     "holidays": [
+      {
+       "date": "2027-06-29",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31126": {
+   "name": "Imotz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Eraso",
+     "holidays": [
+      {
+       "date": "2027-08-25",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Latasa",
+     "holidays": [
+      {
+       "date": "2027-09-03",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31127": {
+   "name": "Irañeta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31128": {
+   "name": "Isaba/Izaba",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31129": {
+   "name": "Ituren",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Lunes de carnaval'."
+  },
+  "31130": {
+   "name": "Iturmendi",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31131": {
+   "name": "Iza/Itza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31132": {
+   "name": "Izagaondoa",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Ardanaz",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Guerguitiáin",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iriso",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lizarraga",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Reta",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zuazu",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31133": {
+   "name": "Izalzu/Itzaltzu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31134": {
+   "name": "Jaurrieta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-21",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31135": {
+   "name": "Javier",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-29",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31136": {
+   "name": "Juslapeña/Txulapain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-07",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Garciriáin",
+     "holidays": [
+      {
+       "date": "2027-07-01",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Navaz",
+     "holidays": [
+      {
+       "date": "2027-09-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Nuin",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Unzu",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Usi",
+     "holidays": [
+      {
+       "date": "2027-09-27",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31137": {
+   "name": "Beintza-Labaien",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Labaien",
+     "holidays": [
+      {
+       "date": "2027-08-02",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31138": {
+   "name": "Lakuntza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31139": {
+   "name": "Lana",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Gastiáin",
+     "holidays": [
+      {
+       "date": "2027-07-19",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Narcue",
+     "holidays": [
+      {
+       "date": "2027-11-17",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ulibarri",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31140": {
+   "name": "Lantz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31141": {
+   "name": "Lapoblación",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31142": {
+   "name": "Larraga",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31143": {
+   "name": "Larraona",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-19",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31144": {
+   "name": "Larraun",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Errazkin",
+     "holidays": [
+      {
+       "date": "2027-08-06",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Etxarri",
+     "holidays": [
+      {
+       "date": "2027-09-14",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Gorriti",
+     "holidays": [
+      {
+       "date": "2027-08-24",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iribas",
+     "holidays": [
+      {
+       "date": "2027-08-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Madotz",
+     "holidays": [
+      {
+       "date": "2027-06-24",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Mugiro",
+     "holidays": [
+      {
+       "date": "2027-06-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Oderitz",
+     "holidays": [
+      {
+       "date": "2027-08-10",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31145": {
+   "name": "Lazagurría",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31146": {
+   "name": "Leache/Leatxe",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31147": {
+   "name": "Legarda",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31148": {
+   "name": "Legaria",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31149": {
+   "name": "Leitza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-25",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31150": {
+   "name": "Leoz/Leotz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Lunes siguiente al primer domingo de mayo'.",
+   "localities": [
+    {
+     "name": "Bézquiz",
+     "holidays": [
+      {
+       "date": "2027-05-03",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Lunes siguiente al primer domingo de mayo'."
+    },
+    {
+     "name": "Iracheta",
+     "holidays": [
+      {
+       "date": "2027-05-03",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Lunes siguiente al primer domingo de mayo'."
+    },
+    {
+     "name": "Maquirriain",
+     "holidays": [
+      {
+       "date": "2027-05-03",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Lunes siguiente al primer domingo de mayo'."
+    },
+    {
+     "name": "Sánsoain",
+     "holidays": [
+      {
+       "date": "2027-05-04",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31151": {
+   "name": "Lerga",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31152": {
+   "name": "Lerín",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-07",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31153": {
+   "name": "Lesaka",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-07",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31154": {
+   "name": "Lezaun",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31155": {
+   "name": "Liédena",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31156": {
+   "name": "Lizoain-Arriasgoiti/Lizoainibar-Arriasgoiti",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Galdúroz",
+     "holidays": [
+      {
+       "date": "2027-05-13",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iloz",
+     "holidays": [
+      {
+       "date": "2027-01-19",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Janariz",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Mendioroz",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Oscáriz",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Uroz",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31157": {
+   "name": "Lodosa",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-02",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31158": {
+   "name": "Lónguida/Longida",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Ecay",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Erdozáin",
+     "holidays": [
+      {
+       "date": "2027-08-09",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Itoiz",
+     "holidays": [
+      {
+       "date": "2027-12-13",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Javerri",
+     "holidays": [
+      {
+       "date": "2027-12-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Larrangoz",
+     "holidays": [
+      {
+       "date": "2027-08-26",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Meoz",
+     "holidays": [
+      {
+       "date": "2027-07-05",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Mugueta",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Murillo",
+     "holidays": [
+      {
+       "date": "2027-08-19",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Uli Bajo",
+     "holidays": [
+      {
+       "date": "2027-12-13",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Villaveta",
+     "holidays": [
+      {
+       "date": "2027-12-13",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31159": {
+   "name": "Lumbier",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31160": {
+   "name": "Luquin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31161": {
+   "name": "Mañeru",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31162": {
+   "name": "Marañón",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31163": {
+   "name": "Marcilla",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-05",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31164": {
+   "name": "Mélida",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31165": {
+   "name": "Mendavia",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Lunes de Pentecostés'."
+  },
+  "31166": {
+   "name": "Mendaza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Ubago",
+     "holidays": [
+      {
+       "date": "2027-10-02",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Primer sábado de octubre'."
+    }
+   ]
+  },
+  "31167": {
+   "name": "Mendigorria",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-09",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31168": {
+   "name": "Metauten",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-10",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Ganuza",
+     "holidays": [
+      {
+       "date": "2027-09-18",
+       "name": null
+      }
+     ],
+     "note": "Printed as 'Tercer sábado de septiembre'."
+    },
+    {
+     "name": "Ollobarren",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ollogoyen",
+     "holidays": [
+      {
+       "date": "2027-11-12",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31169": {
+   "name": "Milagro",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31170": {
+   "name": "Mirafuentes",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-13",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31171": {
+   "name": "Miranda de Arga",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-03-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31172": {
+   "name": "Monreal/Elo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31173": {
+   "name": "Monteagudo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31174": {
+   "name": "Morentin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31175": {
+   "name": "Mues",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31176": {
+   "name": "Murchante",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31177": {
+   "name": "Murieta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31178": {
+   "name": "Murillo el Cuende",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-02",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31179": {
+   "name": "Murillo el Fruto",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-10-21",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31180": {
+   "name": "Muruzábal",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31181": {
+   "name": "Navascués/Nabaskoze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-10",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31182": {
+   "name": "Nazar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-13",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31183": {
+   "name": "Obanos",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31184": {
+   "name": "Oco",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-12",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31185": {
+   "name": "Ochagavía/Otsagabia",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31186": {
+   "name": "Odieta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Guenduláin",
+     "holidays": [
+      {
+       "date": "2027-10-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Latasa",
+     "holidays": [
+      {
+       "date": "2027-01-18",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ostiz",
+     "holidays": [
+      {
+       "date": "2027-01-18",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31187": {
+   "name": "Oiz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31188": {
+   "name": "Olaibar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Endériz",
+     "holidays": [
+      {
+       "date": "2027-12-30",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31189": {
+   "name": "Olazti/Olazagutía",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31190": {
+   "name": "Olejua",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31191": {
+   "name": "Olite/Erriberri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31192": {
+   "name": "Olóriz/Oloritz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Echague",
+     "holidays": [
+      {
+       "date": "2027-10-07",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Mendivil",
+     "holidays": [
+      {
+       "date": "2027-09-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Oricin",
+     "holidays": [
+      {
+       "date": "2027-11-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Solchaga",
+     "holidays": [
+      {
+       "date": "2027-08-30",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31193": {
+   "name": "Cendea de Olza/Oltza Zendea",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Arazuri",
+     "holidays": [
+      {
+       "date": "2027-08-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Izcue",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Izu",
+     "holidays": [
+      {
+       "date": "2027-10-07",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lizasoáin",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ororbia",
+     "holidays": [
+      {
+       "date": "2027-01-07",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31194": {
+   "name": "Valle de Ollo/Ollaran",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Anoz",
+     "holidays": [
+      {
+       "date": "2027-09-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ilzarbe",
+     "holidays": [
+      {
+       "date": "2027-09-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Senosiáin",
+     "holidays": [
+      {
+       "date": "2027-09-22",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ulzurrun",
+     "holidays": [
+      {
+       "date": "2027-09-01",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31195": {
+   "name": "Orbaizeta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31196": {
+   "name": "Orbara",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31197": {
+   "name": "Orísoain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31198": {
+   "name": "Oronz/Orontze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-03-12",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31199": {
+   "name": "Oroz-Betelu/Orotz-Betelu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31200": {
+   "name": "Oteiza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31201": {
+   "name": "Pamplona/Iruña",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31202": {
+   "name": "Peralta/Azkoien",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-02-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31203": {
+   "name": "Petilla de Aragón",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-12",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31204": {
+   "name": "Piedramillera",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-15",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31205": {
+   "name": "Pitillas",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31206": {
+   "name": "Puente la Reina/Gares",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31207": {
+   "name": "Pueyo/Puiu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31208": {
+   "name": "Ribaforada",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31209": {
+   "name": "Romanzado/Erromantzatua",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Iso",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Usun",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31210": {
+   "name": "Roncal/Erronkari",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31211": {
+   "name": "Orreaga/Roncesvalles",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31212": {
+   "name": "Sada",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31213": {
+   "name": "Saldías",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-28",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31214": {
+   "name": "Salinas de Oro/Jaitz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31215": {
+   "name": "San Adrián",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31216": {
+   "name": "Sangüesa/Zangoza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31217": {
+   "name": "San Martín de Unx",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31219": {
+   "name": "Sansol",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Segundo día de Pentecostés'."
+  },
+  "31220": {
+   "name": "Santacara",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31221": {
+   "name": "Doneztebe/Santesteban",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31222": {
+   "name": "Sarriés/Sartze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31223": {
+   "name": "Sartaguda",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-09",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31224": {
+   "name": "Sesma",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31225": {
+   "name": "Sorlada",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31226": {
+   "name": "Sunbilla",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31227": {
+   "name": "Tafalla",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31228": {
+   "name": "Tiebas-Muruarte de Reta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Muruarte De Reta",
+     "holidays": [
+      {
+       "date": "2027-09-02",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Tiebas",
+     "holidays": [
+      {
+       "date": "2027-09-16",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31229": {
+   "name": "Tirapu",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31230": {
+   "name": "Torralba del Río",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-29",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31231": {
+   "name": "Torres del Río",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-14",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31232": {
+   "name": "Tudela",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-26",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31233": {
+   "name": "Tulebras",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31234": {
+   "name": "Ucar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31235": {
+   "name": "Ujué/Uxue",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31236": {
+   "name": "Ultzama",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Alkotz",
+     "holidays": [
+      {
+       "date": "2027-12-27",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Eltso",
+     "holidays": [
+      {
+       "date": "2027-08-23",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Eltzaburu",
+     "holidays": [
+      {
+       "date": "2027-09-02",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Gerendiain",
+     "holidays": [
+      {
+       "date": "2027-08-10",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Gorrontz Olano",
+     "holidays": [
+      {
+       "date": "2027-08-17",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ilarregi",
+     "holidays": [
+      {
+       "date": "2027-09-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iraizotz",
+     "holidays": [
+      {
+       "date": "2027-11-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lizaso",
+     "holidays": [
+      {
+       "date": "2027-10-28",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Suarbe",
+     "holidays": [
+      {
+       "date": "2027-10-13",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Urritzolagalain",
+     "holidays": [
+      {
+       "date": "2027-08-16",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zenotz",
+     "holidays": [
+      {
+       "date": "2027-07-26",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31237": {
+   "name": "Unciti",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-04-19",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Cemboráin",
+     "holidays": [
+      {
+       "date": "2027-12-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31238": {
+   "name": "Unzué/Untzue",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-12",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31239": {
+   "name": "Urdazubi/Urdax",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). Own day printed as 'Lunes de Pentecostés'."
+  },
+  "31240": {
+   "name": "Urdiain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-07",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31241": {
+   "name": "Urraul Alto",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Elcoaz",
+     "holidays": [
+      {
+       "date": "2027-12-30",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Eparoz",
+     "holidays": [
+      {
+       "date": "2027-12-07",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Irurozqui",
+     "holidays": [
+      {
+       "date": "2027-09-10",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ongoz",
+     "holidays": [
+      {
+       "date": "2027-12-10",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ozcoidi",
+     "holidays": [
+      {
+       "date": "2027-06-28",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Rípodas",
+     "holidays": [
+      {
+       "date": "2027-02-05",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Tabar",
+     "holidays": [
+      {
+       "date": "2027-09-01",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Zabalza",
+     "holidays": [
+      {
+       "date": "2027-07-05",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31242": {
+   "name": "Urraul Bajo",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Nardués Aldunate",
+     "holidays": [
+      {
+       "date": "2027-12-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Nardués Andurra",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "San Vicente",
+     "holidays": [
+      {
+       "date": "2027-10-11",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Sansoáin",
+     "holidays": [
+      {
+       "date": "2027-10-11",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31243": {
+   "name": "Urroz-Villa",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-06",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31244": {
+   "name": "Urroz",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31245": {
+   "name": "Urzainqui/Urzainki",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31246": {
+   "name": "Uterga",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-05-15",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31247": {
+   "name": "Uztárroz/Uztarroze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-04-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31248": {
+   "name": "Luzaide/Valcarlos",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-23",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31249": {
+   "name": "Valtierra",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-18",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31250": {
+   "name": "Bera",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31251": {
+   "name": "Viana",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-22",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31252": {
+   "name": "Vidángoz/Bidankoze",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31253": {
+   "name": "Bidaurreta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-07",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31254": {
+   "name": "Villafranca",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31255": {
+   "name": "Villamayor de Monjardín",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-20",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31256": {
+   "name": "Hiriberri/Villanueva de Aezkoa",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-05",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31257": {
+   "name": "Villatuerta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-03-08",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31258": {
+   "name": "Villava/Atarrabia",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31259": {
+   "name": "Igantzi",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31260": {
+   "name": "Valle de Yerri/Deierri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026). The resolution lists only villages/concejos of this municipality (see localities), not the municipality as a whole.",
+   "localities": [
+    {
+     "name": "Eraul",
+     "holidays": [
+      {
+       "date": "2027-10-01",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Grocin",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Ibiricu",
+     "holidays": [
+      {
+       "date": "2027-12-29",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Iruñela",
+     "holidays": [
+      {
+       "date": "2027-09-16",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Lorca",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Riezu",
+     "holidays": [
+      {
+       "date": "2027-02-04",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Villanueva",
+     "holidays": [
+      {
+       "date": "2027-05-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31261": {
+   "name": "Yesa",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31262": {
+   "name": "Zabalza/Zabaltza",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-19",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Ubani",
+     "holidays": [
+      {
+       "date": "2027-11-15",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31263": {
+   "name": "Zubieta",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-01-18",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31264": {
+   "name": "Zugarramurdi",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-08-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31265": {
+   "name": "Zúñiga",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-03",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31901": {
+   "name": "Barañáin/Barañain",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31902": {
+   "name": "Berrioplano/Berriobeiti",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-07-07",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026).",
+   "localities": [
+    {
+     "name": "Elcarte",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Loza",
+     "holidays": [
+      {
+       "date": "2027-09-14",
+       "name": null
+      }
+     ]
+    },
+    {
+     "name": "Oteiza",
+     "holidays": [
+      {
+       "date": "2027-06-24",
+       "name": null
+      }
+     ]
+    }
+   ]
+  },
+  "31903": {
+   "name": "Berriozar",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    },
+    {
+     "date": "2027-12-27",
+     "name": null
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31904": {
+   "name": "Irurtzun",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31905": {
+   "name": "Beriáin",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-11",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31906": {
+   "name": "Orkoien",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-09-29",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31907": {
+   "name": "Zizur Mayor/Zizur Nagusia",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-11-30",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
+  },
+  "31908": {
+   "name": "Lekunberri",
+   "province": "Navarra",
+   "region": "navarra",
+   "holidays": [
+    {
+     "date": "2027-06-24",
+     "name": null
+    },
+    {
+     "date": "2027-12-03",
+     "name": "San Francisco Javier, Día de Navarra"
+    }
+   ],
+   "status": "boletin",
+   "source": "bon-243",
+   "note": "3 December (Día de Navarra) is the local holiday common to all Navarra (Resolución 232/2026)."
   },
   "32001": {
    "name": "Allariz",
