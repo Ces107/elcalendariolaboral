@@ -25,7 +25,8 @@ ETSY_IMG = "https://i.etsystatic.com/68758832/r/il/{h}/{n}/il_570xN.{n}_{s}.jpg"
 
 # (category id, label)
 CATS = [("agendas", "Agendas y calendarios"), ("trabajo", "Trabajo y turnos"), ("dinero", "Dinero y presupuesto"),
-        ("casa", "Casa y vida"), ("navidad", "Navidad"), ("negocio", "Para tu negocio"), ("libros-en", "In English")]
+        ("casa", "Casa y vida"), ("camino", "Camino de Santiago"), ("navidad", "Navidad"), ("negocio", "Para tu negocio"),
+        ("libros-en", "In English")]
 
 # Amazon books: (asin, store host, name, category, KDP folder for the cover)
 AMAZON = [
@@ -33,8 +34,12 @@ AMAZON = [
     ("B0HR1RPDCP", "amazon.es", "Cuaderno del profesor 2026-2027", "trabajo", "cuaderno-profesor-2026-27-es"),
     ("B0HR1MPM4P", "amazon.es", "Presupuesto familiar 2027", "dinero", "presupuesto-familiar-2027-es"),
     ("B0HPL4MC2C", "amazon.es", "Diario de hábitos: 52 semanas", "casa", "habit-tracker-journal-es"),
+    ("B0HSNJYHWM", "amazon.es", "Diario del Camino de Santiago 2027", "camino", "camino-santiago-2027-es"),
+    ("B0HTZ3XNZ6", "amazon.es", "Diario del Camino Portugués 2027", "camino", "camino-portugues-2027-es"),
     ("B0HQ96KT81", "amazon.com", "2027 Weekly Planner", "libros-en", "planner-2027-en"),
     ("B0HQ87YW3N", "amazon.com", "Habit Tracker Journal: 52 Weeks", "libros-en", "habit-tracker-journal-en"),
+    ("B0HT2X5S5C", "amazon.com", "Camino de Santiago Journal 2027", "libros-en", "camino-santiago-2027-en"),
+    ("B0HTZ1GZFW", "amazon.com", "Camino Portugués Journal 2027", "libros-en", "camino-portugues-2027-en"),
 ]
 
 # Etsy digital downloads: (listing id, image "hash/number/suffix", name, category, language of the files)
@@ -69,7 +74,17 @@ ETSY = [
     ("4609392921", "6c0a8d/8841525341/pmdm", "Registro de entrenamientos 2027", "casa", "en"),
     ("4609414040", "7c59c5/8793702584/lpq3", "Registro de lecturas 2027", "casa", "en"),
     ("4609385467", "4d01db/8793651528/bbij", "Objetivos de Año Nuevo 2027", "casa", "en"),
-    ("4615544656", "ff3073/8843831862/kctz", "Planificador del Camino de Santiago", "casa", "en"),
+    ("4623718742", "d50897/8911517198/1vf5", "Planificador del Camino Francés", "camino", "es"),
+    ("4632914801", "91f9f9/9033735107/ooe4", "Camino desde Sarria: los últimos 100 km", "camino", "es"),
+    ("4623712867", "aded87/8959316983/mfba", "Planificador del Camino Portugués", "camino", "es"),
+    ("4632922348", "99ef89/8985939614/ph72", "Camino Portugués desde Tui", "camino", "es"),
+    ("4632874629", "de2258/9033403989/3uuj", "Planificador del Camino del Norte", "camino", "es"),
+    ("4632882608", "eaf0c0/8985613036/j004", "Planificador del Camino Primitivo", "camino", "es"),
+    ("4632915402", "5f5b2e/8985886344/2603", "Planificador del Camino Inglés", "camino", "es"),
+    ("4632930961", "7fdbd3/9033850473/piwp", "Camino Sanabrés desde Ourense", "camino", "es"),
+    ("4632933801", "819b7c/8986073232/bz4r", "Planificador de la Vía de la Plata", "camino", "es"),
+    ("4632932821", "3d7092/9033862995/6gg2", "Camino de Fisterra y Muxía", "camino", "es"),
+    ("4615544656", "ff3073/8843831862/kctz", "Camino de Santiago planner (English)", "camino", "en"),
     ("4609402434", "4cdadc/8793616306/iwac", "Amigo invisible: sorteo en Excel", "navidad", "es"),
     ("4609402984", "fbb033/8841439995/jvyv", "Lista de regalos de Navidad y Reyes", "navidad", "es"),
     ("4609376107", "a396b5/8793576194/5f3t", "Secret Santa: sorteo de nombres", "navidad", "en"),
