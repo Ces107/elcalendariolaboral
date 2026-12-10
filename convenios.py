@@ -89,12 +89,34 @@ TXT.update({
                  "son las de 2025, y en 2026 se siguen aplicando sin subida: abajo está el porqué.",
         "who": "gerocultor/a",
     },
+    "banca": {
+        "short": "Banca",
+        "h1": "Convenio de banca: tablas salariales {years}",
+        "title": "Convenio de banca {years}: tablas salariales por nivel",
+        "desc": "Salario base de nivel del convenio de banca en {years}, por nivel y por número de pagas, con nivel de acceso, trienios y pluses. Enlace al BOE.",
+        "intro": "El convenio colectivo de banca se aplica en toda España a los bancos y a las cámaras de compensación bancaria, "
+                 "salvo a la alta dirección. Hay un solo grupo profesional, «Técnico de banca», con un nivel de acceso y once "
+                 "niveles de sueldo. Lo que cobras depende de tu nivel y del número de pagas que tenga tu banco. Estas son las "
+                 "tablas de {years} del BOE, con la jornada, las vacaciones, la antigüedad y los pluses.",
+        "who": "gestor/a comercial",
+    },
+    "cajas-ahorros": {
+        "short": "Cajas de ahorros",
+        "h1": "Convenio de cajas de ahorros: tablas salariales {years}",
+        "title": "Convenio de cajas de ahorros {years}: tablas salariales",
+        "desc": "Salario base de cada nivel del convenio de cajas y entidades financieras de ahorro en {years}, 17,5 pagas, plus convenio y ayudas. Enlace al BOE.",
+        "intro": "El convenio de cajas y entidades financieras de ahorro se aplica a las cajas de ahorros que quedan y a los bancos a "
+                 "los que una caja traspasó su negocio financiero. Hay dos grupos profesionales: el grupo 1, con trece niveles, y el "
+                 "grupo 2, con cinco. Estas son las tablas de {years} del BOE, con las pagas, la jornada, las vacaciones y los pluses.",
+        "who": "gestor/a de oficina",
+    },
 })
-ORDER = ["consultoria-tic", "seguridad-privada", "contact-center", "industria-quimica", "grandes-almacenes", "dependencia"]
-GENERIC = {"industria-quimica", "grandes-almacenes", "dependencia"}
+ORDER = ["consultoria-tic", "seguridad-privada", "contact-center", "industria-quimica", "grandes-almacenes", "dependencia", "banca",
+         "cajas-ahorros"]
+GENERIC = {"industria-quimica", "grandes-almacenes", "dependencia", "banca", "cajas-ahorros"}
 HUB_NAMES = {"consultoria-tic": "TIC", "seguridad-privada": "seguridad", "contact-center": "contact center",
              "industria-quimica": "química", "grandes-almacenes": "grandes almacenes", "dependencia": "dependencia",
-             "discapacidad": "discapacidad"}
+             "discapacidad": "discapacidad", "banca": "banca"}
 
 
 def load():
@@ -182,7 +204,8 @@ def basics(c, L):
         vt += f' ({c["vac22"]["v"]} si la empresa da dos o más meses de jornada intensiva o dos o más días libres además de los festivos)'
     rows.append(("Vacaciones", vt, L.cite(va["src"])))
     pa = c["pagas"]
-    rows.append(("Pagas al año", f'{pa["v"]}. {c.get("pagas_note") or PAGAS_NOTE[c["slug"]]}', L.cite(pa["src"])))
+    pv = pa["v"] if pa["v"] == int(pa["v"]) else fnum(pa["v"], 1)
+    rows.append(("Pagas al año", f'{pv}. {c.get("pagas_note") or PAGAS_NOTE[c["slug"]]}', L.cite(pa["src"])))
     if c["slug"] == "consultoria-tic":
         rows.append(("Antigüedad", "Trienios: los cinco primeros, del 5 % del salario base cada uno; después tres del 10 % y uno último del 5 %.",
                      L.cite(c["antiguedad"]["src"])))
@@ -225,6 +248,8 @@ def calc_data(c):
 
 def calc_options(c):
     first = c["years"][years_of(c)[0]]["rows"]
+    if c["slug"] in GENERIC and "options" in CALC[c["slug"]]:
+        return CALC[c["slug"]]["options"](c, first)
     if c["slug"] in GENERIC:
         dflt, out, g = CALC[c["slug"]]["default"], "", None
         for r in first:
@@ -264,7 +289,7 @@ o=document.getElementById('cv-o'),x=f.querySelector('.cv-x');function e(v){var s
 return s[0].replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.')+','+s[1]+' \\u20ac'}function q(k){return f.querySelector('['+k+']')}
 function run(){var r=D[f.y.value][f.c.value],p=Math.min(100,Math.max(1,parseFloat(String(f.p.value).replace(',','.'))||100))/100;
 if(!r){o.hidden=x.hidden=true;return}var a=r[0]*p,n=r[3];o.hidden=x.hidden=false;q('data-a').textContent=e(a);
-q('data-m').textContent=e(r[1]*p);q('data-p').textContent=e(a/12);q('data-x').textContent=n+' paga'+(n>1?'s':'')+' extra de '+e(r[2]*p)}
+q('data-m').textContent=e(r[1]*p);q('data-p').textContent=e(a/12);q('data-x').textContent=String(n).replace('.',',')+' paga'+(n>1?'s':'')+' extra de '+e(r[2]*p)}
 f.addEventListener('input',run);f.addEventListener('change',run);f.addEventListener('submit',function(ev){ev.preventDefault();run()});run()})();</script>"""
 
 
@@ -413,6 +438,11 @@ def factor_txt(f):
     return fnum((f - 1) * 100, 0) + " %"
 
 
+def pct2(f):
+    """1.0425 -> '4,25 %', 1.04 -> '4 %'."""
+    return fnum((f - 1) * 100, 2).rstrip("0").rstrip(",") + " %"
+
+
 PAGAS_NOTE = {
     "industria-quimica": "Doce mensualidades y dos pagas extra, la de verano (hasta el 15 de julio) y la de Navidad (hasta el 15 de "
                          "diciembre), salvo que la empresa tenga otro reparto pactado.",
@@ -420,6 +450,11 @@ PAGAS_NOTE = {
                    "antigüedad. Solo se prorratean en contratos de menos de seis meses o si se pacta con la representación de la plantilla.",
     "grandes-almacenes": "El salario anual del convenio se reparte en 16 pagas: 12 mensualidades y cuatro pagas extra, que cada "
                          "empresa paga según su costumbre o pacto. También se pueden prorratear en las mensualidades si se acuerda.",
+    "banca": "El salario base de nivel es anual y se cobra en 14 partes: 12 mensualidades y las pagas extra de junio y diciembre. "
+             "Por acuerdo colectivo, la empresa puede prorratear las extra en las 12 mensualidades.",
+    "cajas-ahorros": "Fijas: las 12 mensualidades de la tabla, las gratificaciones de julio y Navidad (una mensualidad cada una), dos "
+                     "mensualidades de «estímulo a la producción» y una y media de participación en beneficios que se paga siempre. "
+                     "Además, según los resultados de la caja, una o una y media más.",
 }
 
 JORNADA_TXT = {
@@ -427,6 +462,10 @@ JORNADA_TXT = {
     "grandes-almacenes": lambda c: f'{fnum(c["jornada"]["v"], 0)} horas de trabajo efectivo al año',
     "dependencia": lambda c: (f'{fnum(c["jornada"]["v"], 0)} horas de trabajo efectivo al año desde 2024; en ayuda a domicilio, '
                               f'{fnum(c["jornada_sad"]["v"], 0)}'),
+    "banca": lambda c: (f'{fnum(c["jornada"]["v"], 0)} horas al año, con los 15 minutos de descanso diario contados como trabajo. '
+                        'El horario general es de 8:00 a 15:00 de lunes a viernes'),
+    "cajas-ahorros": lambda c: (f'{fnum(c["jornada"]["v"], 0)} horas al año: {fnum(c["jornada"]["v"] - 30, 0)} de trabajo efectivo más '
+                                '30 de formación, que también cuentan como trabajo. De mayo a septiembre, de 8:00 a 15:00 de lunes a viernes'),
 }
 
 
@@ -463,7 +502,27 @@ def _basics_dep(c, L):
              "quedan por debajo con la tabla de 2025: en ese caso la empresa completa la diferencia hasta el SMI.", L.cite(c["smi"]["src"]))]
 
 
-BASICS_EXTRA = {"industria-quimica": _basics_quimica, "grandes-almacenes": _basics_ga, "dependencia": _basics_dep}
+def _basics_banca(c, L):
+    f = c["factor"]
+    sup = {s["name"]: s for s in c["supplements"]}
+    tri = sup["Trienio de antigüedad en la empresa"]
+    return [("Qué tabla se aplica", "Hay siete tablas, según las pagas que tenía tu banco (de 15,75 a 17,25). Esas pagas de más ya están "
+             "sumadas en el salario base de nivel, que siempre se cobra en 14 partes. Los bancos nuevos y los que se adhieren al convenio "
+             f'aplican la de 17,25.', L.cite(c["nuevas"]["src"]) + " · " + L.cite(c["sbn_def"]["src"])),
+            ("Subidas", f'{pct2(f["2024"]["v"])} en 2024, {pct2(f["2025"]["v"])} en 2025 y {pct2(f["2026"]["v"])} en 2026. Si el IPC de 2024 a 2026 sube más que las tablas, la de 2026 se '
+             f'actualiza desde el 1 de enero de 2027 con la diferencia, hasta un {c["ipc"]["v"]} % como mucho.', L.cite(c["ipc"]["src"])),
+            ("Antigüedad", f'Un trienio por cada tres años en la empresa: {eur(tri["v"])} en 2026. Al año se cobra la doceava parte de '
+             'ese importe por cada paga de tu banco (hasta 17,25), repartido en 14 partes. Los niveles 1 a 8 suman trienios propios por '
+             'cada tres años en el mismo nivel (los niveles 1 a 6, solo con poderes): están en la tabla de pluses.',
+             L.cite(c["trienio_calc"]["src"])),
+            ("Pagos variables", "En abril, cuartos de paga de participación en beneficios si el resultado del banco en España crece más "
+             f'del 5 %. Y si el banco gana dinero o reparte dividendos, un {fnum(c["bai"]["v"], 2)} % del salario base de nivel y los '
+             'pluses, en el primer semestre del año siguiente. Ninguno de los dos se consolida.',
+             L.cite(c["rae"]["src"]) + " · " + L.cite(c["bai"]["src"]))]
+
+
+BASICS_EXTRA = {"industria-quimica": _basics_quimica, "grandes-almacenes": _basics_ga, "dependencia": _basics_dep,
+                "banca": _basics_banca}
 
 CALC = {
     "dependencia": {
@@ -477,6 +536,19 @@ CALC = {
         "how": lambda c: ("Usa el salario mínimo garantizado (SMG) anual de tu grupo y lo reparte en 14 pagas, como dice el "
                           "artículo 30 (tu empresa puede tener otro reparto pactado). Es un mínimo: la antigüedad, los turnos, la "
                           "nocturnidad, los festivos y los complementos de puesto se cobran aparte."),
+    },
+    "banca": {
+        "label": "Nivel y pagas de tu banco", "default": "n10-1725",
+        "options": lambda c, rows: (
+            '<optgroup label="Nivel de acceso (todas las empresas)">'
+            + "".join(f'<option value="{o["key"]}">{E(o["label"])}</option>' for r in rows if r["group"] == "Nivel de acceso" for o in r["opts"])
+            + "</optgroup>"
+            + "".join(f'<optgroup label="Banco con {reg} pagas">'
+                      + "".join(f'<option value="{o["key"]}"{" selected" if o["key"] == "n10-1725" else ""}>{E(o["label"])} · {reg} pagas</option>'
+                                for r in rows if r["group"] == "Niveles" for o in r["opts"] if o["reg"] == reg)
+                      + "</optgroup>" for reg in [x for x, _ in c["years"]["2026"]["cols"]])),
+        "how": lambda c: ("Usa el salario base de nivel anual de tu tabla y lo reparte en 14 pagas. No suma la antigüedad, el plus de "
+                          "polivalencia de los niveles 9 a 11, el plus transitorio ni los pagos variables por beneficios."),
     },
     "grandes-almacenes": {
         "label": "Grupo profesional", "default": "profesional",
@@ -547,7 +619,43 @@ def _table_dep(c, L, y):
     return head, body, foot
 
 
-TABLE = {"industria-quimica": _table_quimica, "grandes-almacenes": _table_ga, "dependencia": _table_dep}
+def _table_banca(c, L, y):
+    Y = c["years"][y]
+    s, n, regs = Y["src"], c["pagas"]["v"], [k for k, _ in Y["cols"]]
+    odd = {(o["name"], o["year"]): o for o in c.get("odd", [])}
+    head = (f'<tr><th>Nivel</th><th>{regs[0]} pagas</th><th>Mensual ({regs[0]}, {n} pagas)</th>'
+            + "".join(f"<th>{r} pagas</th>" for r in regs[1:]) + "</tr>")
+    body, g, marks = "", None, []
+    for r in Y["rows"]:
+        if r["group"] != g:
+            g = r["group"]
+            gl = "Nivel de acceso (igual en todas las empresas)" if g == "Nivel de acceso" else "Niveles 1 a 11, según las pagas de tu banco"
+            body += f'<tr class="cv-g"><th colspan="{len(regs) + 2}" scope="rowgroup">{E(gl)}</th></tr>'
+        if g == "Nivel de acceso":
+            body += (f'<tr><th scope="row" class="nw">{E(r["label"][17:].capitalize())}</th><td class="num"><b>{L.num(r["annual"], c["nap_src"], r["page"])}</b></td>'
+                     f'<td class="num">{eur(round(r["annual"] / n, 2))}</td><td colspan="{len(regs) - 1}" class="m">—</td></tr>')
+            continue
+        tds = ""
+        for k, reg in enumerate(regs):
+            o = odd.get((f'{reg} pagas nivel {r["label"][6:]}', y))
+            cell = L.num(r["cells"][reg], s, r["pages"][reg]) + ("*" if o else "")
+            if o:
+                marks.append(o)
+            tds += f'<td class="num">{"<b>" + cell + "</b>" if k == 0 else cell}</td>'
+            if k == 0:
+                tds += f'<td class="num">{eur(round(r["cells"][reg] / n, 2))}</td>'
+        body += f'<tr><th scope="row" class="nw">{E(r["label"])}</th>{tds}</tr>'
+    f = c["factor"][y]
+    foot = (f'Fuente: {L.cite(s)}; nivel de acceso: {L.cite(c["nap_src"])}. Importes anuales de salario base de nivel. {monthly_note(c, L)} '
+            f'El nivel de acceso es para quien entra con contrato indefinido; como mucho a los 24 meses pasa al nivel 11. Cada importe de '
+            f'{y} es el de 2025 más el {pct2(f["v"])} ({L.cite(f["src"])}), y el programa lo comprueba con la tabla de 2025 del mismo BOE.')
+    for o in marks:
+        foot += (f' *El BOE dice {fnum(o["boe"])} €; el de 2025 más el {pct2(f["v"])} daría {fnum(o["calc"])} €. Aquí sale la cifra '
+                 f'del BOE, que es la que vale.')
+    return head, body, foot
+
+
+TABLE = {"industria-quimica": _table_quimica, "grandes-almacenes": _table_ga, "dependencia": _table_dep, "banca": _table_banca}
 
 
 def _supp_quimica(c, L):
@@ -579,7 +687,12 @@ def _supp_dep(c, L):
             f'si no, la empresa paga el transporte público o pone un vehículo. {L.cite(c["km"]["src"])}</li></ul>')
 
 
-SUPP = {"industria-quimica": _supp_quimica, "grandes-almacenes": _supp_ga, "dependencia": _supp_dep}
+def _supp_banca(c, L):
+    return supp_table(c, L, c["supplements"], "2026", "Importes de 2026, del mismo BOE que las tablas. Los trienios son el valor de "
+                      "tabla: lo que se cobra al año depende de las pagas de tu banco (arriba, en «Lo básico»).")
+
+
+SUPP = {"industria-quimica": _supp_quimica, "grandes-almacenes": _supp_ga, "dependencia": _supp_dep, "banca": _supp_banca}
 
 
 def sources_html(c, L, updated):
@@ -655,8 +768,11 @@ def hub_page(conv, updated):
                      f'{c["jornada"]["v"]:,} horas al año · {c["vacaciones"]["v"]} días {c["vac_unit"]} de vacaciones · '.replace(",", ".")
                      + f'{vig}</li>')
     title = "Tablas salariales de convenios colectivos 2026 (BOE)"
-    desc = ("Tablas salariales 2026 de convenios estatales: " + ", ".join(HUB_NAMES[c["slug"]] for c in conv)
-            + ". Cada cifra con enlace al BOE.")
+    names = [HUB_NAMES[c["slug"]] for c in conv]
+    desc = f'Tablas salariales 2026 de {len(conv)} convenios estatales: {", ".join(names)}. Cada cifra con enlace al BOE.'
+    while len(desc) > 155:  # the description has a 155-character budget: name fewer convenios, say there are more
+        names.pop()
+        desc = f'Tablas salariales 2026 de {len(conv)} convenios estatales: {", ".join(names)} y más. Cada cifra con enlace al BOE.'
     lead = ("<p class=\"lead\">Tablas salariales de convenios colectivos estatales, sacadas del BOE y comprobadas cifra a cifra. Cada "
             "importe enlaza a la página del BOE de donde sale, y cada convenio tiene una calculadora del sueldo según tu categoría "
             "y tu jornada.</p>")

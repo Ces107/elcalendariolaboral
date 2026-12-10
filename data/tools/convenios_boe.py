@@ -200,6 +200,20 @@ class Verifier:
         err(f"{self.doc.id}: row {label!r} {values} not found in the PDF in this order")
         return None
 
+    def lines(self, label, values):
+        """For rows the PDF does not lay out one cell per line: the label and its cells must be consecutive PDF lines,
+        either one line each ('Primer año.', '20.556,80.', ...) or all on one line ('Plus transitorio. 677,56 704,66')."""
+        values, one = list(values), " ".join([label] + list(values))
+        for pi, t in enumerate(self.doc.pdf, 1):
+            ls = [x.strip() for x in t.split("\n") if x.strip() and not FOOT.match(x.strip())]
+            for k in range(len(ls)):
+                # the label may wrap over up to three PDF lines; the cells follow, one per line
+                if ls[k] == one or any(" ".join(ls[k:k + j]) == label and ls[k + j:k + j + len(values)] == values for j in (1, 2, 3)):
+                    CHECKED[0] += 1
+                    return pi
+        err(f"{self.doc.id}: row {label!r} {values} not found as PDF lines")
+        return None
+
     def quote(self, quote, value_txt):
         """The XML sentence must be in the PDF text (lines joined, hyphenation undone) and contain value_txt."""
         full = squash(quote)
@@ -879,11 +893,295 @@ def discapacidad():
     return data
 
 
+# ---------------------------------------------------------------- banca
+
+BANCA_REG = ["17,25", "17,00", "16,75", "16,50", "16,25", "16,00", "15,75"]
+# One cell of the BOE table (XML and PDF agree) is 2 cents below 2025 + 2,75 %: 34.912,19 x 1,0275 = 35.872,28, the BOE
+# says 35.872,26. The page publishes the BOE figure and says so under the table. Any other gap stops the run.
+BANCA_ODD = {("17,25 pagas nivel 7", "2026"): (35872.28, 35872.26)}
+
+
+def banca():
+    d = Doc("BOE-A-2025-47")
+    v = Verifier(d)
+    inc = {y: rule(d, v, "Artículo 18.", rx, lambda m: 1 + float(m.group(1).replace(",", ".")) / 100, shown)
+           for y, rx, shown in (("2024", r"en un (4,25) % para 2024", "4,25 %"), ("2025", r"; (4) % para 2025", "4 %"),
+                                ("2026", r"y (2,75) % para 2026", "2,75 %"))}
+    YRS = ["2024", "2025", "2026"]
+    odd = []
+
+    def steps(name, vals):
+        """vals = {year: value}: 2025 = 2024 + the 2025 rise, 2026 = 2025 + the 2026 rise (art. 18.2)."""
+        for a, b in (("2024", "2025"), ("2025", "2026")):
+            if (name, b) in BANCA_ODD:
+                want, boe = BANCA_ODD[(name, b)]
+                if vals[b] != boe or round(vals[a] * inc[b]["v"], 2) != want:
+                    err(f"banca {name} {b}: the known BOE rounding gap changed ({vals[a]} -> {vals[b]})")
+                odd.append({"name": name, "year": b, "boe": boe, "calc": want})
+                continue
+            factor_check(f"banca {name} {b}", vals[a], vals[b], inc[b]["v"])
+
+    T = d.tables
+    # NAP (art. 11): its cells end with a full stop, so they are matched as PDF lines
+    if T[0]["rows"][0] != ["NAP", "Durante 2024", "Durante 2025", "Durante 2026"]:
+        err(f"banca: NAP header {T[0]['rows'][0]}")
+    nap = []
+    for r in T[0]["rows"][1:]:
+        page = v.lines(r[0], r[1:4])
+        vals = {y: num(x.rstrip(".")) for y, x in zip(YRS, r[1:4])}
+        steps(f"NAP {r[0]}", vals)
+        nap.append((r[0].rstrip("."), vals, page))
+    # salario base de nivel (art. 18.2): one table per number of pagas
+    reg = {}
+    for tb in T[1:8]:
+        m = re.search(r"con (\d\d,\d\d) (?:o más )?pagas devengadas", tb["after"])
+        if not m or tb["rows"][0] != ["Nivel", "2024", "2025", "2026"]:
+            err(f"banca: table {tb['n']} after {tb['after'][:60]!r}")
+            continue
+        lv = {}
+        for r in tb["rows"][1:]:
+            page = v.row(r[0], r[1:4])
+            vals = {y: num(x) for y, x in zip(YRS, r[1:4])}
+            steps(f"{m.group(1)} pagas nivel {r[0]}", vals)
+            lv[int(r[0])] = (vals["2026"], page)
+        reg[m.group(1)] = lv
+    if list(reg) != BANCA_REG or any(sorted(x) != list(range(1, 12)) for x in reg.values()):
+        err(f"banca: regimes {list(reg)}")
+    for k in range(len(BANCA_REG) - 1):  # fewer pagas, lower salary, at every level
+        for n in range(1, 12):
+            if not reg[BANCA_REG[k]][n][0] > reg[BANCA_REG[k + 1]][n][0]:
+                err(f"banca: nivel {n}, {BANCA_REG[k]} pagas is not above {BANCA_REG[k + 1]}")
+
+    def one(tb, label, start, name, unit, where, check=True):
+        r = next((r for r in tb["rows"] if r[0] == label), None)
+        if r is None:
+            err(f"banca: no row {label!r} in table {tb['n']}")
+            return None
+        page = v.lines(r[0], r[1:4])
+        vals = {y: num(x) for y, x in zip(YRS, r[1:4])}
+        if check:
+            steps(name, vals)
+        s = heading_src(d, v, start, where, "")
+        s["page"] = page
+        return {"name": name, "unit": unit, "v": vals["2026"], "src": s}
+
+    trienio = one(T[8], "Por cada trienio", "3. Las cuantías de los aumentos por antigüedad", "Trienio de antigüedad en la empresa",
+                  "€ al año por trienio (valor de tabla)", "Artículo 21.3", check=False)
+    tec = []
+    for r in T[9]["rows"][1:]:
+        page = v.lines(r[0], r[1:4]) if " y " in r[0] else v.row(r[0], r[1:4])
+        tec.append({"name": f"Trienio en el nivel {r[0]}", "unit": "€ al año por trienio (valor de tabla)", "v": num(r[3]), "page": page})
+    if [t["name"][20:] for t in tec] != ["1", "2", "3 y 4", "5", "6 y 7", "8"]:
+        err(f"banca: técnicos table {[t['name'] for t in tec]}")
+    stec = heading_src(d, v, "1. Además de los trienios por antigüedad en la Empresa", "Artículo 22.1", "1 y el 8")
+    for t in tec:
+        t["src"] = dict(stec, page=t.pop("page"))
+    sups = [trienio, *tec,
+            one(T[12], "Plus transitorio.", "5. Plus transitorio.", "Plus transitorio (niveles 7 y 8 con poderes al frente de la operativa de una sucursal)",
+                "€ al año, en 12 pagos", "Artículo 24.5"),
+            one(T[13], "Plus de polivalencia funcional.", "6. Plus de polivalencia funcional.", "Plus de polivalencia funcional (niveles 9 a 11)",
+                "€ al año, en 12 pagos", "Artículo 24.6"),
+            one(T[14], "Teletrabajo.", "A partir de 2025 y durante la vigencia del convenio, la citada cantidad de 60,51",
+                "Gastos de teletrabajo (máximo, según el % de jornada en remoto)", "€ al mes", "Artículo 27.5"),
+            one(T[15], "Compensación días de Canarias.", "3. El personal de nuevo ingreso, el que se traslade a las Islas Canarias",
+                "Compensación «vacaciones Canarias»", "€ al año (nómina de abril)", "Artículo 30.3", check=False)]
+    # dietas (art. 39.4): the labels are rows of their own in the XML
+    dt_ = T[16]["rows"]
+    sd = heading_src(d, v, "4. Desde la entrada en vigor de este convenio, la cuantía diaria de las dietas", "Artículo 39.4", "")
+    for lab, name in (("Pernoctando fuera del domicilio propio", "Dieta pernoctando fuera de casa"),
+                      ("Cuando se pernocte en el domicilio propio", "Dieta durmiendo en casa")):
+        k = dt_.index([lab])
+        vals = {y: num(x) for y, x in zip(YRS, dt_[k + 1])}
+        steps(name, vals)
+        sups.append({"name": name, "unit": "€ por día de comisión de servicio", "v": vals["2026"],
+                     "src": dict(sd, page=v.row(lab, dt_[k + 1]))})
+    if None in sups:
+        err("banca: a supplement is missing")
+
+    rows = [{"key": f"nap{k + 1}", "label": f"Nivel de acceso, {lab.lower()}", "group": "Nivel de acceso", "annual": vals["2026"],
+             "page": page, "cells": {"nap": vals["2026"]}, "opts": [{"key": f"nap{k + 1}", "label": f"Nivel de acceso, {lab.lower()}", "a": vals["2026"]}]}
+            for k, (lab, vals, page) in enumerate(nap)]
+    for n in range(1, 12):
+        rows.append({"key": f"n{n}", "label": f"Nivel {n}", "group": "Niveles", "annual": reg["17,25"][n][0], "page": reg["17,25"][n][1],
+                     "cells": {r: reg[r][n][0] for r in BANCA_REG}, "pages": {r: reg[r][n][1] for r in BANCA_REG},
+                     "opts": [{"key": f"n{n}-{r.replace(',', '')}", "label": f"Nivel {n}", "reg": r, "a": reg[r][n][0]} for r in BANCA_REG]})
+    s18 = heading_src(d, v, "Este salario será el que figura, para los años que se indican, en las siguientes tablas", "Artículo 18.2", "")
+    s18["page"] = rows[2]["page"]
+    s11 = heading_src(d, v, "f) Salario. El conjunto de las percepciones de convenio en cómputo anual", "Artículo 11.f", "catorceavas")
+    s11["page"] = rows[0]["page"]
+    data = {
+        "slug": "banca", "name": "Banca", "code": code(d),
+        "title": "XXV Convenio colectivo del sector de la banca",
+        "docs": [doc_meta(d, "convenio y tablas 2024-2026")],
+        "vigencia": {
+            "desde": rule(d, v, "Artículo 4.", r"desde el (1 de enero de 2024)", lambda m: "2024-01-01", "1 de enero de 2024"),
+            "hasta": rule(d, v, "Artículo 4.", r"hasta el (31 de diciembre de 2026)", lambda m: "2026-12-31", "31 de diciembre de 2026"),
+        },
+        "jornada": rule(d, v, "Artículo 26.", r"en cómputo anual, será de (1\.700) horas", lambda m: int(m.group(1).replace(".", "")), "1.700 horas"),
+        "vacaciones": rule(d, v, "Artículo 30.", r"vacaciones retribuidas de (veinticuatro) días", lambda m: words_to_int(m.group(1)), "veinticuatro días"),
+        "vac_unit": "hábiles (sin contar sábados, domingos ni festivos)",
+        "pagas": rule(d, v, "Artículo 18.", r"se hará efectivo en (catorceavas) partes", lambda m: 14, "catorceavas partes"),
+        "sbn_def": rule(d, v, "Disposición adicional primera", r"(Sueldo base de los cuartos de paga por Participación en beneficios)",
+                        lambda m: True, "cuartos de paga"),
+        "nuevas": rule(d, v, "Artículo 18.", r"(así como en las de nueva creación)", lambda m: True, "nueva creación"),
+        "factor": inc,
+        "ipc": rule(d, v, "Artículo 18.", r"con efectos económicos desde el 1 de enero de 2027 en el porcentaje equivalente a dicha diferencia con el tope del (2) %",
+                    lambda m: int(m.group(1)), "tope del 2 %"),
+        "trienio_calc": rule(d, v, "Artículo 21.", r"(multiplicar el importe de la doceava parte del valor del trienio por el número total de pagas)",
+                             lambda m: True, "doceava parte"),
+        "bai": rule(d, v, "Artículo 24.", r"una cantidad equivalente al (0,25) %", lambda m: 0.25, "0,25 %"),
+        "rae": rule(d, v, "Artículo 23.", r"(los cuartos de paga que correspondan según la siguiente tabla)", lambda m: True, "cuartos de paga"),
+        "nap_src": s11,
+        "years": {"2026": {"src": s18, "rows": rows, "cols": [(r, f"{r} pagas") for r in BANCA_REG]}},
+        "supplements": sups,
+        "odd": odd,
+        "notes": [],
+    }
+    return data
+
+
+# ---------------------------------------------------------------- cajas y entidades financieras de ahorro
+
+ROMAN = ["I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII"]
+
+
+def cajas():
+    d = Doc("BOE-A-2024-11521")
+    v = Verifier(d)
+    inc = {y: rule(d, v, "Artículo 42.", rx, lambda m: 1 + int(m.group(1)) / 100, f"{p} %")
+           for y, rx, p in (("2024", r"se incrementa en el (5) % con efectos a partir de 1 de enero de 2024", 5),
+                            ("2025", r"se incrementa en el (3) % con efectos a partir de 1 de enero de 2025", 3),
+                            ("2026", r"se incrementa en el (3) % con efectos a partir de 1 de enero de 2026", 3))}
+    T = d.tables
+    # plus convenio, variable part by level (art. 44.1.b): Grupo 1 and Grupo 2, 2024-2026
+    plus = {}
+    for tb, g in ((T[0], "1"), (T[1], "2")):
+        if tb["after"] != f"Grupo {g}" or "Año 2026" not in tb["rows"][0][3]:
+            err(f"cajas: plus convenio table {tb['n']}")
+        for r in tb["rows"][1:]:
+            page = v.row(r[0], r[1:4])
+            vals = [num(x) for x in r[1:4]]
+            for a, b, y in ((0, 1, "2025"), (1, 2, "2026")):
+                factor_check(f"cajas plus convenio grupo {g} {r[0]} {y}", vals[a], vals[b], inc[y]["v"])
+            plus[(g, r[0].rstrip("."))] = (vals[2], page)
+    # salary scale (anexos 1-4, «12 pagas»): every year is the year before plus the rise of art. 42
+    scale = {}
+    for tb in T[8:12]:
+        ps = [p for c, p, h in d.paras if h == tb["heading"]]
+        m = re.fullmatch(r"Tabla salarial (?:año )?(20\d\d)", ps[1] if len(ps) > 1 else "")
+        if not m or ps[2:3] != ["(12 pagas)"]:
+            err(f"cajas: table {tb['n']} under {tb['heading']!r}: {ps[:3]}")
+            continue
+        g, out = None, {}
+        for r in tb["rows"]:
+            if r and r[0].startswith("Grupo "):
+                g = r[0][6:]
+                continue
+            a, b = numeric_span(r)
+            if a is None:
+                continue
+            key = ("limpieza", "") if r[0].lower().startswith("personal limpieza") else (g, r[0].rstrip("."))
+            out[key] = (num(r[a]), v.row(r[0], r[a:b + 1]))
+        scale[m.group(1)] = out
+    if sorted(scale) != ["2023", "2024", "2025", "2026"]:
+        err(f"cajas: scale years {sorted(scale)}")
+    for y0, y in (("2023", "2024"), ("2024", "2025"), ("2025", "2026")):
+        if list(scale[y0]) != list(scale[y]):
+            err(f"cajas: rows of {y0} and {y} differ")
+        for k, (val, _) in scale[y].items():
+            factor_check(f"cajas {k} {y}", scale[y0][k][0], val, inc[y]["v"])
+    want = [("1", f"Nivel {x}") for x in ROMAN] + [("2", f"Nivel {x}") for x in ROMAN[:5]] + [("limpieza", "")]
+    if list(scale["2026"]) != want:
+        err(f"cajas: 2026 rows {list(scale['2026'])}")
+
+    # pagas: 12 mensualidades (anexos), 2 extra (art. 50), 2 de estímulo (art. 49.1), 1,5 fixed (art. 49.3)
+    p50 = rule(d, v, "Artículo 50.", r"(una cantidad equivalente a un sueldo mensual)", lambda m: 2, "un sueldo mensual")
+    p491 = rule(d, v, "Artículo 49.", r"percibirá (dos) mensualidades", lambda m: words_to_int(m.group(1)), "dos mensualidades")
+    p493 = rule(d, v, "Artículo 49.", r"se abonará (una mensualidad y media) cualesquiera que sean los resultados", lambda m: 1.5,
+                "una mensualidad y media")
+    p492 = rule(d, v, "Artículo 49.", r"^– (Una mensualidad y media), si fueran iguales o superiores al 2 %", lambda m: 1.5, "Una mensualidad y media")
+    n_extra = p50["v"] + p491["v"] + p493["v"]
+    lineal = rule(d, v, "Artículo 44.", r"y (581,84) euros para el año 2026", lambda m: num(m.group(1)), "581,84")
+    rows = []
+    for (g, lab), (val, page) in scale["2026"].items():
+        if g == "limpieza":
+            rows.append({"key": "limpieza", "label": "Personal de limpieza (valor hora)", "group": "Personal de limpieza", "annual": val,
+                         "adp": True, "page": page, "cells": {"base": val, "plus": plus[("2", "Personal limpieza (por horas)")][0]},
+                         "pages": {"plus": plus[("2", "Personal limpieza (por horas)")][1]}, "opts": []})
+            continue
+        m = round(val / 12, 2)
+        key = f"g{g}-{ROMAN.index(lab[6:]) + 1}"
+        rows.append({"key": key, "label": lab, "group": f"Grupo {g}", "annual": round(val * (12 + n_extra) / 12, 2), "page": page,
+                     "cells": {"base": val, "plus": plus[(g, lab[6:])][0]}, "pages": {"plus": plus[(g, lab[6:])][1]},
+                     "opts": [{"key": key, "label": f"Grupo {g} · {lab}", "a": round(val * (12 + n_extra) / 12, 2), "m": m, "x": m, "n": n_extra}]})
+    s_an = heading_src(d, v, "Tabla salarial 2026", "Anexo 4", "2026")
+    s_an["page"] = rows[0]["page"]
+    s_plus = heading_src(d, v, "b) Una cuantía variable por nivel retributivo para los años 2024, 2025 y 2026", "Artículo 44.1.b", "2026")
+    s_plus["page"] = rows[0]["pages"]["plus"]
+
+    def tline(tb, label, name, unit, where, start):
+        r = next(r for r in T[tb]["rows"] if r[0] == label)
+        s = heading_src(d, v, start, where, "")
+        s["page"] = v.lines(r[0], r[1:2])
+        return {"name": name, "unit": unit, "v": num(r[1]) if "," in r[1] else float(r[1].replace(".", "")), "src": s}
+
+    def sent(label, rx, name, unit, shown):
+        x = rule(d, v, label, rx, lambda m: num(m.group(1)), shown)
+        return {"name": name, "unit": unit, "v": x["v"], "src": x["src"]}
+
+    sups = [{"name": "Plus convenio: parte igual para todos", "unit": "€ al año (primer trimestre)", "v": lineal["v"], "src": lineal["src"]},
+            sent("Artículo 46.", r"cuya cuantía es de (415,13) euros/año", "Plus de ventanilla (grupo 2)", "€ al año", "415,13"),
+            sent("Artículo 47.", r"es de (451,26) euros/año", "Plus de chóferes", "€ al año", "451,26"),
+            tline(4, "Tipo 1. Saldo de ahorro medio anual inferior a 300.506,05 €.", "Quebranto de moneda, oficina tipo 1", "€ al año",
+                  "Artículo 53", "Salvo en las Instituciones en que las diferencias de efectivo"),
+            tline(4, "Tipo 2. Saldo de ahorro medio anual de 300.506,05 a 601.012,1 €.", "Quebranto de moneda, oficina tipo 2", "€ al año",
+                  "Artículo 53", "Salvo en las Instituciones en que las diferencias de efectivo"),
+            tline(4, "Tipo 3. Saldo de ahorro medio anual de más de 601.012,1 €.", "Quebranto de moneda, oficina tipo 3", "€ al año",
+                  "Artículo 53", "Salvo en las Instituciones en que las diferencias de efectivo"),
+            tline(5, "Dieta Completa.", "Dieta completa", "€ por día", "Artículo 54", "Dietas: Las cuantías durante toda la vigencia"),
+            tline(5, "Media Dieta.", "Media dieta", "€ por día", "Artículo 54", "Dietas: Las cuantías durante toda la vigencia"),
+            sent("Artículo 54.", r"queda establecida en (0,35) euros", "Kilometraje", "€ por km", "0,35"),
+            sent("Artículo 56.", r"será de (925) euros/año", "Ayuda de guardería (por hijo o hija menor de tres años)", "€ al año", "925"),
+            tline(6, "Régimen general.", "Ayuda de formación de hijos e hijas", "€ al año", "Artículo 57", "7. Los importes a abonar por estos conceptos"),
+            tline(6, "Ayuda para personas con discapacidad.", "Ayuda de formación, hijos o hijas con discapacidad", "€ al año", "Artículo 57",
+                  "7. Los importes a abonar por estos conceptos")]
+    data = {
+        "slug": "cajas-ahorros", "name": "Cajas y entidades financieras de ahorro", "code": code(d),
+        "title": "Convenio colectivo para las cajas y entidades financieras de ahorro 2024-2026",
+        "docs": [doc_meta(d, "convenio y tablas 2024-2026")],
+        "vigencia": {
+            "desde": rule(d, v, "Artículo 3.", r"(entrará en vigor el día siguiente a su publicación)",
+                          lambda m: (dt.date.fromisoformat(d.pub) + dt.timedelta(days=1)).isoformat(), "día siguiente"),
+            "hasta": rule(d, v, "Artículo 3.", r"finalizando su vigencia el (31 de diciembre de 2026)", lambda m: "2026-12-31", "31 de diciembre de 2026"),
+        },
+        "jornada": rule(d, v, "Artículo 32.", r"jornada anual de (1\.650) horas de trabajo efectivo, más (30) para formación",
+                        lambda m: int(m.group(1).replace(".", "")) + int(m.group(2)), "1.650 horas"),
+        "vacaciones": rule(d, v, "Artículo 36.", r"disfrutará de (25) días hábiles", lambda m: int(m.group(1)), "25 días hábiles"),
+        "vac_unit": "hábiles (los sábados no cuentan)",
+        "vac_canarias": rule(d, v, "Artículo 36.", r"tendrá (dos) días hábiles más", lambda m: words_to_int(m.group(1)), "dos días hábiles más"),
+        "pagas": {"v": 12 + n_extra, "src": p491["src"], "parts": {"50": p50, "49.1": p491, "49.3": p493, "49.2": p492}},
+        "factor": inc,
+        "trienio": rule(d, v, "Artículo 43.", r"aplicando el coeficiente del (3) %", lambda m: int(m.group(1)), "3 %"),
+        "trienio_max": rule(d, v, "Artículo 43.", r"suponer más del (45) %", lambda m: int(m.group(1)), "45 %"),
+        "nocturnidad": rule(d, v, "Artículo 45.", r"cuantificado en el (10) %", lambda m: int(m.group(1)), "10 %"),
+        "residencia": rule(d, v, "Artículo 48.", r"(al 100 % en las dos primeras y del cincuenta y treinta por ciento)", lambda m: True, "100 %"),
+        "mejora": rule(d, v, "Artículo 44 bis.", r"(el Plus se incrementará en el mismo porcentaje que se establezca para el salario base)",
+                       lambda m: True, "mismo porcentaje"),
+        "ipc": rule(d, v, "Disposición adicional séptima.", r"(la tabla salarial de 2026 se actualizará)", lambda m: True, "2026"),
+        "lineal": lineal,
+        "plus_src": s_plus,
+        "years": {"2026": {"src": s_an, "rows": rows, "cols": [("base", "Salario base anual (12 mensualidades)"), ("plus", "Plus convenio variable")]}},
+        "supplements": sups,
+        "notes": [],
+    }
+    return data
+
+
 # discapacidad() is not enabled: in the BOE tables of BOE-A-2025-7169 (XML and PDF agree) three «SB+N1» or
 # «SB+N1+N2» cells are not the sum of their parts: 2026 Técnico Superior nivel 1 (1.651,52, the parts give 1.651,72),
 # 2026 Operario (1.181,96, the parts give 1.181,46) and 2027 Operario (1.125,01, the parts give 1.125,03). Enable it
 # when a correction is published.
-BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia]
+BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia, banca]
 
 
 def main():
