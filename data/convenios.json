@@ -8555,6 +8555,839 @@
     }
    ],
    "notes": []
+  },
+  {
+   "slug": "cajas-ahorros",
+   "name": "Cajas y entidades financieras de ahorro",
+   "code": "99000785011981",
+   "title": "Convenio colectivo para las cajas y entidades financieras de ahorro 2024-2026",
+   "docs": [
+    {
+     "id": "BOE-A-2024-11521",
+     "role": "convenio y tablas 2024-2026",
+     "title": "Resolución de 23 de mayo de 2024, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo para las cajas y entidades financieras de ahorro para el período 2024-2026.",
+     "pub": "2024-06-06",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-11521",
+     "pdf": "https://www.boe.es/boe/dias/2024/06/06/pdfs/BOE-A-2024-11521.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2024-06-07",
+     "quote": "El presente convenio colectivo entrará en vigor el día siguiente a su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo que se determina expresa y específicamente para determinadas materias a lo largo del presente convenio, finalizando su vigencia el 31 de diciembre de 2026.",
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 3",
+      "frag": "El presente convenio colectivo entrará",
+      "page": 2
+     }
+    },
+    "hasta": {
+     "v": "2026-12-31",
+     "quote": "El presente convenio colectivo entrará en vigor el día siguiente a su publicación en el «Boletín Oficial del Estado», sin perjuicio de lo que se determina expresa y específicamente para determinadas materias a lo largo del presente convenio, finalizando su vigencia el 31 de diciembre de 2026.",
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 3",
+      "frag": "El presente convenio colectivo entrará",
+      "page": 2
+     }
+    }
+   },
+   "jornada": {
+    "v": 1680,
+    "quote": "Extensión de la jornada: se acuerda establecer una jornada anual de 1.650 horas de trabajo efectivo, más 30 para formación, que tendrán también la consideración de tiempo de trabajo efectivo, siendo el tiempo de trabajo total que se establece en función de las retribuciones recogidas en el capítulo VI del título II del presente convenio, sin perjuicio de lo establecido en el punto 6 de este artículo.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 32",
+     "frag": "Extensión de la jornada: se",
+     "page": 15
+    }
+   },
+   "vacaciones": {
+    "v": 25,
+    "quote": "Todo el personal de las Cajas de Ahorros disfrutará de 25 días hábiles de vacaciones retribuidas, sea cual fuere su Nivel, manteniendo su régimen actual quienes, bien por contrato individual bien por pacto colectivo, disfrutasen de un número superior de días vacacionales.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 36",
+     "frag": "Todo el personal de las",
+     "page": 17
+    }
+   },
+   "vac_unit": "hábiles (los sábados no cuentan)",
+   "vac_canarias": {
+    "v": 2,
+    "quote": "El personal que preste servicios en las Islas Canarias, tendrá dos días hábiles más de vacaciones.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 36",
+     "frag": "El personal que preste servicios",
+     "page": 17
+    }
+   },
+   "pagas": {
+    "v": 17.5,
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 49",
+     "frag": "Estímulo a la producción: en",
+     "page": 26
+    },
+    "parts": {
+     "50": {
+      "v": 2,
+      "quote": "Con ocasión de las fiestas de Navidad y en el mes de julio, todo el personal percibirá, en concepto de gratificación extraordinaria, una cantidad equivalente a un sueldo mensual, que se abonará antes del día 20 del mes respectivo.",
+      "src": {
+       "doc": "BOE-A-2024-11521",
+       "where": "Artículo 50",
+       "frag": "Con ocasión de las fiestas",
+       "page": 26
+      }
+     },
+     "49.1": {
+      "v": 2,
+      "quote": "Estímulo a la producción: en concepto de estímulo a la producción percibirá dos mensualidades, que se harán efectivas, como máximo, dentro del cuarto trimestre de cada año.",
+      "src": {
+       "doc": "BOE-A-2024-11521",
+       "where": "Artículo 49",
+       "frag": "Estímulo a la producción: en",
+       "page": 26
+      }
+     },
+     "49.3": {
+      "v": 1.5,
+      "quote": "Con independencia de lo establecido en el punto anterior, se abonará una mensualidad y media cualesquiera que sean los resultados administrativos del ejercicio económico aprobado por el Consejo de Administración.",
+      "src": {
+       "doc": "BOE-A-2024-11521",
+       "where": "Artículo 49",
+       "frag": "Con independencia de lo establecido",
+       "page": 26
+      }
+     },
+     "49.2": {
+      "v": 1.5,
+      "quote": "– Una mensualidad y media, si fueran iguales o superiores al 2 %.",
+      "src": {
+       "doc": "BOE-A-2024-11521",
+       "where": "Artículo 49",
+       "frag": "– Una mensualidad y media,",
+       "page": 26
+      }
+     }
+    }
+   },
+   "factor": {
+    "2024": {
+     "v": 1.05,
+     "quote": "La escala salarial anual vigente a 31 de diciembre de 2023 (que se recoge en el anexo 1 del presente convenio), referida a doce mensualidades, se incrementa en el 5 % con efectos a partir de 1 de enero de 2024 para el período comprendido entre 1 de enero de 2024 y 31 de diciembre de 2024, resultando tal y como se recoge en el anexo 2 del presente convenio.",
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 42",
+      "frag": "La escala salarial anual vigente a 31 de diciembre de 2023",
+      "page": 22
+     }
+    },
+    "2025": {
+     "v": 1.03,
+     "quote": "La escala salarial anual vigente a 31 de diciembre de 2024 (que se recoge en el anexo 2 del presente convenio), referida a doce mensualidades, se incrementa en el 3 % con efectos a partir de 1 de enero de 2025 para el período comprendido entre 1 de enero de 2025 y 31 de diciembre de 2025, resultando tal y como se recoge en el anexo 3 del presente convenio.",
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 42",
+      "frag": "La escala salarial anual vigente a 31 de diciembre de 2024",
+      "page": 22
+     }
+    },
+    "2026": {
+     "v": 1.03,
+     "quote": "La escala salarial anual vigente a 31 de diciembre de 2025 (que se recoge en el anexo 3 del presente convenio), referida a doce mensualidades, se incrementa en el 3 % con efectos a partir de 1 de enero de 2026 para el período comprendido entre 1 de enero de 2026 y 31 de diciembre de 2026, resultando tal y como se recoge en el anexo 4 del presente convenio.",
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 42",
+      "frag": "La escala salarial anual vigente a 31 de diciembre de 2025",
+      "page": 22
+     }
+    }
+   },
+   "trienio": {
+    "v": 3,
+    "quote": "El importe anual de los trienios se obtendrá aplicando el coeficiente del 3 % sobre los montantes de las escalas de sueldos correspondientes al Nivel respectivo o, en su caso, categoría a extinguir.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 43",
+     "frag": "El importe anual de los",
+     "page": 23
+    }
+   },
+   "trienio_max": {
+    "v": 45,
+    "quote": "La acumulación de los incrementos por antigüedad no podrá, en ningún caso, suponer más del 45 % de la base sobre la que viene girando, en cada caso, el complemento personal por antigüedad.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 43",
+     "frag": "La acumulación de los incrementos",
+     "page": 23
+    }
+   },
+   "nocturnidad": {
+    "v": 10,
+    "quote": "Aquellas personas cuyo horario de trabajo esté comprendido en su totalidad entre las veintidós horas y las seis horas del día siguiente, salvo que el salario se haya establecido atendiendo a que el trabajo sea nocturno por su naturaleza, devengará este plus cuantificado en el 10 % de los conceptos retributivos que le puedan corresponder de los establecidos en el artículo 41 del presente convenio colectivo, o bien, en el 25 % del salario base, si puestas en comparación las dos cuantías, esta última resultara superior a aquélla.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 45",
+     "frag": "Aquellas personas cuyo horario de",
+     "page": 25
+    }
+   },
+   "residencia": {
+    "v": true,
+    "quote": "El personal que preste sus servicios en Ceuta y Melilla, Canarias y Baleares, percibirá un complemento de residencia equivalente, por lo menos, al 100 % en las dos primeras y del cincuenta y treinta por ciento, respectivamente, en las últimas, del salario base, sin que a ningún efecto se considere, no obstante, como tal.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 48",
+     "frag": "El personal que preste sus servicios en",
+     "page": 26
+    }
+   },
+   "mejora": {
+    "v": true,
+    "quote": "A partir del 1 de enero de 2025 el Plus se incrementará en el mismo porcentaje que se establezca para el salario base.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 44 bis",
+     "frag": "A partir del 1 de",
+     "page": 25
+    }
+   },
+   "ipc": {
+    "v": true,
+    "quote": "Con carácter excepcional, las partes acuerdan que, durante la aplicación del presente convenio, y en el caso de que el Índice de Precios al Consumo (IPC) acumulado en el periodo desde el 1 de enero de 2024 al 31 de diciembre de 2026 supere al incremento acumulado de las tablas salariales pactado para el mismo periodo, la tabla salarial de 2026 se actualizará con efectos del 1 de enero de 2027 en el equivalente a dicha diferencia, con el tope del 3 %.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Disposición adicional séptima",
+     "frag": "Con carácter excepcional, las partes",
+     "page": 56
+    }
+   },
+   "lineal": {
+    "v": 581.84,
+    "quote": "a) Una cuantía lineal cuyo importe se fija en 548,44 euros para el año 2024, 564,89 para el año 2025 y 581,84 euros para el año 2026.",
+    "src": {
+     "doc": "BOE-A-2024-11521",
+     "where": "Artículo 44",
+     "frag": "a) Una cuantía lineal cuyo",
+     "page": 23
+    }
+   },
+   "plus_src": {
+    "doc": "BOE-A-2024-11521",
+    "where": "Artículo 44.1.b",
+    "frag": "b) Una cuantía variable por",
+    "page": 24
+   },
+   "years": {
+    "2026": {
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Anexo 4",
+      "frag": "Tabla salarial 2026",
+      "page": 62
+     },
+     "rows": [
+      {
+       "key": "g1-1",
+       "label": "Nivel I",
+       "group": "Grupo 1",
+       "annual": 52540.78,
+       "page": 62,
+       "cells": {
+        "base": 36027.98,
+        "plus": 511.77
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-1",
+         "label": "Grupo 1 · Nivel I",
+         "a": 52540.78,
+         "m": 3002.33,
+         "x": 3002.33,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-2",
+       "label": "Nivel II",
+       "group": "Grupo 1",
+       "annual": 44235.1,
+       "page": 62,
+       "cells": {
+        "base": 30332.68,
+        "plus": 394.01
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-2",
+         "label": "Grupo 1 · Nivel II",
+         "a": 44235.1,
+         "m": 2527.72,
+         "x": 2527.72,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-3",
+       "label": "Nivel III",
+       "group": "Grupo 1",
+       "annual": 39258.1,
+       "page": 62,
+       "cells": {
+        "base": 26919.85,
+        "plus": 323.44
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-3",
+         "label": "Grupo 1 · Nivel III",
+         "a": 39258.1,
+         "m": 2243.32,
+         "x": 2243.32,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-4",
+       "label": "Nivel IV",
+       "group": "Grupo 1",
+       "annual": 37121.88,
+       "page": 62,
+       "cells": {
+        "base": 25455.05,
+        "plus": 293.14
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-4",
+         "label": "Grupo 1 · Nivel IV",
+         "a": 37121.88,
+         "m": 2121.25,
+         "x": 2121.25,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-5",
+       "label": "Nivel V",
+       "group": "Grupo 1",
+       "annual": 35941.5,
+       "page": 62,
+       "cells": {
+        "base": 24645.59,
+        "plus": 276.43
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-5",
+         "label": "Grupo 1 · Nivel V",
+         "a": 35941.5,
+         "m": 2053.8,
+         "x": 2053.8,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-6",
+       "label": "Nivel VI",
+       "group": "Grupo 1",
+       "annual": 34761.12,
+       "page": 62,
+       "cells": {
+        "base": 23836.2,
+        "plus": 259.67
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-6",
+         "label": "Grupo 1 · Nivel VI",
+         "a": 34761.12,
+         "m": 1986.35,
+         "x": 1986.35,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-7",
+       "label": "Nivel VII",
+       "group": "Grupo 1",
+       "annual": 33186.3,
+       "page": 62,
+       "cells": {
+        "base": 22756.34,
+        "plus": 237.33
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-7",
+         "label": "Grupo 1 · Nivel VII",
+         "a": 33186.3,
+         "m": 1896.36,
+         "x": 1896.36,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-8",
+       "label": "Nivel VIII",
+       "group": "Grupo 1",
+       "annual": 32073.3,
+       "page": 62,
+       "cells": {
+        "base": 21993.13,
+        "plus": 221.57
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-8",
+         "label": "Grupo 1 · Nivel VIII",
+         "a": 32073.3,
+         "m": 1832.76,
+         "x": 1832.76,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-9",
+       "label": "Nivel IX",
+       "group": "Grupo 1",
+       "annual": 30395.75,
+       "page": 62,
+       "cells": {
+        "base": 20842.82,
+        "plus": 197.78
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-9",
+         "label": "Grupo 1 · Nivel IX",
+         "a": 30395.75,
+         "m": 1736.9,
+         "x": 1736.9,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-10",
+       "label": "Nivel X",
+       "group": "Grupo 1",
+       "annual": 28970.03,
+       "page": 62,
+       "cells": {
+        "base": 19865.16,
+        "plus": 177.57
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-10",
+         "label": "Grupo 1 · Nivel X",
+         "a": 28970.03,
+         "m": 1655.43,
+         "x": 1655.43,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-11",
+       "label": "Nivel XI",
+       "group": "Grupo 1",
+       "annual": 25836.3,
+       "page": 62,
+       "cells": {
+        "base": 17716.33,
+        "plus": 133.12
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-11",
+         "label": "Grupo 1 · Nivel XI",
+         "a": 25836.3,
+         "m": 1476.36,
+         "x": 1476.36,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-12",
+       "label": "Nivel XII",
+       "group": "Grupo 1",
+       "annual": 22086.22,
+       "page": 62,
+       "cells": {
+        "base": 15144.81,
+        "plus": 79.95
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-12",
+         "label": "Grupo 1 · Nivel XII",
+         "a": 22086.22,
+         "m": 1262.07,
+         "x": 1262.07,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g1-13",
+       "label": "Nivel XIII",
+       "group": "Grupo 1",
+       "annual": 18092.38,
+       "page": 62,
+       "cells": {
+        "base": 12406.23,
+        "plus": 23.33
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g1-13",
+         "label": "Grupo 1 · Nivel XIII",
+         "a": 18092.38,
+         "m": 1033.85,
+         "x": 1033.85,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g2-1",
+       "label": "Nivel I",
+       "group": "Grupo 2",
+       "annual": 27951.0,
+       "page": 62,
+       "cells": {
+        "base": 19166.43,
+        "plus": 163.11
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g2-1",
+         "label": "Grupo 2 · Nivel I",
+         "a": 27951.0,
+         "m": 1597.2,
+         "x": 1597.2,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g2-2",
+       "label": "Nivel II",
+       "group": "Grupo 2",
+       "annual": 26468.75,
+       "page": 62,
+       "cells": {
+        "base": 18150.05,
+        "plus": 142.1
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g2-2",
+         "label": "Grupo 2 · Nivel II",
+         "a": 26468.75,
+         "m": 1512.5,
+         "x": 1512.5,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g2-3",
+       "label": "Nivel III",
+       "group": "Grupo 2",
+       "annual": 24971.98,
+       "page": 62,
+       "cells": {
+        "base": 17123.58,
+        "plus": 120.88
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g2-3",
+         "label": "Grupo 2 · Nivel III",
+         "a": 24971.98,
+         "m": 1426.97,
+         "x": 1426.97,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g2-4",
+       "label": "Nivel IV",
+       "group": "Grupo 2",
+       "annual": 21879.2,
+       "page": 62,
+       "cells": {
+        "base": 15002.88,
+        "plus": 77.01
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g2-4",
+         "label": "Grupo 2 · Nivel IV",
+         "a": 21879.2,
+         "m": 1250.24,
+         "x": 1250.24,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "g2-5",
+       "label": "Nivel V",
+       "group": "Grupo 2",
+       "annual": 20942.78,
+       "page": 62,
+       "cells": {
+        "base": 14360.72,
+        "plus": 63.74
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": [
+        {
+         "key": "g2-5",
+         "label": "Grupo 2 · Nivel V",
+         "a": 20942.78,
+         "m": 1196.73,
+         "x": 1196.73,
+         "n": 5.5
+        }
+       ]
+      },
+      {
+       "key": "limpieza",
+       "label": "Personal de limpieza (valor hora)",
+       "group": "Personal de limpieza",
+       "annual": 8.06,
+       "adp": true,
+       "page": 62,
+       "cells": {
+        "base": 8.06,
+        "plus": 0.04
+       },
+       "pages": {
+        "plus": 24
+       },
+       "opts": []
+      }
+     ],
+     "cols": [
+      [
+       "base",
+       "Salario base anual (12 mensualidades)"
+      ],
+      [
+       "plus",
+       "Plus convenio variable"
+      ]
+     ]
+    }
+   },
+   "supplements": [
+    {
+     "name": "Plus convenio: parte igual para todos",
+     "unit": "€ al año (primer trimestre)",
+     "v": 581.84,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 44",
+      "frag": "a) Una cuantía lineal cuyo",
+      "page": 23
+     }
+    },
+    {
+     "name": "Plus de ventanilla (grupo 2)",
+     "unit": "€ al año",
+     "v": 415.13,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 46",
+      "frag": "El personal del Grupo 2 que realice funciones de ventanilla",
+      "page": 26
+     }
+    },
+    {
+     "name": "Plus de chóferes",
+     "unit": "€ al año",
+     "v": 451.26,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 47",
+      "frag": "La cuantía que por este",
+      "page": 26
+     }
+    },
+    {
+     "name": "Quebranto de moneda, oficina tipo 1",
+     "unit": "€ al año",
+     "v": 498.0,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 53",
+      "frag": "Salvo en las Instituciones en",
+      "page": 27
+     }
+    },
+    {
+     "name": "Quebranto de moneda, oficina tipo 2",
+     "unit": "€ al año",
+     "v": 563.0,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 53",
+      "frag": "Salvo en las Instituciones en",
+      "page": 27
+     }
+    },
+    {
+     "name": "Quebranto de moneda, oficina tipo 3",
+     "unit": "€ al año",
+     "v": 638.0,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 53",
+      "frag": "Salvo en las Instituciones en",
+      "page": 27
+     }
+    },
+    {
+     "name": "Dieta completa",
+     "unit": "€ por día",
+     "v": 78.5,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 54",
+      "frag": "Dietas: Las cuantías durante toda",
+      "page": 28
+     }
+    },
+    {
+     "name": "Media dieta",
+     "unit": "€ por día",
+     "v": 39.25,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 54",
+      "frag": "Dietas: Las cuantías durante toda",
+      "page": 28
+     }
+    },
+    {
+     "name": "Kilometraje",
+     "unit": "€ por km",
+     "v": 0.35,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 54",
+      "frag": "Kilometraje: La cuantía durante toda",
+      "page": 27
+     }
+    },
+    {
+     "name": "Ayuda de guardería (por hijo o hija menor de tres años)",
+     "unit": "€ al año",
+     "v": 925.0,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 56",
+      "frag": "El importe a abonar por",
+      "page": 30
+     }
+    },
+    {
+     "name": "Ayuda de formación de hijos e hijas",
+     "unit": "€ al año",
+     "v": 510.0,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 57",
+      "frag": "7. Los importes a abonar",
+      "page": 31
+     }
+    },
+    {
+     "name": "Ayuda de formación, hijos o hijas con discapacidad",
+     "unit": "€ al año",
+     "v": 3400.0,
+     "src": {
+      "doc": "BOE-A-2024-11521",
+      "where": "Artículo 57",
+      "frag": "7. Los importes a abonar",
+      "page": 31
+     }
+    }
+   ],
+   "notes": []
   }
  ]
 }

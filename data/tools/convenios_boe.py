@@ -1111,9 +1111,9 @@ def cajas():
             continue
         m = round(val / 12, 2)
         key = f"g{g}-{ROMAN.index(lab[6:]) + 1}"
-        rows.append({"key": key, "label": lab, "group": f"Grupo {g}", "annual": round(val * (12 + n_extra) / 12, 2), "page": page,
+        rows.append({"key": key, "label": lab, "group": f"Grupo {g}", "annual": round(m * (12 + n_extra), 2), "page": page,
                      "cells": {"base": val, "plus": plus[(g, lab[6:])][0]}, "pages": {"plus": plus[(g, lab[6:])][1]},
-                     "opts": [{"key": key, "label": f"Grupo {g} · {lab}", "a": round(val * (12 + n_extra) / 12, 2), "m": m, "x": m, "n": n_extra}]})
+                     "opts": [{"key": key, "label": f"Grupo {g} · {lab}", "a": round(m * (12 + n_extra), 2), "m": m, "x": m, "n": n_extra}]})
     s_an = heading_src(d, v, "Tabla salarial 2026", "Anexo 4", "2026")
     s_an["page"] = rows[0]["page"]
     s_plus = heading_src(d, v, "b) Una cuantía variable por nivel retributivo para los años 2024, 2025 y 2026", "Artículo 44.1.b", "2026")
@@ -1127,6 +1127,8 @@ def cajas():
 
     def sent(label, rx, name, unit, shown):
         x = rule(d, v, label, rx, lambda m: num(m.group(1)), shown)
+        if x["src"]["frag"] == "El personal del Grupo 2":  # those words also open a table cell earlier in the BOE page
+            x["src"]["frag"] = "El personal del Grupo 2 que realice funciones de ventanilla"
         return {"name": name, "unit": unit, "v": x["v"], "src": x["src"]}
 
     sups = [{"name": "Plus convenio: parte igual para todos", "unit": "€ al año (primer trimestre)", "v": lineal["v"], "src": lineal["src"]},
@@ -1177,11 +1179,93 @@ def cajas():
     return data
 
 
+# ---------------------------------------------------------------- ocio educativo y animación sociocultural
+
+def ocio():
+    d = Doc("BOE-A-2026-5694")
+    v = Verifier(d)
+    T = d.tables
+    HEAD = {"A": ["", "1/1/2024 a 31/12/2024", "Desde 1/1/2025 hasta publicación BOE (**)", "Desde publicación BOE a 30/9/2026", "1/10/2026 a 30/9/2027"],
+            "B": ["", "1/1/2024 a 30/9/2025", "Desde 1/1/2025 hasta Publicación BOE (**)", "Desde publicación BOE a 30/9/2026", "1/10/2026 a 30/9/2027"],
+            "C": ["", "A partir del 1/10/2027"]}
+
+    def read(tb, t):
+        """[(group, category, {col: value}, page)] in table order. A and B: 2024, 2025, publication-30/9/2026, 1/10/2026-30/9/2027."""
+        if tb["caption"] != f"TABLAS {t}" or tb["rows"][0] != HEAD[t]:
+            err(f"ocio: table {tb['n']} caption {tb['caption']!r} header {tb['rows'][0]}")
+        out, g = [], ""
+        for r in tb["rows"][2 if t != "C" else 2:]:
+            a, b = numeric_span(r)
+            if a is None:
+                continue
+            txt = [x for x in r[:len(r) - (6 if t != "C" else 1)]]
+            if len(txt) == 2:
+                g = txt[0].rstrip(".")
+            cat = txt[-1].rstrip(".")
+            page = v.row(cat, r[a:b + 1])
+            cells = r[-6:] if t != "C" else r[-1:]
+            vals = {"c": num(cells[0])} if t == "C" else {"pub": num(cells[4]), "oct": num(cells[5])}
+            out.append((g, cat, vals, page))
+        return out
+
+    A, B, Cc = read(T[0], "A"), read(T[1], "B"), read(T[2], "C")
+    # «Recepcionista / Telefonista» and «Recepcionista/Telefonista», «Experto» and «Experto/a»: the same category
+    names = lambda X: [re.sub(r"/a\b", "", re.sub(r"\s*/\s*", "/", c)) for _, c, _, _ in X]  # noqa: E731
+    if not (names(A) == names(B) == names(Cc)) or len(A) != 32:
+        err(f"ocio: the three tables do not list the same 32 categories ({len(A)}, {len(B)}, {len(Cc)})")
+    for (g, cat, a, _), (_, _, b, _), (_, _, c, _) in zip(A, B, Cc):
+        factor_check(f"ocio B {cat} 1/10/2026", b["pub"], b["oct"], 1.015)  # table B: every row +1,5 % on 1/10/2026
+        if not (a["oct"] >= a["pub"] >= b["pub"] and a["oct"] >= b["oct"] and c["c"] >= a["oct"]):
+            err(f"ocio {cat}: A {a}, B {b}, C {c} are not in the expected order")
+    rows = []
+    for k, ((g, cat, a, pa), (_, _, b, pb)) in enumerate(zip(A, B), 1):
+        key = f"c{k}"
+        rows.append({"key": key, "label": cat, "group": g, "annual": b["oct"], "page": pb,
+                     "cells": {"a1": a["pub"], "a2": a["oct"], "b1": b["pub"], "b2": b["oct"]}, "pages": {"a": pa, "b": pb},
+                     "opts": [{"key": f"{key}-b", "label": cat, "tabla": "B", "a": b["oct"]},
+                              {"key": f"{key}-a", "label": cat, "tabla": "A", "a": a["oct"]}]})
+    if len({r["key"] for r in rows}) != len(rows):
+        err("ocio: duplicate category keys")
+    s44 = heading_src(d, v, "La aplicación de las tablas salariales A. B o C", "Anexo 3", "artículo 44")
+    s44["page"] = rows[0]["pages"]["a"]
+    sA = dict(s44, where="Anexo 3, tablas A")
+    sB = dict(s44, where="Anexo 3, tablas B", page=rows[0]["pages"]["b"])
+    data = {
+        "slug": "ocio-educativo", "name": "Ocio educativo y animación sociocultural", "code": code(d),
+        "title": "IV Convenio colectivo marco estatal de ocio educativo y animación sociocultural",
+        "docs": [doc_meta(d, "convenio y tablas 2024-2027")],
+        "vigencia": {
+            "desde": rule(d, v, "Artículo 3.", r"(entra en vigor desde la fecha de su publicación en el BOE)", lambda m: d.pub, "publicación"),
+            "hasta": rule(d, v, "Artículo 3.", r"hasta el (31 de diciembre de 2027)", lambda m: "2027-12-31", "31 de diciembre de 2027"),
+        },
+        "jornada": rule(d, v, "Artículo 48.", r"será de (1742) horas de tiempo máximo de trabajo efectivo", lambda m: int(m.group(1)), "1742 horas"),
+        "jornada_semana": rule(d, v, "Artículo 48.", r"jornadas semanales de (38 horas y 30 minutos)", lambda m: "38,5", "38 horas y 30 minutos"),
+        "vacaciones": rule(d, v, "Artículo 52.", r"vacaciones retribuidas de (30) días naturales", lambda m: int(m.group(1)), "30 días naturales"),
+        "vac_unit": "naturales",
+        "pagas": rule(d, v, "Artículo 47.", r"el importe de (2) gratificaciones extraordinarias", lambda m: 12 + int(m.group(1)), "2 gratificaciones"),
+        "pagas_fechas": rule(d, v, "Artículo 47.", r"(Deben hacerse efectivas antes del 1 de julio y del 23 de diciembre)", lambda m: True, "23 de diciembre"),
+        "tabla_a": rule(d, v, "Artículo 44.", r"(cuyo inicio del expediente de contratación se haya iniciado con posterioridad a la publicación del convenio)",
+                        lambda m: True, "contratación"),
+        "tabla_b": rule(d, v, "Artículo 44.", r"(no incluidos en el párrafo anterior)", lambda m: True, "párrafo anterior"),
+        "tabla_c": rule(d, v, "Artículo 44.", r"A partir del día (1 de octubre de 2027)", lambda m: "2027-10-01", "1 de octubre de 2027"),
+        "transit": rule(d, v, "Artículo 43.", r"(queda integrado en el Salario Base)", lambda m: True, "integrado"),
+        "festivo": rule(d, v, "Artículo 39.", r"equivalente al incremento del (40) % del salario base", lambda m: int(m.group(1)), "40 %"),
+        "nocturnidad": rule(d, v, "Artículo 40.", r"con el incremento del (15) % del salario base", lambda m: int(m.group(1)), "15 %"),
+        "responsabilidad": rule(d, v, "Artículo 41.", r"en cuantía del (10) % de su salario base", lambda m: int(m.group(1)), "10 %"),
+        "pernocta": rule(d, v, "Artículo 42.", r"Su retribución será de (22) euros brutos por cada día", lambda m: int(m.group(1)), "22 euros"),
+        "extra": rule(d, v, "Artículo 50.", r"compensación equivalente en ambos supuestos del (45) % de incremento", lambda m: int(m.group(1)), "45 %"),
+        "srcA": sA, "srcB": sB,
+        "years": {"2026": {"src": sB, "rows": rows, "cols": [("a1", "A"), ("a2", "A"), ("b1", "B"), ("b2", "B")]}},
+        "notes": [],
+    }
+    return data
+
+
 # discapacidad() is not enabled: in the BOE tables of BOE-A-2025-7169 (XML and PDF agree) three «SB+N1» or
 # «SB+N1+N2» cells are not the sum of their parts: 2026 Técnico Superior nivel 1 (1.651,52, the parts give 1.651,72),
 # 2026 Operario (1.181,96, the parts give 1.181,46) and 2027 Operario (1.125,01, the parts give 1.125,03). Enable it
 # when a correction is published.
-BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia, banca]
+BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia, banca, cajas]
 
 
 def main():
