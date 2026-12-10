@@ -468,6 +468,8 @@ PAGAS_NOTE = {
     "cajas-ahorros": "Fijas: las 12 mensualidades de la tabla, las gratificaciones de julio y Navidad (una mensualidad cada una), dos "
                      "mensualidades de «estímulo a la producción» y una y media de participación en beneficios que se paga siempre. "
                      "Además, según los resultados de la caja, una o una y media más.",
+    "ocio-educativo": "Doce mensualidades y dos pagas extra de una mensualidad de salario base cada una, que se cobran antes del 1 de "
+                      "julio y del 23 de diciembre. Se pueden prorratear en las 12 mensualidades si las dos partes lo acuerdan.",
 }
 
 JORNADA_TXT = {

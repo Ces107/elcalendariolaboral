@@ -9388,6 +9388,1220 @@
     }
    ],
    "notes": []
+  },
+  {
+   "slug": "ocio-educativo",
+   "name": "Ocio educativo y animación sociocultural",
+   "code": "99100055012011",
+   "title": "IV Convenio colectivo marco estatal de ocio educativo y animación sociocultural",
+   "docs": [
+    {
+     "id": "BOE-A-2026-5694",
+     "role": "convenio y tablas 2024-2027",
+     "title": "Resolución de 25 de febrero de 2026, de la Dirección General de Trabajo, por la que se registra y publica el IV Convenio colectivo marco estatal de ocio educativo y animación sociocultural.",
+     "pub": "2026-03-11",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5694",
+     "pdf": "https://www.boe.es/boe/dias/2026/03/11/pdfs/BOE-A-2026-5694.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2026-03-11",
+     "quote": "El presente convenio entra en vigor desde la fecha de su publicación en el BOE hasta el 31 de diciembre de 2027, fecha en la cual, se entenderá que se prorroga año por año hasta la firma del próximo.",
+     "src": {
+      "doc": "BOE-A-2026-5694",
+      "where": "Artículo 3",
+      "frag": "El presente convenio entra en",
+      "page": 2
+     }
+    },
+    "hasta": {
+     "v": "2027-12-31",
+     "quote": "El presente convenio entra en vigor desde la fecha de su publicación en el BOE hasta el 31 de diciembre de 2027, fecha en la cual, se entenderá que se prorroga año por año hasta la firma del próximo.",
+     "src": {
+      "doc": "BOE-A-2026-5694",
+      "where": "Artículo 3",
+      "frag": "El presente convenio entra en",
+      "page": 2
+     }
+    }
+   },
+   "jornada": {
+    "v": 1742,
+    "quote": "Desde la entrada en vigor del presente convenio la jornada de trabajo en cómputo anual será de 1742 horas de tiempo máximo de trabajo efectivo, de dedicación, distribuidas en jornadas semanales de 38 horas y 30 minutos de tiempo máximo de trabajo efectivo.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 48",
+     "frag": "Desde la entrada en vigor",
+     "page": 27
+    }
+   },
+   "jornada_semana": {
+    "v": "38,5",
+    "quote": "Desde la entrada en vigor del presente convenio la jornada de trabajo en cómputo anual será de 1742 horas de tiempo máximo de trabajo efectivo, de dedicación, distribuidas en jornadas semanales de 38 horas y 30 minutos de tiempo máximo de trabajo efectivo.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 48",
+     "frag": "Desde la entrada en vigor",
+     "page": 27
+    }
+   },
+   "vacaciones": {
+    "v": 30,
+    "quote": "Todas las personas trabajadoras afectadas por este convenio han de disfrutar, por cada año completo de servicio activo, unas vacaciones retribuidas de 30 días naturales.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 52",
+     "frag": "Todas las personas trabajadoras afectadas",
+     "page": 29
+    }
+   },
+   "vac_unit": "naturales",
+   "pagas": {
+    "v": 14,
+    "quote": "Las personas trabajadoras comprendidas en el ámbito de aplicación del presente convenio deben percibir, como complemento periódico de vencimiento superior a un mes, el importe de 2 gratificaciones extraordinarias, equivalentes cada una a una mensualidad de salario base y la parte proporcional de los complementos específicos en media anual.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 47",
+     "frag": "Las personas trabajadoras comprendidas en",
+     "page": 27
+    }
+   },
+   "pagas_fechas": {
+    "v": true,
+    "quote": "Deben hacerse efectivas antes del 1 de julio y del 23 de diciembre.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 47",
+     "frag": "Deben hacerse efectivas antes del",
+     "page": 27
+    }
+   },
+   "tabla_a": {
+    "v": true,
+    "quote": "Las tablas recogidas en el anexo 3 Tabla A), se aplicarán a los salarios de las personas trabajadoras que presten servicios en todos aquellos recursos, programas o servicios de contratación pública, realizada bajo cualquiera de las modalidades previstas en el ordenamiento jurídico vigente (subvención, contrato, concierto, convenio, acuerdo marco u otras fórmulas legales), cuyo inicio del expediente de contratación se haya iniciado con posterioridad a la publicación del convenio en el «Boletín Oficial del Estado», aunque su fecha de efectos económicos solo tendrá lugar desde la fecha en que se inicie la ejecución de los nuevos contratos o subvenciones derivados de los indicados procedimientos de licitación o contratación.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 44",
+     "frag": "Las tablas recogidas en el anexo 3 Tabla",
+     "page": 25
+    }
+   },
+   "tabla_b": {
+    "v": true,
+    "quote": "Las tablas recogidas en el anexo 3, Tabla B), se aplicarán a los salarios de las personas trabajadoras que presten servicios en actividades, programas, actuaciones y demás acciones contempladas en los ámbitos del convenio no incluidos en el párrafo anterior.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 44",
+     "frag": "Las tablas recogidas en el anexo 3,",
+     "page": 25
+    }
+   },
+   "tabla_c": {
+    "v": "2027-10-01",
+    "quote": "A partir del día 1 de octubre de 2027, las tablas de aplicación a los salarios de todas las personas trabajadoras incluidas en el ámbito funcional del presente convenio serán las que figuran en el anexo 3, Tabla C) del presente Convenio Colectivo.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 44",
+     "frag": "A partir del día 1 de octubre",
+     "page": 26
+    }
+   },
+   "transit": {
+    "v": true,
+    "quote": "A partir de la publicación del presente IV convenio Colectivo en el BOE, el Complemento de Dedicación que se venía abonando, queda integrado en el Salario Base.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 43",
+     "frag": "A partir de la publicación del presente IV convenio",
+     "page": 25
+    }
+   },
+   "festivo": {
+    "v": 40,
+    "quote": "Al personal que haya de prestar servicios los días de su descanso semanal y festivos, establecidos en su calendario laboral, se le compensará con un complemento salarial por cada día de su descanso semanal o festivo establecido en su calendario laboral, equivalente al incremento del 40 % del salario base por cada día trabajado en estas condiciones, sin perjuicio de que disfrute del descanso compensatorio de los fijados como de trabajo en el calendario laboral de cada persona trabajadora.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 39",
+     "frag": "Al personal que haya de",
+     "page": 23
+    }
+   },
+   "nocturnidad": {
+    "v": 15,
+    "quote": "Dichas horas se satisfarán con el incremento del 15 % del salario base.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 40",
+     "frag": "Dichas horas se satisfarán con",
+     "page": 24
+    }
+   },
+   "responsabilidad": {
+    "v": 10,
+    "quote": "Sólo se ha de percibir durante el tiempo que se esté ocupando un puesto de trabajo o desarrollando tareas de las características mencionadas, en cuantía del 10 % de su salario base.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 41",
+     "frag": "Sólo se ha de percibir",
+     "page": 24
+    }
+   },
+   "pernocta": {
+    "v": 22,
+    "quote": "Su retribución será de 22 euros brutos por cada día de prestación de servicio.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 42",
+     "frag": "Su retribución será de 22",
+     "page": 25
+    }
+   },
+   "extra": {
+    "v": 45,
+    "quote": "En caso de necesidad de la realización de horas extraordinarias, su realización tendrá un carácter voluntario y su compensación, como criterio general, debe ser mediante el otorgamiento de descansos o, por mutuo acuerdo entre las partes, mediante la retribución económica en el mes siguiente a su realización, con la compensación equivalente en ambos supuestos del 45 % de incremento respecto a la hora ordinaria correspondiente.",
+    "src": {
+     "doc": "BOE-A-2026-5694",
+     "where": "Artículo 50",
+     "frag": "En caso de necesidad de",
+     "page": 28
+    }
+   },
+   "srcA": {
+    "doc": "BOE-A-2026-5694",
+    "where": "Anexo 3, tablas A",
+    "frag": "La aplicación de las tablas",
+    "page": 65
+   },
+   "srcB": {
+    "doc": "BOE-A-2026-5694",
+    "where": "Anexo 3, tablas B",
+    "frag": "La aplicación de las tablas",
+    "page": 67
+   },
+   "years": {
+    "2026": {
+     "src": {
+      "doc": "BOE-A-2026-5694",
+      "where": "Anexo 3, tablas B",
+      "frag": "La aplicación de las tablas",
+      "page": 67
+     },
+     "rows": [
+      {
+       "key": "c1",
+       "label": "Director/a Gerente",
+       "group": "Grupo I. Personal Directivo",
+       "annual": 22519.41,
+       "page": 67,
+       "cells": {
+        "a1": 23984.49,
+        "a2": 24704.03,
+        "b1": 22186.61,
+        "b2": 22519.41
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c1-b",
+         "label": "Director/a Gerente",
+         "tabla": "B",
+         "a": 22519.41
+        },
+        {
+         "key": "c1-a",
+         "label": "Director/a Gerente",
+         "tabla": "A",
+         "a": 24704.03
+        }
+       ]
+      },
+      {
+       "key": "c2",
+       "label": "Jefe/a de Departamento",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 20094.19,
+       "page": 67,
+       "cells": {
+        "a1": 21401.49,
+        "a2": 22043.53,
+        "b1": 19797.23,
+        "b2": 20094.19
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c2-b",
+         "label": "Jefe/a de Departamento",
+         "tabla": "B",
+         "a": 20094.19
+        },
+        {
+         "key": "c2-a",
+         "label": "Jefe/a de Departamento",
+         "tabla": "A",
+         "a": 22043.53
+        }
+       ]
+      },
+      {
+       "key": "c3",
+       "label": "Director/a de programas y equipamientos",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 20094.19,
+       "page": 67,
+       "cells": {
+        "a1": 21401.49,
+        "a2": 22043.53,
+        "b1": 19797.23,
+        "b2": 20094.19
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c3-b",
+         "label": "Director/a de programas y equipamientos",
+         "tabla": "B",
+         "a": 20094.19
+        },
+        {
+         "key": "c3-a",
+         "label": "Director/a de programas y equipamientos",
+         "tabla": "A",
+         "a": 22043.53
+        }
+       ]
+      },
+      {
+       "key": "c4",
+       "label": "Coordinador/a de proyectos pedagógicos de ocio y tiempo libre",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 19376.54,
+       "page": 67,
+       "cells": {
+        "a1": 20637.15,
+        "a2": 21256.27,
+        "b1": 19090.19,
+        "b2": 19376.54
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c4-b",
+         "label": "Coordinador/a de proyectos pedagógicos de ocio y tiempo libre",
+         "tabla": "B",
+         "a": 19376.54
+        },
+        {
+         "key": "c4-a",
+         "label": "Coordinador/a de proyectos pedagógicos de ocio y tiempo libre",
+         "tabla": "A",
+         "a": 21256.27
+        }
+       ]
+      },
+      {
+       "key": "c5",
+       "label": "Titulado/a de Grado",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 19376.54,
+       "page": 67,
+       "cells": {
+        "a1": 20440.61,
+        "a2": 21053.83,
+        "b1": 19090.19,
+        "b2": 19376.54
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c5-b",
+         "label": "Titulado/a de Grado",
+         "tabla": "B",
+         "a": 19376.54
+        },
+        {
+         "key": "c5-a",
+         "label": "Titulado/a de Grado",
+         "tabla": "A",
+         "a": 21053.83
+        }
+       ]
+      },
+      {
+       "key": "c6",
+       "label": "Técnico/a de Gestión",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 19376.54,
+       "page": 67,
+       "cells": {
+        "a1": 20440.61,
+        "a2": 21053.83,
+        "b1": 19090.19,
+        "b2": 19376.54
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c6-b",
+         "label": "Técnico/a de Gestión",
+         "tabla": "B",
+         "a": 19376.54
+        },
+        {
+         "key": "c6-a",
+         "label": "Técnico/a de Gestión",
+         "tabla": "A",
+         "a": 21053.83
+        }
+       ]
+      },
+      {
+       "key": "c7",
+       "label": "Titulado de Grado/ Técnico de atención especializada en yacimientos arqueológicos y centros de interpretación patrimonial y museístico asociados a los mismos",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 19376.54,
+       "page": 67,
+       "cells": {
+        "a1": 20440.61,
+        "a2": 21053.83,
+        "b1": 19090.19,
+        "b2": 19376.54
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c7-b",
+         "label": "Titulado de Grado/ Técnico de atención especializada en yacimientos arqueológicos y centros de interpretación patrimonial y museístico asociados a los mismos",
+         "tabla": "B",
+         "a": 19376.54
+        },
+        {
+         "key": "c7-a",
+         "label": "Titulado de Grado/ Técnico de atención especializada en yacimientos arqueológicos y centros de interpretación patrimonial y museístico asociados a los mismos",
+         "tabla": "A",
+         "a": 21053.83
+        }
+       ]
+      },
+      {
+       "key": "c8",
+       "label": "Titulado de grado en Biblioteca/ Técnico en gestión/ Técnico de atención especializada Dinamizador de Biblioteca",
+       "group": "Grupo II. Personal Directivo y de Gestión",
+       "annual": 19376.54,
+       "page": 67,
+       "cells": {
+        "a1": 20440.61,
+        "a2": 21053.83,
+        "b1": 19090.19,
+        "b2": 19376.54
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c8-b",
+         "label": "Titulado de grado en Biblioteca/ Técnico en gestión/ Técnico de atención especializada Dinamizador de Biblioteca",
+         "tabla": "B",
+         "a": 19376.54
+        },
+        {
+         "key": "c8-a",
+         "label": "Titulado de grado en Biblioteca/ Técnico en gestión/ Técnico de atención especializada Dinamizador de Biblioteca",
+         "tabla": "A",
+         "a": 21053.83
+        }
+       ]
+      },
+      {
+       "key": "c9",
+       "label": "Técnico/a Especialista",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 18658.89,
+       "page": 67,
+       "cells": {
+        "a1": 19872.81,
+        "a2": 20468.99,
+        "b1": 18383.14,
+        "b2": 18658.89
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c9-b",
+         "label": "Técnico/a Especialista",
+         "tabla": "B",
+         "a": 18658.89
+        },
+        {
+         "key": "c9-a",
+         "label": "Técnico/a Especialista",
+         "tabla": "A",
+         "a": 20468.99
+        }
+       ]
+      },
+      {
+       "key": "c10",
+       "label": "Técnico/a Especialista Auxiliar de biblioteca",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 18658.89,
+       "page": 67,
+       "cells": {
+        "a1": 19872.81,
+        "a2": 20468.99,
+        "b1": 18383.14,
+        "b2": 18658.89
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c10-b",
+         "label": "Técnico/a Especialista Auxiliar de biblioteca",
+         "tabla": "B",
+         "a": 18658.89
+        },
+        {
+         "key": "c10-a",
+         "label": "Técnico/a Especialista Auxiliar de biblioteca",
+         "tabla": "A",
+         "a": 20468.99
+        }
+       ]
+      },
+      {
+       "key": "c11",
+       "label": "Animador/a Sociocultural",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 17838.13,
+       "page": 67,
+       "cells": {
+        "a1": 19089.12,
+        "a2": 19661.8,
+        "b1": 17574.51,
+        "b2": 17838.13
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c11-b",
+         "label": "Animador/a Sociocultural",
+         "tabla": "B",
+         "a": 17838.13
+        },
+        {
+         "key": "c11-a",
+         "label": "Animador/a Sociocultural",
+         "tabla": "A",
+         "a": 19661.8
+        }
+       ]
+      },
+      {
+       "key": "c12",
+       "label": "Mediador/a Intercultural Educativo",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 18222.7,
+       "page": 67,
+       "cells": {
+        "a1": 19685.51,
+        "a2": 20276.07,
+        "b1": 17953.4,
+        "b2": 18222.7
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c12-b",
+         "label": "Mediador/a Intercultural Educativo",
+         "tabla": "B",
+         "a": 18222.7
+        },
+        {
+         "key": "c12-a",
+         "label": "Mediador/a Intercultural Educativo",
+         "tabla": "A",
+         "a": 20276.07
+        }
+       ]
+      },
+      {
+       "key": "c13",
+       "label": "Experto en Talleres o Tallerista",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 17320.04,
+       "page": 67,
+       "cells": {
+        "a1": 18534.7,
+        "a2": 19090.74,
+        "b1": 17064.08,
+        "b2": 17320.04
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c13-b",
+         "label": "Experto en Talleres o Tallerista",
+         "tabla": "B",
+         "a": 17320.04
+        },
+        {
+         "key": "c13-a",
+         "label": "Experto en Talleres o Tallerista",
+         "tabla": "A",
+         "a": 19090.74
+        }
+       ]
+      },
+      {
+       "key": "c14",
+       "label": "Informador/a Juvenil",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 16864.75,
+       "page": 67,
+       "cells": {
+        "a1": 17876.42,
+        "a2": 18412.71,
+        "b1": 16615.52,
+        "b2": 16864.75
+       },
+       "pages": {
+        "a": 65,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c14-b",
+         "label": "Informador/a Juvenil",
+         "tabla": "B",
+         "a": 16864.75
+        },
+        {
+         "key": "c14-a",
+         "label": "Informador/a Juvenil",
+         "tabla": "A",
+         "a": 18412.71
+        }
+       ]
+      },
+      {
+       "key": "c15",
+       "label": "Informador/a",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 16824.64,
+       "page": 67,
+       "cells": {
+        "a1": 17419.94,
+        "a2": 17942.54,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c15-b",
+         "label": "Informador/a",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c15-a",
+         "label": "Informador/a",
+         "tabla": "A",
+         "a": 17942.54
+        }
+       ]
+      },
+      {
+       "key": "c16",
+       "label": "Mediador/a cultural",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 18222.7,
+       "page": 67,
+       "cells": {
+        "a1": 19408.25,
+        "a2": 19990.49,
+        "b1": 17953.4,
+        "b2": 18222.7
+       },
+       "pages": {
+        "a": 66,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c16-b",
+         "label": "Mediador/a cultural",
+         "tabla": "B",
+         "a": 18222.7
+        },
+        {
+         "key": "c16-a",
+         "label": "Mediador/a cultural",
+         "tabla": "A",
+         "a": 19990.49
+        }
+       ]
+      },
+      {
+       "key": "c17",
+       "label": "Taquillero/a",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 16824.64,
+       "page": 67,
+       "cells": {
+        "a1": 17088.13,
+        "a2": 17600.78,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c17-b",
+         "label": "Taquillero/a",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c17-a",
+         "label": "Taquillero/a",
+         "tabla": "A",
+         "a": 17600.78
+        }
+       ]
+      },
+      {
+       "key": "c18",
+       "label": "Controlador/a de salas",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 16824.64,
+       "page": 67,
+       "cells": {
+        "a1": 16841.26,
+        "a2": 17262.29,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c18-b",
+         "label": "Controlador/a de salas",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c18-a",
+         "label": "Controlador/a de salas",
+         "tabla": "A",
+         "a": 17262.29
+        }
+       ]
+      },
+      {
+       "key": "c19",
+       "label": "Coordinador/a de actividades y proyectos de centro",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 17056.37,
+       "page": 67,
+       "cells": {
+        "a1": 18252.54,
+        "a2": 18800.12,
+        "b1": 16804.31,
+        "b2": 17056.37
+       },
+       "pages": {
+        "a": 66,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c19-b",
+         "label": "Coordinador/a de actividades y proyectos de centro",
+         "tabla": "B",
+         "a": 17056.37
+        },
+        {
+         "key": "c19-a",
+         "label": "Coordinador/a de actividades y proyectos de centro",
+         "tabla": "A",
+         "a": 18800.12
+        }
+       ]
+      },
+      {
+       "key": "c20",
+       "label": "Monitor/a de ocio educativo y Tiempo Libre",
+       "group": "Grupo III. Personal de atención directa en equipamientos de cultura de proximidad, servicios de ocio educativo y servicios socioculturales",
+       "annual": 16824.64,
+       "page": 67,
+       "cells": {
+        "a1": 17502.89,
+        "a2": 18027.98,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 67
+       },
+       "opts": [
+        {
+         "key": "c20-b",
+         "label": "Monitor/a de ocio educativo y Tiempo Libre",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c20-a",
+         "label": "Monitor/a de ocio educativo y Tiempo Libre",
+         "tabla": "A",
+         "a": 18027.98
+        }
+       ]
+      },
+      {
+       "key": "c21",
+       "label": "Coordinador/a de actividades y proyectos de centro que conlleven pernocta de los usuarios",
+       "group": "Grupo IV. Personal de atención directa en servicios de casas de colonias y campamentos que conlleven pernocta de los usuarios",
+       "annual": 17056.37,
+       "page": 68,
+       "cells": {
+        "a1": 17815.88,
+        "a2": 18172.2,
+        "b1": 16804.31,
+        "b2": 17056.37
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c21-b",
+         "label": "Coordinador/a de actividades y proyectos de centro que conlleven pernocta de los usuarios",
+         "tabla": "B",
+         "a": 17056.37
+        },
+        {
+         "key": "c21-a",
+         "label": "Coordinador/a de actividades y proyectos de centro que conlleven pernocta de los usuarios",
+         "tabla": "A",
+         "a": 18172.2
+        }
+       ]
+      },
+      {
+       "key": "c22",
+       "label": "Monitor/a de ocio educativo y Tiempo Libre que conlleven pernocta de los usuarios",
+       "group": "Grupo IV. Personal de atención directa en servicios de casas de colonias y campamentos que conlleven pernocta de los usuarios",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 16922.23,
+        "a2": 17260.67,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c22-b",
+         "label": "Monitor/a de ocio educativo y Tiempo Libre que conlleven pernocta de los usuarios",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c22-a",
+         "label": "Monitor/a de ocio educativo y Tiempo Libre que conlleven pernocta de los usuarios",
+         "tabla": "A",
+         "a": 17260.67
+        }
+       ]
+      },
+      {
+       "key": "c23",
+       "label": "Agente comercial",
+       "group": "Grupo V. Personal de Administración",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 17336.99,
+        "a2": 17857.1,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c23-b",
+         "label": "Agente comercial",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c23-a",
+         "label": "Agente comercial",
+         "tabla": "A",
+         "a": 17857.1
+        }
+       ]
+      },
+      {
+       "key": "c24",
+       "label": "Oficial Administrativo",
+       "group": "Grupo V. Personal de Administración",
+       "annual": 17161.13,
+       "page": 68,
+       "cells": {
+        "a1": 17429.9,
+        "a2": 17865.65,
+        "b1": 16907.52,
+        "b2": 17161.13
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c24-b",
+         "label": "Oficial Administrativo",
+         "tabla": "B",
+         "a": 17161.13
+        },
+        {
+         "key": "c24-a",
+         "label": "Oficial Administrativo",
+         "tabla": "A",
+         "a": 17865.65
+        }
+       ]
+      },
+      {
+       "key": "c25",
+       "label": "Auxiliar Administrativo",
+       "group": "Grupo V. Personal de Administración",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 17088.13,
+        "a2": 17515.34,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c25-b",
+         "label": "Auxiliar Administrativo",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c25-a",
+         "label": "Auxiliar Administrativo",
+         "tabla": "A",
+         "a": 17515.34
+        }
+       ]
+      },
+      {
+       "key": "c26",
+       "label": "Recepcionista / Telefonista",
+       "group": "Grupo V. Personal de Administración",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 17088.13,
+        "a2": 17515.34,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c26-b",
+         "label": "Recepcionista / Telefonista",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c26-a",
+         "label": "Recepcionista / Telefonista",
+         "tabla": "A",
+         "a": 17515.34
+        }
+       ]
+      },
+      {
+       "key": "c27",
+       "label": "Cocinero/a",
+       "group": "Grupo VI. Personal de Servicios Generales",
+       "annual": 17000.77,
+       "page": 68,
+       "cells": {
+        "a1": 18569.28,
+        "a2": 19126.36,
+        "b1": 16749.53,
+        "b2": 17000.77
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c27-b",
+         "label": "Cocinero/a",
+         "tabla": "B",
+         "a": 17000.77
+        },
+        {
+         "key": "c27-a",
+         "label": "Cocinero/a",
+         "tabla": "A",
+         "a": 19126.36
+        }
+       ]
+      },
+      {
+       "key": "c28",
+       "label": "Ayudante/a de cocina",
+       "group": "Grupo VI. Personal de Servicios Generales",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 17005.18,
+        "a2": 17515.34,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c28-b",
+         "label": "Ayudante/a de cocina",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c28-a",
+         "label": "Ayudante/a de cocina",
+         "tabla": "A",
+         "a": 17515.34
+        }
+       ]
+      },
+      {
+       "key": "c29",
+       "label": "Empleado/a de Mantenimiento",
+       "group": "Grupo VI. Personal de Servicios Generales",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 17005.18,
+        "a2": 17515.34,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c29-b",
+         "label": "Empleado/a de Mantenimiento",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c29-a",
+         "label": "Empleado/a de Mantenimiento",
+         "tabla": "A",
+         "a": 17515.34
+        }
+       ]
+      },
+      {
+       "key": "c30",
+       "label": "Conductor/a",
+       "group": "Grupo VI. Personal de Servicios Generales",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 16922.23,
+        "a2": 17429.9,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c30-b",
+         "label": "Conductor/a",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c30-a",
+         "label": "Conductor/a",
+         "tabla": "A",
+         "a": 17429.9
+        }
+       ]
+      },
+      {
+       "key": "c31",
+       "label": "Empleado/a de Limpieza",
+       "group": "Grupo VI. Personal de Servicios Generales",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 16922.23,
+        "a2": 17429.9,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c31-b",
+         "label": "Empleado/a de Limpieza",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c31-a",
+         "label": "Empleado/a de Limpieza",
+         "tabla": "A",
+         "a": 17429.9
+        }
+       ]
+      },
+      {
+       "key": "c32",
+       "label": "Auxiliar de Servicios Generales",
+       "group": "Grupo VI. Personal de Servicios Generales",
+       "annual": 16824.64,
+       "page": 68,
+       "cells": {
+        "a1": 16922.23,
+        "a2": 17429.9,
+        "b1": 16576.0,
+        "b2": 16824.64
+       },
+       "pages": {
+        "a": 66,
+        "b": 68
+       },
+       "opts": [
+        {
+         "key": "c32-b",
+         "label": "Auxiliar de Servicios Generales",
+         "tabla": "B",
+         "a": 16824.64
+        },
+        {
+         "key": "c32-a",
+         "label": "Auxiliar de Servicios Generales",
+         "tabla": "A",
+         "a": 17429.9
+        }
+       ]
+      }
+     ],
+     "cols": [
+      [
+       "a1",
+       "A"
+      ],
+      [
+       "a2",
+       "A"
+      ],
+      [
+       "b1",
+       "B"
+      ],
+      [
+       "b2",
+       "B"
+      ]
+     ]
+    }
+   },
+   "notes": []
   }
  ]
 }

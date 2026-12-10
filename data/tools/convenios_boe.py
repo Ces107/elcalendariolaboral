@@ -1258,6 +1258,8 @@ def ocio():
         "years": {"2026": {"src": sB, "rows": rows, "cols": [("a1", "A"), ("a2", "A"), ("b1", "B"), ("b2", "B")]}},
         "notes": [],
     }
+    # the footnote under tables A and B starts with the same words: point at the article's own wording
+    data["transit"]["src"]["frag"] = "A partir de la publicación del presente IV convenio"
     return data
 
 
@@ -1265,7 +1267,7 @@ def ocio():
 # «SB+N1+N2» cells are not the sum of their parts: 2026 Técnico Superior nivel 1 (1.651,52, the parts give 1.651,72),
 # 2026 Operario (1.181,96, the parts give 1.181,46) and 2027 Operario (1.125,01, the parts give 1.125,03). Enable it
 # when a correction is published.
-BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia, banca, cajas]
+BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia, banca, cajas, ocio]
 
 
 def main():
