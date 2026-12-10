@@ -68,7 +68,7 @@ MON_EN = ["January", "February", "March", "April", "May", "June", "July", "Augus
 
 # ---------------------------------------------------------------- registry
 
-# Published tools (17 Nov 2026, topical focus): only what a visitor of a Spanish
+# Published tools (17 Nov 2026, topical focus; 10 Dec 2026: generic date toys out too): only what a visitor of a Spanish
 # working-calendar site needs: work and payroll calculators, date/calendar tools, school-calendar tools. The ~85
 # unrelated calculators (cooking, DIY, sport, e-commerce...) and the 50 English tools stay as source files but are NOT
 # built, listed or put in the sitemap. HT_ONLY (environment) still overrides this for development.
@@ -76,8 +76,7 @@ KEEP = frozenset("""
 cuadrante-turnos registro-jornada calculadora-vacaciones calculadora-finiquito calculadora-paro cuota-autonomos-2026
 horas-conduccion-tacografo fecha-jubilacion carta-baja-voluntaria permiso-nacimiento trienios-funcionarios
 dias-asuntos-propios smi-jornada-parcial coste-empleada-hogar antiguedad-empresa horas-extra kilometraje-dietas
-dias-entre-fechas edad-exacta fecha-semana-santa dia-de-la-semana cuenta-atras anos-bisiestos horas-entre-horas
-horario-escolar dias-lectivos-restantes
+dias-entre-fechas fecha-semana-santa horario-escolar dias-lectivos-restantes
 """.split())
 
 _TOOLS = None
