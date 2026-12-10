@@ -39,6 +39,7 @@ LEGACY = [
     {"path": "dias-habiles/", "name": "Días hábiles entre fechas", "cat": "fechas", "icon": "calendar-stats", "k": "plazos laborables"},
     {"path": "dias-laborables-2027/", "name": "Días laborables 2027", "cat": "trabajo", "icon": "briefcase", "k": "horas año"},
     {"path": "vacaciones-2027/", "name": "Maximizar vacaciones 2027", "cat": "trabajo", "icon": "calendar-event", "k": "puentes optimizar"},
+    {"path": "convenios/", "name": "Tablas salariales de convenios", "cat": "trabajo", "icon": "receipt-euro", "k": "convenio colectivo salario sueldo contact center seguridad privada vigilante consultoría tic"},
     {"path": "semana/", "name": "Número de semana", "cat": "fechas", "icon": "calendar-week", "k": "iso semana"},
     {"path": "cambio-de-hora/", "name": "Cambio de hora", "cat": "fechas", "icon": "clock-hour-4", "k": "horario verano invierno"},
 ]
@@ -571,6 +572,7 @@ def footer_items():
     """<li> items for the footer 'Utilidades' block: the hub and the top work tools."""
     top = [t for t in registry() if t["lang"] == "es" and t.get("footer")]
     li = "".join(f'<li><a href="{B.ASSETS}{path(t)}"{"" if B.LANG == "es" else " hreflang=es lang=es"}>{E(t["name"])}</a></li>' for t in top)
+    li += f'<li><a href="{B.ASSETS}convenios/"{"" if B.LANG == "es" else " hreflang=es lang=es"}>Tablas salariales de convenios</a></li>'
     return li + f'<li><a href="{B.ASSETS}{HUB["es"]}"{"" if B.LANG == "es" else " hreflang=es lang=es"}>{"Todas las utilidades" if B.LANG == "es" else "Utilidades"} →</a></li>'
 
 

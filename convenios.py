@@ -1,0 +1,482 @@
+"""Convenios colectivos: /convenios/ (hub) and /convenios/<slug>/ (one per convenio), Spanish only.
+
+Data: data/convenios.json, written by data/tools/convenios_boe.py from the BOE XML and checked against the BOE PDF.
+Every number on the pages comes from that file and links to its place in the BOE: the HTML text of the document with a
+text fragment (#:~:text=, Chrome/Edge/Safari jump to the sentence; other browsers open the document) and the PDF page
+(#page=N). Derived numbers (monthly pay = annual / 14, part time) say how they are computed.
+
+Integration (build.py, Spanish build, after pages.write_pages, like analisis.py and datos.py):
+
+    pages_written += convenios.write(sys.modules[__name__], data, fix)      # [(path, lastmod, ["es"])]
+
+Standalone preview (real head/footer, assets hashed like the last full build): python convenios.py
+"""
+import json
+import re
+import sys
+from pathlib import Path
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parent
+HUB = "convenios/"
+B = None
+OUT = None
+E = None
+
+# Plain titles and intros, one per convenio slug. Numbers inside the intros are filled from the data.
+TXT = {
+    "contact-center": {
+        "short": "Contact center",
+        "h1": "Convenio de contact center: tablas salariales {years}",
+        "title": "Convenio de contact center {years}: tablas salariales y pluses",
+        "desc": "Salario de cada nivel del convenio estatal de contact center en {years}, jornada, vacaciones y pluses, con enlace al BOE de cada cifra y calculadora.",
+        "intro": "El convenio estatal de contact center (antes telemarketing) fija el sueldo mínimo de quien trabaja en atención "
+                 "telefónica y centros de contacto: teleoperadores, gestores telefónicos, coordinadores, supervisores y personal "
+                 "técnico y de oficina. Estas son las tablas de {years} que publicó el BOE, con la jornada, las vacaciones y los pluses.",
+        "who": "teleoperador/a",
+    },
+    "seguridad-privada": {
+        "short": "Seguridad privada",
+        "h1": "Convenio de seguridad privada: tablas salariales {years}",
+        "title": "Convenio de seguridad privada {years}: tablas salariales",
+        "desc": "Salario de vigilantes y demás categorías del convenio estatal de seguridad privada en {years}: pluses, jornada y vacaciones, con enlace al BOE.",
+        "intro": "El convenio estatal de empresas de seguridad cubre a vigilantes, escoltas, personal de transporte de fondos, "
+                 "operadores de central, técnicos de sistemas y personal de oficina. El convenio actual va de 2026 a 2030 y trae "
+                 "las tablas de cada año; aquí están las de {years}, con los pluses, la jornada y las vacaciones.",
+        "who": "vigilante",
+    },
+    "consultoria-tic": {
+        "short": "Consultoría y TIC",
+        "h1": "Convenio de consultoría y TIC: tablas salariales {years}",
+        "title": "Convenio de consultoría y TIC {years}: tablas salariales",
+        "desc": "Salario por área, grupo y nivel del convenio estatal de consultoría, tecnologías de la información y estudios de mercado en {years}, con enlace al BOE.",
+        "intro": "El convenio estatal de consultoría, tecnologías de la información y estudios de mercado se aplica a consultoras, "
+                 "empresas de servicios informáticos y de programación, centros de atención a usuarios (CAU) y empresas de estudios "
+                 "de mercado. El sueldo depende del área, el grupo y el nivel que figuren en tu contrato o tu nómina. Estas son las "
+                 "tablas de {years}.",
+        "who": "programador/a",
+    },
+}
+ORDER = ["consultoria-tic", "seguridad-privada", "contact-center"]
+
+
+def load():
+    return json.loads((ROOT / "data" / "convenios.json").read_text("utf-8"))
+
+
+def eur(v, cents=True):
+    s = f"{v:,.2f}" if cents else f"{v:,.0f}"
+    return s.replace(",", "X").replace(".", ",").replace("X", ".") + " €"
+
+
+def dmy_num(iso):
+    y, m, d = iso.split("-")
+    return f"{d}/{m}/{y}"
+
+
+MON = ["enero", "febrero", "marzo", "abril", "mayo", "junio", "julio", "agosto", "septiembre", "octubre", "noviembre", "diciembre"]
+
+
+def dlong(iso):
+    y, m, d = iso.split("-")
+    return f"{int(d)} de {MON[int(m) - 1]} de {y}"
+
+
+class Links:
+    def __init__(self, conv):
+        self.docs = {d["id"]: d for d in conv["docs"]}
+
+    def frag_url(self, s):
+        d = self.docs[s["doc"]]
+        f = quote(s["frag"], safe="").replace("-", "%2D")
+        return f'{d["html"]}#:~:text={f}'
+
+    def pdf_url(self, s, page=None):
+        p = page or s.get("page")
+        return f'{self.docs[s["doc"]]["pdf"]}#page={p}' if p else self.docs[s["doc"]]["pdf"]
+
+    def cite(self, s):
+        """'Artículo 22 · pág. 13' as two links: the sentence in the HTML text, the page of the PDF."""
+        out = f'<a href="{E(self.frag_url(s))}" rel="noopener">{E(s["where"])}</a>'
+        if s.get("page"):
+            out += f' · <a href="{E(self.pdf_url(s))}" rel="noopener">PDF pág. {s["page"]}</a>'
+        return f'<span class="cv-src">{out} <span class="m">({E(s["doc"])})</span></span>'
+
+    def num(self, v, s, page=None, cents=True, unit=" €"):
+        txt = eur(v, cents)[:-2] + unit if unit != " €" else eur(v, cents)
+        return f'<a class="cv-n" href="{E(self.pdf_url(s, page))}" rel="noopener">{txt}</a>'
+
+
+def years_of(c):
+    return sorted(c["years"])
+
+
+def years_txt(c):
+    ys = years_of(c)
+    return " y ".join(ys)
+
+
+def short_doc(d):
+    return f'{d["id"]}, publicado el {dmy_num(d["pub"])}'
+
+
+# ---------------------------------------------------------------- per convenio
+
+def basics(c, L):
+    rows = []
+    v = c["vigencia"]
+    rows.append(("Vigencia", f'Del {dlong(v["desde"]["v"])} al {dlong(v["hasta"]["v"])}',
+                 L.cite(v["desde"]["src"]) + (" · " + L.cite(v["hasta"]["src"]) if v["hasta"]["src"]["where"] != v["desde"]["src"]["where"] else "")))
+    j = c["jornada"]
+    extra = ""
+    if "jornada_semana" in c:
+        extra = f' ({c["jornada_semana"]["v"]} horas a la semana)'
+    if "jornada_mes" in c:
+        extra = f' ({c["jornada_mes"]["v"]} horas al mes)'
+    if "intensiva" in c:
+        extra = ", con jornada intensiva en agosto"
+    rows.append(("Jornada máxima", f'{j["v"]:,} horas al año'.replace(",", ".") + extra, L.cite(j["src"])))
+    va = c["vacaciones"]
+    vt = f'{va["v"]} días {c["vac_unit"]}'
+    if "vac22" in c:
+        vt += f' ({c["vac22"]["v"]} si la empresa da dos o más meses de jornada intensiva o dos o más días libres además de los festivos)'
+    rows.append(("Vacaciones", vt, L.cite(va["src"])))
+    pa = c["pagas"]
+    rows.append(("Pagas al año", f'{pa["v"]}. {c["pagas_note"]}', L.cite(pa["src"])))
+    if c["slug"] == "consultoria-tic":
+        rows.append(("Antigüedad", "Trienios: los cinco primeros, del 5 % del salario base cada uno; después tres del 10 % y uno último del 5 %.",
+                     L.cite(c["antiguedad"]["src"])))
+    if c["slug"] == "seguridad-privada":
+        rows.append(("Antigüedad", "Quinquenios desde 1997 (los trienios anteriores a 1997 se mantienen congelados). El importe de cada "
+                     "quinquenio depende de la categoría y está en la tabla de pluses de abajo.", L.cite(c["antiguedad"]["src"])))
+        rows.append(("Trabajo nocturno", "El que se hace entre las 22:00 y las 6:00.", L.cite(c["jornada_nocturna"]["src"])))
+    if c["slug"] == "contact-center":
+        rows.append(("Festivos especiales", c["festivos_especiales"]["quote"].capitalize() + ".", L.cite(c["festivos_especiales"]["src"])))
+    trs = "".join(f'<tr><th scope="row">{E(a)}</th><td>{b}<br>{s}</td></tr>' for a, b, s in rows)
+    return f'<table class="tbl cv-basic"><tbody>{trs}</tbody></table>'
+
+
+def monthly_note(c, L):
+    p = c["pagas"]["src"]
+    return f'Mensual = anual ÷ {c["pagas"]["v"]} pagas ({L.cite(p)}).'
+
+
+def calc_data(c):
+    """{year: {key: [annual, ordinary month, extra pay, n extras]}} and the option list."""
+    out = {}
+    for y, Y in c["years"].items():
+        d = {}
+        for r in Y["rows"]:
+            if c["slug"] == "seguridad-privada":
+                d[r["key"]] = [r["annual"], r["cells"]["mes"], r["extra"], 3]
+            else:
+                m = round(r["annual"] / c["pagas"]["v"], 2)
+                d[r["key"]] = [r["annual"], m, m, c["pagas"]["v"] - 12]
+        out[y] = d
+    return out
+
+
+def calc_options(c):
+    first = c["years"][years_of(c)[0]]["rows"]
+    if c["slug"] == "contact-center":
+        lv = {r["level"]: r["key"] for r in first}
+        opts = sorted(c["categories"], key=lambda x: (x["level"], x["name"]))
+        sel = next((o["name"] for o in opts if o["name"].startswith("Teleoperador")), None)
+        return "".join(f'<option value="{lv[o["level"]]}"{" selected" if o["name"] == sel else ""}>{E(o["name"])} (nivel {o["level"]})</option>' for o in opts)
+    if c["slug"] == "seguridad-privada":
+        groups, out = [], ""
+        for r in first:
+            if not groups or groups[-1][0] != r["group"]:
+                groups.append((r["group"], []))
+            groups[-1][1].append(r)
+        for g, rs in groups:
+            out += f'<optgroup label="{E(g)}">' + "".join(
+                f'<option value="{r["key"]}"{" selected" if r["label"] == "Vigilante de Seguridad" else ""}>{E(r["label"])}</option>' for r in rs) + "</optgroup>"
+        return out
+    out = ""
+    for a, name in c["areas"].items():
+        rs = [r for r in first if r.get("area") == int(a)]
+        out += f'<optgroup label="Área {a}: {E(name[0].upper() + name[1:])}">' + "".join(
+            f'<option value="{r["key"]}"{" selected" if r["key"] == "a3c1" else ""}>Área {a} · grupo {r["group"]} · nivel {r["level"]}</option>' for r in rs) + "</optgroup>"
+    adp = [r for r in first if r.get("adp")]
+    if adp:
+        out += '<optgroup label="Categorías «ad personam»">' + "".join(f'<option value="{r["key"]}">{E(r["label"])}</option>' for r in adp) + "</optgroup>"
+    return out
+
+
+CALC_JS = """<script>(function(){var D=JSON.parse(document.getElementById('cv-d').textContent),f=document.getElementById('cv-f'),
+o=document.getElementById('cv-o'),x=f.querySelector('.cv-x');function e(v){var s=v.toFixed(2).split('.');
+return s[0].replace(/\\B(?=(\\d{3})+(?!\\d))/g,'.')+','+s[1]+' \\u20ac'}function q(k){return f.querySelector('['+k+']')}
+function run(){var r=D[f.y.value][f.c.value],p=Math.min(100,Math.max(1,parseFloat(String(f.p.value).replace(',','.'))||100))/100;
+if(!r){o.hidden=x.hidden=true;return}var a=r[0]*p,n=r[3];o.hidden=x.hidden=false;q('data-a').textContent=e(a);
+q('data-m').textContent=e(r[1]*p);q('data-p').textContent=e(a/12);q('data-x').textContent=n+' paga'+(n>1?'s':'')+' extra de '+e(r[2]*p)}
+f.addEventListener('input',run);f.addEventListener('change',run);f.addEventListener('submit',function(ev){ev.preventDefault();run()});run()})();</script>"""
+
+
+def calculator(c, L):
+    ys = years_of(c)
+    ysel = (f'<div class="field"><label for="cv-y">Año</label><select id="cv-y" name="y">'
+            + "".join(f'<option{" selected" if y == ys[0] else ""}>{y}</option>' for y in ys) + "</select></div>") if len(ys) > 1 else \
+        f'<input type="hidden" name="y" value="{ys[0]}">'
+    lab = {"contact-center": "Categoría", "seguridad-privada": "Categoría", "consultoria-tic": "Área, grupo y nivel"}[c["slug"]]
+    data = json.dumps(calc_data(c), separators=(",", ":"))
+    extra_lbl = "Más" if c["slug"] == "seguridad-privada" else "Más"
+    ord_lbl = "Cada mes (12 mensualidades)"
+    form = (f'<form class="panel cv-calc" id="cv-f"><div class="pickers">'
+            f'<div class="field"><label for="cv-c">{lab}</label><select id="cv-c" name="c">{calc_options(c)}</select></div>{ysel}'
+            f'<div class="field"><label for="cv-p">Jornada (%)</label><input id="cv-p" name="p" type="number" min="1" max="100" step="1" value="100" inputmode="decimal"></div>'
+            f'</div><ul class="stats cv-o" id="cv-o" hidden aria-live="polite">'
+            f'<li><b data-a></b>Bruto al año</li><li><b data-m></b>{ord_lbl}</li><li><b data-p></b>Prorrateado en 12 meses</li></ul>'
+            f'<p class="m cv-x" hidden>{extra_lbl}: <span data-x></span></p>'
+            f'<noscript><p class="m">La calculadora necesita JavaScript; las cifras están en las tablas de abajo.</p></noscript></form>'
+            f'<script type="application/json" id="cv-d">{data}</script>')
+    if c["slug"] == "seguridad-privada":
+        how = ("Usa el «total mensual» y el «total anual» de la tabla del BOE. Cada paga extra es el salario base más los pluses de "
+               "peligrosidad y actividad, sin transporte ni vestuario. No suma la antigüedad, la nocturnidad, los fines de semana ni "
+               "otros pluses que dependen de tu servicio.")
+    elif c["slug"] == "contact-center":
+        how = ("Usa el salario base anual de la tabla del BOE, que ya lleva las dos pagas extra, y lo reparte en 14 pagas. No suma los "
+               "pluses de idioma, festivos, domingos, nocturnidad o transporte, que dependen de tus turnos.")
+    else:
+        how = ("Usa el total anual de la tabla del BOE (salario base más plus convenio) y lo reparte en 14 pagas. No suma la "
+               "antigüedad ni los complementos que pague tu empresa por encima del convenio.")
+    how += " Con jornada parcial, el salario es proporcional a las horas de tu contrato: pon el porcentaje (por ejemplo, 50 para media jornada)."
+    return form + f'<p class="m">{how}</p>' + CALC_JS
+
+
+def table_html(c, L, y):
+    Y = c["years"][y]
+    s = Y["src"]
+    if c["slug"] == "contact-center":
+        cats = {}
+        for x in c["categories"]:
+            cats.setdefault(x["level"], []).append(x["name"])
+        head = "<tr><th>Nivel</th><th>Categorías</th><th>Salario base anual</th><th>Mensual (14 pagas)</th><th>Recargo festivo</th><th>Festivo especial</th><th>Domingo</th></tr>"
+        body = ""
+        for r in Y["rows"]:
+            cl = r["cells"]
+            body += (f'<tr><th scope="row">{r["level"]}</th><td class="m">{E(", ".join(cats.get(r["level"], [])))}</td>'
+                     f'<td class="num"><b>{L.num(cl["base"], s, r["page"])}</b></td><td class="num">{eur(round(r["annual"] / 14, 2))}</td>'
+                     f'<td class="num">{L.num(cl["fest"], s, r["page"])}</td><td class="num">{L.num(cl["fesp"], s, r["page"])}</td>'
+                     f'<td class="num">{L.num(cl["dom"], s, r["page"])}</td></tr>')
+        foot = (f'Fuente: {L.cite(s)}. Categorías de cada nivel: {L.cite(c["categories_src"])}. '
+                f'{monthly_note(c, L)} {E(c["recargo_note"]["quote"])} {L.cite(c["recargo_note"]["src"])}')
+    elif c["slug"] == "seguridad-privada":
+        cols = Y["cols"]
+        head = ("<tr><th>Categoría</th>" + "".join(f"<th>{E(n)}</th>" for _, n in cols) + "<th>Cada paga extra</th></tr>")
+        body, g = "", None
+        for r in Y["rows"]:
+            if r["group"] != g:
+                g = r["group"]
+                body += f'<tr class="cv-g"><th colspan="{len(cols) + 2}" scope="rowgroup">{E(g)}</th></tr>'
+            cl = r["cells"]
+            tds = "".join(f'<td class="num">{L.num(cl[k], s, r["page"]) if cl[k] else "—"}</td>' if k != "anual" else
+                          f'<td class="num"><b>{L.num(cl[k], s, r["page"])}</b></td>' for k, _ in cols)
+            body += f'<tr><th scope="row">{E(r["label"])}</th>{tds}<td class="num">{eur(r["extra"])}</td></tr>'
+        foot = (f'Fuente: {L.cite(s)}. El total mensual suma salario base y pluses de la fila; el total anual son 12 mensualidades '
+                f'más 3 pagas extra. «Cada paga extra» = salario base + peligrosidad + actividad ({L.cite(c["pagas"]["src"])}).')
+    else:
+        head = "<tr><th>Grupo</th><th>Nivel</th><th>Salario base</th><th>Plus convenio</th><th>Total anual</th><th>Mensual (14 pagas)</th></tr>"
+        body, a = "", None
+        for r in Y["rows"]:
+            cl = r["cells"]
+            if r.get("adp"):
+                first = f'<th scope="row" colspan="2">{E(r["label"])} <span class="m">(ad personam)</span></th>'
+            else:
+                if r["area"] != a:
+                    a = r["area"]
+                    nm = c["areas"][str(a)]
+                    body += f'<tr class="cv-g"><th colspan="6" scope="rowgroup">Área {a}: {E(nm[0].upper() + nm[1:])}</th></tr>'
+                first = f'<th scope="row">{r["group"]}</th><td>{r["level"]}</td>'
+            body += (f'<tr>{first}<td class="num">{L.num(cl["base"], s, r["page"])}</td><td class="num">{L.num(cl["plus"], s, r["page"])}</td>'
+                     f'<td class="num"><b>{L.num(cl["total"], s, r["page"])}</b></td><td class="num">{eur(round(r["annual"] / 14, 2))}</td></tr>')
+        foot = (f'Fuente: {L.cite(s)}. Nombres de las áreas: {L.cite(c["areas_src"])}. {monthly_note(c, L)} '
+                f'Las categorías «ad personam» solo valen para quien ya las tenía (disposición transitoria primera del convenio).')
+    return (f'<div class="tscroll"><table class="tbl cv-t"><caption class="vh">Tabla salarial {y}</caption><thead>{head}</thead>'
+            f'<tbody>{body}</tbody></table></div><p class="m cv-f">{foot}</p>')
+
+
+def supplements_html(c, L):
+    if c["slug"] == "contact-center":
+        y = years_of(c)[-1]
+        trs = "".join(f'<tr><th scope="row">{E(s["name"])}</th><td class="num">{L.num(s["v"], s["src"])}</td><td class="m">{E(s["unit"])}</td>'
+                      f'<td>{L.cite(s["src"])}</td></tr>' for s in c["supplements"])
+        return (f'<p>Importes de {y}, de la misma acta que la tabla salarial.</p><div class="tscroll"><table class="tbl"><thead><tr><th>Plus</th>'
+                f'<th>{y}</th><th>Unidad</th><th>Fuente</th></tr></thead><tbody>{trs}</tbody></table></div>')
+    if c["slug"] == "seguridad-privada":
+        ys = years_of(c)
+        trs = "".join(f'<tr><th scope="row">{E(s["name"])}</th>' + "".join(f'<td class="num">{L.num(s[y], s["src"])}</td>' for y in ys)
+                      + f'<td class="m">{E(s["unit"])}</td><td>{L.cite(s["src"])}</td></tr>' for s in c["supplements_by_year"])
+        t1 = (f'<div class="tscroll"><table class="tbl"><thead><tr><th>Plus</th>' + "".join(f"<th>{y}</th>" for y in ys)
+              + f'<th>Unidad</th><th>Fuente</th></tr></thead><tbody>{trs}</tbody></table></div>')
+        ns, qs = c["nocturno"]["src"], c["quinquenio"]["src"]
+        body, g = "", None
+        for r in c["years"][ys[0]]["rows"]:
+            r2 = next(x for x in c["years"][ys[-1]]["rows"] if x["key"] == r["key"])
+            if r["group"] != g:
+                g = r["group"]
+                body += f'<tr class="cv-g"><th colspan="5" scope="rowgroup">{E(g)}</th></tr>'
+            cell = lambda v, s_: f'<td class="num">{L.num(v, s_)}</td>' if v is not None else '<td class="num">—</td>'  # noqa: E731
+            body += f'<tr><th scope="row">{E(r["label"])}</th>{cell(r["noct"], ns)}{cell(r2["noct"], ns)}{cell(r["quin"], qs)}{cell(r2["quin"], qs)}</tr>'
+        t2 = (f'<h3 class="h3">Nocturnidad y quinquenios por categoría</h3><div class="tscroll"><table class="tbl cv-t"><thead><tr><th>Categoría</th>'
+              f'<th>Nocturno {ys[0]} (€/hora)</th><th>Nocturno {ys[-1]} (€/hora)</th><th>Quinquenio {ys[0]}</th><th>Quinquenio {ys[-1]}</th></tr></thead>'
+              f'<tbody>{body}</tbody></table></div><p class="m cv-f">Nocturnidad: {L.cite(ns)}. Quinquenios: {L.cite(qs)}. '
+              f'«—»: el BOE no da importe para esa categoría.</p>')
+        return t1 + t2
+    return ("<p>El convenio no tiene pluses de nocturnidad ni de festivos en sus tablas: el salario es el salario base más el plus "
+            "convenio. Las horas extra se compensan, salvo pacto, con descanso, y la antigüedad se cobra en trienios sobre el salario base.</p>"
+            f'<p>{L.cite(c["antiguedad"]["src"])}</p>')
+
+
+def sources_html(c, L, updated):
+    lis = "".join(f'<li><b>{E(d["id"])}</b>, publicado el {dmy_num(d["pub"])} ({E(d["role"])}): {E(d["title"])} '
+                  f'<a href="{E(d["html"])}" rel="noopener">texto</a> · <a href="{E(d["pdf"])}" rel="noopener">PDF</a></li>' for d in c["docs"])
+    return (f'<ul class="notes">{lis}</ul><p class="m">Código del convenio en el registro REGCON del Ministerio de Trabajo: {E(c["code"] or "")}.</p>')
+
+
+def note_html(updated):
+    return (f'<p>Esta página es informativa. Lo que vale es el texto publicado en el BOE: si algo no coincide, manda el BOE, y tu '
+            f'empresa puede pagar más de lo que dice el convenio. Si tu empresa tiene convenio propio, o hay un convenio de tu provincia o '
+            f'comunidad, puede que se aplique ese.</p>'
+            f'<p>Cómo están hechas las tablas: un programa lee el texto oficial del BOE (su versión XML) y saca cada cifra; otro, distinto, '
+            f'relee el PDF del mismo BOE y compara fila por fila. Además se comprueban las sumas que el propio BOE hace. Solo se publica '
+            f'lo que coincide en las tres comprobaciones. Si ves un error, escribe a {E(B.EMAIL)} con el enlace al BOE.</p>')
+
+
+def convenio_page(c, updated, hub_items):
+    L = Links(c)
+    T = TXT[c["slug"]]
+    yt = years_txt(c)
+    path = f"{HUB}{c['slug']}/"
+    title, desc, h1 = T["title"].format(years=yt), T["desc"].format(years=yt), T["h1"].format(years=yt)
+    tdoc = next(d for d in c["docs"] if d["role"].startswith("tablas")) if any(d["role"].startswith("tablas") for d in c["docs"]) else c["docs"][0]
+    lead = f'<p class="lead">{E(T["intro"].format(years=yt))} Cada cifra enlaza al punto del BOE de donde sale.</p>'
+    upd = (f'<p class="upd">Actualizado el {dlong(updated)} · Fuente: <a href="{E(tdoc["html"])}" rel="noopener">{E(short_doc(tdoc))}</a>'
+           + "".join(f' · <a href="{E(d["html"])}" rel="noopener">{E(short_doc(d))}</a>' for d in c["docs"] if d is not tdoc and not d["role"].endswith("(comprobación)"))
+           + "</p>")
+    hasta = c["vigencia"]["hasta"]
+    after = ""
+    if hasta["v"] <= f"{int(updated[:4])}-12-31":
+        after = (f'<p>El convenio vence el {dlong(hasta["v"])}. Si nadie lo denuncia se prorroga año a año, y si se denuncia sigue '
+                 f'aplicándose hasta que se firme otro ({L.cite(hasta["src"])}).</p>')
+    sections = [B.section("basico", "Lo básico", basics(c, L) + after),
+                B.section("calculadora", "¿Cuánto me corresponde?", calculator(c, L))]
+    for y in years_of(c):
+        sections.append(B.section(f"tabla-{y}", f"Tabla salarial {y}", table_html(c, L, y)))
+    sections += [B.section("pluses", "Pluses y complementos", supplements_html(c, L)),
+                 B.section("fuentes", "Fuentes oficiales", sources_html(c, L, updated)),
+                 B.section("aviso", "Antes de usar estas cifras", note_html(updated))]
+    others = " · ".join(f'<a href="{B.BASE}{HUB}{s}/">{E(n)}</a>' for s, n in hub_items if s != c["slug"])
+    sections.append(f'<p class="more-l">Otros convenios: {others} · <a href="{B.BASE}{HUB}">Todos</a></p>')
+    import pages as P
+    crumbs = [("España", ""), ("Convenios", HUB), (T["short"], path)]
+    lds = [P.crumbs_ld(crumbs), P.webpage_ld(title, path, updated)]
+    style = ("<style>.cv-src{font-size:13px;color:var(--mut)}.cv-src a{color:var(--mut)}.cv-n{color:inherit;text-decoration:none;"
+             "border-bottom:1px dotted var(--line)}.cv-n:hover{border-bottom-color:var(--brand)}.cv-t td,.cv-t th{padding:7px 9px}"
+             ".cv-g th{background:var(--bg2);font-weight:600}.cv-f{margin-top:8px}.cv-basic th{width:28%}.cv-o li b{font-size:20px}"
+             ".cv-x{margin:0}#cv-p{height:44px;width:120px;padding:0 10px;border:1px solid #a9b1bc;border-radius:4px;font-size:15px}"
+             "@media(max-width:640px){.cv-o{grid-template-columns:1fr}}</style>")
+    head = B.head_html(title, desc, path, f"{B.SITE}{B.ASSETS}og/espana.png", style + P.ld(*lds), langs=["es"], ads=True)
+    hero = f'<div class="hero wrap">{B.crumbs_html(crumbs)}<h1>{E(h1)}</h1>{lead}{upd}</div>'
+    main = f'{hero}<div class="wrap body narrow">{"".join(sections)}</div>'
+    return path, B.page(head, "pg cv", "util", main, DATA, js=False)
+
+
+def hub_page(conv, updated):
+    import pages as P
+    items = []
+    for c in conv:
+        T = TXT[c["slug"]]
+        ys = years_of(c)
+        rows = c["years"][ys[0]]["rows"]
+        lo, hi = min(r["annual"] for r in rows if not r.get("adp")), max(r["annual"] for r in rows if not r.get("adp"))
+        L = Links(c)
+        s = c["years"][ys[0]]["src"]
+        items.append(f'<li><a href="{B.BASE}{HUB}{c["slug"]}/"><b>{E(T["h1"].format(years=years_txt(c)))}</b></a><br>'
+                     f'Salario anual de convenio en {ys[0]}: de {L.num(lo, s, cents=False)} a {L.num(hi, s, cents=False)} · '
+                     f'{c["jornada"]["v"]:,} horas al año · {c["vacaciones"]["v"]} días {c["vac_unit"]} de vacaciones · '.replace(",", ".")
+                     + f'vigente hasta el {dlong(c["vigencia"]["hasta"]["v"])}</li>')
+    title = "Tablas salariales de convenios colectivos 2026 (BOE)"
+    desc = "Tablas salariales 2026 y 2027 de convenios estatales (consultoría y TIC, seguridad privada, contact center), con cada cifra enlazada al BOE y calculadora."
+    lead = ("<p class=\"lead\">Tablas salariales de convenios colectivos estatales, sacadas del BOE y comprobadas cifra a cifra. Cada "
+            "importe enlaza a la página del BOE de donde sale, y cada convenio tiene una calculadora del sueldo según tu categoría "
+            "y tu jornada.</p>")
+    upd = f'<p class="upd">Actualizado el {dlong(updated)} · Fuente: Boletín Oficial del Estado</p>'
+    body = (B.section("lista", "Convenios", f'<ul class="notes">{"".join(items)}</ul>')
+            + B.section("como", "Cómo se comprueban",
+                        "<p>Un programa descarga cada documento del BOE en XML y extrae las tablas y los artículos de jornada, vacaciones "
+                        "y pagas. Un segundo programa, distinto, lee el PDF oficial del mismo documento y rehace las tablas por su cuenta: "
+                        "cada fila tiene que coincidir número a número y en el mismo orden. También se comprueban las sumas del propio BOE "
+                        "(salario base más pluses igual al total) y, cuando el BOE da un porcentaje de subida, que la tabla nueva sea la "
+                        "anterior con esa subida. Si algo no coincide, no se publica.</p>"
+                        "<p>Cuando el BOE publica una revisión de tablas, se vuelve a lanzar el mismo programa y la página se actualiza.</p>")
+            + B.section("aviso", "Aviso", "<p>Es información, no asesoramiento. Manda el texto del BOE. El convenio marca el mínimo: tu "
+                                          "empresa puede pagar más, y algunas empresas tienen convenio propio o se rigen por uno provincial.</p>"))
+    crumbs = [("España", ""), ("Convenios", HUB)]
+    lds = [P.crumbs_ld(crumbs), P.webpage_ld(title, HUB, updated),
+           {"@type": "ItemList", "name": "Convenios colectivos", "numberOfItems": len(conv),
+            "itemListElement": [{"@type": "ListItem", "position": k + 1, "name": TXT[c["slug"]]["short"], "url": f'{B.SITE}{B.BASE}{HUB}{c["slug"]}/'}
+                                for k, c in enumerate(conv)]}]
+    head = B.head_html(title, desc, HUB, f"{B.SITE}{B.ASSETS}og/espana.png", P.ld(*lds), langs=["es"], ads=False)
+    hero = f'<div class="hero wrap">{B.crumbs_html(crumbs)}<h1>Convenios colectivos: tablas salariales</h1>{lead}{upd}</div>'
+    return B.page(head, "pg cv", "util", f'{hero}<div class="wrap body narrow">{body}</div>', DATA, js=False)
+
+
+DATA = None
+
+
+def write(b, data, fix):
+    """Write /convenios/ and one page per convenio. Returns [(path, lastmod, ['es'])] for the sitemap."""
+    global B, DATA, OUT, E
+    B, DATA, E = b, data, b.E
+    if B.LANG != "es":
+        return []
+    import pages as P
+    OUT = OUT or B.OUT
+    J = load()
+    conv = sorted(J["convenios"], key=lambda c: ORDER.index(c["slug"]))
+    updated = J["updated"]
+    hub_items = [(c["slug"], TXT[c["slug"]]["short"]) for c in conv]
+    out = []
+    for c in conv:
+        path, page = convenio_page(c, updated, hub_items)
+        _write(P, path, page, fix)
+        out.append((path, updated, ["es"]))
+    _write(P, HUB, hub_page(conv, updated), fix)
+    return [(HUB, updated, ["es"])] + out
+
+
+def _write(P, path, page, fix):
+    page = P.no_thin_ads(path, page)
+    d = OUT / path
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "index.html").write_text(fix(page), "utf-8", newline="\n")
+
+
+def _standalone(argv):
+    """Same setup as analisis.py: real head/header/footer, assets hashed like the last full build."""
+    global OUT
+    sys.path.insert(0, str(ROOT))
+    import build as b
+    sys.modules.setdefault("build", b)
+    import pages as P
+    data = b.localize(b.load())
+    b.REGIONS = data["regions"]
+    fonts = {w: b.short_hash(ROOT / "fonts" / f"public-sans-{w}.woff2") for w in ("400", "600", "700")}
+    cssv, jsv = b.short_hash(ROOT / "app.css"), b.short_hash(ROOT / "app.min.js")
+    m = re.search(r'data-sidx="(\w+)"', (ROOT / "index.html").read_text("utf-8"))
+    sidxv = m.group(1) if m else "0"
+    fix = lambda s: (s.replace("{CSSV}", cssv).replace("{JSV}", jsv).replace("{SIDXV}", sidxv)  # noqa: E731
+                     .replace("{F400}", fonts["400"]).replace("{F600}", fonts["600"]).replace("{F700}", fonts["700"]))
+    P.DATA, P._fix = data, fix
+    if "--out" in argv:
+        OUT = Path(argv[argv.index("--out") + 1]).resolve()
+    for p, lm, _ in write(b, data, fix):
+        f = (OUT or b.OUT) / p / "index.html"
+        print(f"  {p}  {P.main_words(f.read_text('utf-8'))} words  {f.stat().st_size // 1024} KB  lastmod {lm}")
+    if P.thin_no_ads:
+        print("  no ads (< 250 words):", P.thin_no_ads)
+
+
+if __name__ == "__main__":
+    _standalone(sys.argv[1:])

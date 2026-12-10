@@ -1511,6 +1511,8 @@ def main():
         pages_written += analisis.write(sys.modules[__name__], data, fix)
         import datos  # open dataset: /datos/ + the CSV of every municipality with official 2027 local holidays
         pages_written += datos.write(sys.modules[__name__], data, fix)
+        import convenios  # /convenios/: salary tables of state-level collective agreements (data/convenios.json, from the BOE)
+        pages_written += convenios.write(sys.modules[__name__], data, fix)
     if LANG != "es":
         print(f"ok · {LANG} · {len(pages_written) + 1} pages in {OUT}")
         return

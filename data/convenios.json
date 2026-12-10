@@ -1,0 +1,5260 @@
+{
+ "updated": "2026-12-10",
+ "convenios": [
+  {
+   "slug": "consultoria-tic",
+   "name": "Consultoría, TIC y estudios de mercado",
+   "code": "99001355011983",
+   "title": "XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública",
+   "docs": [
+    {
+     "id": "BOE-A-2025-7766",
+     "role": "convenio",
+     "title": "Resolución de 4 de abril de 2025, de la Dirección General de Trabajo, por la que se registra y publica el XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública.",
+     "pub": "2025-04-16",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-7766",
+     "pdf": "https://www.boe.es/boe/dias/2025/04/16/pdfs/BOE-A-2025-7766.pdf"
+    },
+    {
+     "id": "BOE-A-2026-9024",
+     "role": "tablas 2026 y 2027",
+     "title": "Resolución de 13 de abril de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acta de la Comisión paritaria, por el que se aprueba la actualización de las tablas salariales del XIX Convenio colectivo estatal de empresas de consultoría, tecnologías de la información y estudios de mercado y de la opinión pública.",
+     "pub": "2026-04-24",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-9024",
+     "pdf": "https://www.boe.es/boe/dias/2026/04/24/pdfs/BOE-A-2026-9024.pdf"
+    }
+   ],
+   "areas": {
+    "1": "BPO y Administración Interna",
+    "2": "CAU",
+    "3": "Programación",
+    "4": "Consultoría de Negocio y Tecnológica",
+    "5": "ciberseguridad",
+    "6": "Estudios de Mercado"
+   },
+   "areas_src": {
+    "doc": "BOE-A-2025-7766",
+    "where": "Anexo II",
+    "frag": "Nomenclaturas",
+    "page": 41
+   },
+   "vigencia": {
+    "desde": {
+     "v": "2025-01-01",
+     "quote": "La vigencia temporal del convenio colectivo se retrotrae a 1 de enero del año 2025, si bien, el texto convencional iniciará sus efectos al día siguiente de su publicación en el «Boletín Oficial del Estado», todo ello, sin perjuicio, de lo que se determine expresa y específicamente para determinadas materias a lo largo del convenio.",
+     "src": {
+      "doc": "BOE-A-2025-7766",
+      "where": "Artículo 4",
+      "frag": "La vigencia temporal del convenio",
+      "page": 2
+     }
+    },
+    "hasta": {
+     "v": "2027-12-31",
+     "quote": "El convenio colectivo agotará su vigencia el 31 de diciembre de 2027 prorrogándose a partir de dicha fecha por tácita aceptación y en sus propios términos en tanto no inicie su vigencia el Convenio Colectivo Estatal que lo sustituya, en los términos del artículo 5.",
+     "src": {
+      "doc": "BOE-A-2025-7766",
+      "where": "Artículo 4",
+      "frag": "El convenio colectivo agotará su",
+      "page": 3
+     }
+    }
+   },
+   "jornada": {
+    "v": 1800,
+    "quote": "Durante la vigencia del convenio colectivo, la jornada ordinaria máxima de trabajo efectivo, en cómputo anual, será de 1.800 horas anuales, sin perjuicio, en todo caso, de las jornadas actualmente pactadas más favorables para las personas.",
+    "src": {
+     "doc": "BOE-A-2025-7766",
+     "where": "Artículo 20",
+     "frag": "Durante la vigencia del convenio",
+     "page": 14
+    }
+   },
+   "intensiva": {
+    "v": true,
+    "quote": "Las Empresas sujetas a este convenio disfrutarán de jornada intensiva en el mes de agosto.",
+    "src": {
+     "doc": "BOE-A-2025-7766",
+     "where": "Artículo 20",
+     "frag": "Las Empresas sujetas a este",
+     "page": 14
+    }
+   },
+   "vacaciones": {
+    "v": 23,
+    "quote": "Todas las personas trabajadoras al servicio de las empresas sujetas a este convenio disfrutarán de veintitrés (23) días laborables de vacaciones anuales retribuidas, salvo lo dispuesto en el párrafo siguiente.",
+    "src": {
+     "doc": "BOE-A-2025-7766",
+     "where": "Artículo 21",
+     "frag": "Todas las personas trabajadoras al",
+     "page": 14
+    }
+   },
+   "vac_unit": "laborables",
+   "vac22": {
+    "v": 22,
+    "quote": "Por otra parte, las Empresas que disfruten de dos o más meses de jornada intensiva, o bien, que concedan a sus personas trabajadoras el disfrute de dos o más días no laborables, aunque fueren «recuperables», adicionales a los festivos nacionales, autonómicos y locales aplicables, disfrutarán de veintidós días laborables de vacaciones anuales retribuidas.",
+    "src": {
+     "doc": "BOE-A-2025-7766",
+     "where": "Artículo 21",
+     "frag": "Por otra parte, las Empresas",
+     "page": 14
+    }
+   },
+   "pagas": {
+    "v": 14,
+    "quote": "Los importes anuales recogidos en las tablas salariales vigentes, junto con la antigüedad, habrán de distribuirse en catorce (14) pagas, divididas en doce mensualidades naturales, más una paga extraordinaria en el mes de julio y otra en el mes de diciembre, de acuerdo con lo establecido en el presente artículo.",
+    "src": {
+     "doc": "BOE-A-2025-7766",
+     "where": "Artículo 28",
+     "frag": "Los importes anuales recogidos en",
+     "page": 19
+    }
+   },
+   "pagas_note": "El total anual de la tabla se cobra en 14 pagas: 12 mensualidades y dos extra, en julio y diciembre (o en 12 si la empresa lo acepta).",
+   "antiguedad": {
+    "v": true,
+    "quote": "Las bonificaciones por años de servicio, como premio de vinculación a la empresa respectiva, consistirán, en este orden, en cinco trienios del 5 por 100 cada uno del salario base pactado para su área/grupo/nivel en las tablas salariales del presente convenio; tres trienios siguientes del 10 por 100 cada uno, y un último trienio del 5 por 100 del indicado salario.",
+    "src": {
+     "doc": "BOE-A-2025-7766",
+     "where": "Artículo 25",
+     "frag": "Las bonificaciones por años de",
+     "page": 18
+    }
+   },
+   "years": {
+    "2026": {
+     "rows": [
+      {
+       "key": "a1a1",
+       "label": "Área 1 · Grupo A · Nivel 1",
+       "area": 1,
+       "group": "A",
+       "level": 1,
+       "annual": 22557.27,
+       "cells": {
+        "base": 19997.34,
+        "plus": 2559.93,
+        "total": 22557.27
+       },
+       "page": 4
+      },
+      {
+       "key": "a1b1",
+       "label": "Área 1 · Grupo B · Nivel 1",
+       "area": 1,
+       "group": "B",
+       "level": 1,
+       "annual": 20635.33,
+       "cells": {
+        "base": 18555.85,
+        "plus": 2079.48,
+        "total": 20635.33
+       },
+       "page": 4
+      },
+      {
+       "key": "a1b2",
+       "label": "Área 1 · Grupo B · Nivel 2",
+       "area": 1,
+       "group": "B",
+       "level": 2,
+       "annual": 18658.93,
+       "cells": {
+        "base": 16650.25,
+        "plus": 2008.68,
+        "total": 18658.93
+       },
+       "page": 4
+      },
+      {
+       "key": "a1c1",
+       "label": "Área 1 · Grupo C · Nivel 1",
+       "area": 1,
+       "group": "C",
+       "level": 1,
+       "annual": 17654.0,
+       "cells": {
+        "base": 15337.8,
+        "plus": 2316.2,
+        "total": 17654.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1c2",
+       "label": "Área 1 · Grupo C · Nivel 2",
+       "area": 1,
+       "group": "C",
+       "level": 2,
+       "annual": 17574.0,
+       "cells": {
+        "base": 15025.77,
+        "plus": 2548.23,
+        "total": 17574.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1c3",
+       "label": "Área 1 · Grupo C · Nivel 3",
+       "area": 1,
+       "group": "C",
+       "level": 3,
+       "annual": 17494.0,
+       "cells": {
+        "base": 14815.66,
+        "plus": 2678.34,
+        "total": 17494.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1d1",
+       "label": "Área 1 · Grupo D · Nivel 1",
+       "area": 1,
+       "group": "D",
+       "level": 1,
+       "annual": 17414.0,
+       "cells": {
+        "base": 14850.66,
+        "plus": 2563.34,
+        "total": 17414.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1d2",
+       "label": "Área 1 · Grupo D · Nivel 2",
+       "area": 1,
+       "group": "D",
+       "level": 2,
+       "annual": 17334.0,
+       "cells": {
+        "base": 14780.7,
+        "plus": 2553.3,
+        "total": 17334.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1d3",
+       "label": "Área 1 · Grupo D · Nivel 3",
+       "area": 1,
+       "group": "D",
+       "level": 3,
+       "annual": 17254.0,
+       "cells": {
+        "base": 14598.61,
+        "plus": 2655.39,
+        "total": 17254.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1e1",
+       "label": "Área 1 · Grupo E · Nivel 1",
+       "area": 1,
+       "group": "E",
+       "level": 1,
+       "annual": 17174.0,
+       "cells": {
+        "base": 14074.09,
+        "plus": 3099.91,
+        "total": 17174.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a1e2",
+       "label": "Área 1 · Grupo E · Nivel 2",
+       "area": 1,
+       "group": "E",
+       "level": 2,
+       "annual": 17094.0,
+       "cells": {
+        "base": 13981.19,
+        "plus": 3112.81,
+        "total": 17094.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2a1",
+       "label": "Área 2 · Grupo A · Nivel 1",
+       "area": 2,
+       "group": "A",
+       "level": 1,
+       "annual": 22913.55,
+       "cells": {
+        "base": 20175.48,
+        "plus": 2738.07,
+        "total": 22913.55
+       },
+       "page": 4
+      },
+      {
+       "key": "a2b1",
+       "label": "Área 2 · Grupo B · Nivel 1",
+       "area": 2,
+       "group": "B",
+       "level": 1,
+       "annual": 20989.05,
+       "cells": {
+        "base": 18732.71,
+        "plus": 2256.34,
+        "total": 20989.05
+       },
+       "page": 4
+      },
+      {
+       "key": "a2b2",
+       "label": "Área 2 · Grupo B · Nivel 2",
+       "area": 2,
+       "group": "B",
+       "level": 2,
+       "annual": 19040.49,
+       "cells": {
+        "base": 16841.04,
+        "plus": 2199.45,
+        "total": 19040.49
+       },
+       "page": 4
+      },
+      {
+       "key": "a2c1",
+       "label": "Área 2 · Grupo C · Nivel 1",
+       "area": 2,
+       "group": "C",
+       "level": 1,
+       "annual": 17867.28,
+       "cells": {
+        "base": 15337.68,
+        "plus": 2529.6,
+        "total": 17867.28
+       },
+       "page": 4
+      },
+      {
+       "key": "a2c2",
+       "label": "Área 2 · Grupo C · Nivel 2",
+       "area": 2,
+       "group": "C",
+       "level": 2,
+       "annual": 17574.0,
+       "cells": {
+        "base": 14867.47,
+        "plus": 2706.53,
+        "total": 17574.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2c3",
+       "label": "Área 2 · Grupo C · Nivel 3",
+       "area": 2,
+       "group": "C",
+       "level": 3,
+       "annual": 17494.0,
+       "cells": {
+        "base": 14677.47,
+        "plus": 2816.53,
+        "total": 17494.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2d1",
+       "label": "Área 2 · Grupo D · Nivel 1",
+       "area": 2,
+       "group": "D",
+       "level": 1,
+       "annual": 17414.0,
+       "cells": {
+        "base": 14728.77,
+        "plus": 2685.23,
+        "total": 17414.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2d2",
+       "label": "Área 2 · Grupo D · Nivel 2",
+       "area": 2,
+       "group": "D",
+       "level": 2,
+       "annual": 17334.0,
+       "cells": {
+        "base": 14676.7,
+        "plus": 2657.3,
+        "total": 17334.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2d3",
+       "label": "Área 2 · Grupo D · Nivel 3",
+       "area": 2,
+       "group": "D",
+       "level": 3,
+       "annual": 17254.0,
+       "cells": {
+        "base": 14515.79,
+        "plus": 2738.21,
+        "total": 17254.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2e1",
+       "label": "Área 2 · Grupo E · Nivel 1",
+       "area": 2,
+       "group": "E",
+       "level": 1,
+       "annual": 17174.0,
+       "cells": {
+        "base": 14027.72,
+        "plus": 3146.28,
+        "total": 17174.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a2e2",
+       "label": "Área 2 · Grupo E · Nivel 2",
+       "area": 2,
+       "group": "E",
+       "level": 2,
+       "annual": 17094.0,
+       "cells": {
+        "base": 13969.22,
+        "plus": 3124.78,
+        "total": 17094.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a3a1",
+       "label": "Área 3 · Grupo A · Nivel 1",
+       "area": 3,
+       "group": "A",
+       "level": 1,
+       "annual": 30904.37,
+       "cells": {
+        "base": 28430.27,
+        "plus": 2474.1,
+        "total": 30904.37
+       },
+       "page": 4
+      },
+      {
+       "key": "a3b1",
+       "label": "Área 3 · Grupo B · Nivel 1",
+       "area": 3,
+       "group": "B",
+       "level": 1,
+       "annual": 29978.21,
+       "cells": {
+        "base": 27579.95,
+        "plus": 2398.26,
+        "total": 29978.21
+       },
+       "page": 4
+      },
+      {
+       "key": "a3b2",
+       "label": "Área 3 · Grupo B · Nivel 2",
+       "area": 3,
+       "group": "B",
+       "level": 2,
+       "annual": 29079.99,
+       "cells": {
+        "base": 26753.59,
+        "plus": 2326.4,
+        "total": 29079.99
+       },
+       "page": 4
+      },
+      {
+       "key": "a3c1",
+       "label": "Área 3 · Grupo C · Nivel 1",
+       "area": 3,
+       "group": "C",
+       "level": 1,
+       "annual": 28423.34,
+       "cells": {
+        "base": 26160.67,
+        "plus": 2262.67,
+        "total": 28423.34
+       },
+       "page": 4
+      },
+      {
+       "key": "a3c2",
+       "label": "Área 3 · Grupo C · Nivel 2",
+       "area": 3,
+       "group": "C",
+       "level": 2,
+       "annual": 26576.62,
+       "cells": {
+        "base": 24461.42,
+        "plus": 2115.2,
+        "total": 26576.62
+       },
+       "page": 4
+      },
+      {
+       "key": "a3c3",
+       "label": "Área 3 · Grupo C · Nivel 3",
+       "area": 3,
+       "group": "C",
+       "level": 3,
+       "annual": 24105.37,
+       "cells": {
+        "base": 22136.89,
+        "plus": 1968.48,
+        "total": 24105.37
+       },
+       "page": 4
+      },
+      {
+       "key": "a3d1",
+       "label": "Área 3 · Grupo D · Nivel 1",
+       "area": 3,
+       "group": "D",
+       "level": 1,
+       "annual": 20436.01,
+       "cells": {
+        "base": 18758.93,
+        "plus": 1677.08,
+        "total": 20436.01
+       },
+       "page": 4
+      },
+      {
+       "key": "a3d2",
+       "label": "Área 3 · Grupo D · Nivel 2",
+       "area": 3,
+       "group": "D",
+       "level": 2,
+       "annual": 18917.21,
+       "cells": {
+        "base": 17403.84,
+        "plus": 1513.37,
+        "total": 18917.21
+       },
+       "page": 4
+      },
+      {
+       "key": "a3d3",
+       "label": "Área 3 · Grupo D · Nivel 3",
+       "area": 3,
+       "group": "D",
+       "level": 3,
+       "annual": 18542.34,
+       "cells": {
+        "base": 17065.05,
+        "plus": 1477.29,
+        "total": 18542.34
+       },
+       "page": 4
+      },
+      {
+       "key": "a3e1",
+       "label": "Área 3 · Grupo E · Nivel 1",
+       "area": 3,
+       "group": "E",
+       "level": 1,
+       "annual": 18295.69,
+       "cells": {
+        "base": 16805.7,
+        "plus": 1489.99,
+        "total": 18295.69
+       },
+       "page": 4
+      },
+      {
+       "key": "a3e2",
+       "label": "Área 3 · Grupo E · Nivel 2",
+       "area": 3,
+       "group": "E",
+       "level": 2,
+       "annual": 17819.0,
+       "cells": {
+        "base": 16413.08,
+        "plus": 1405.92,
+        "total": 17819.0
+       },
+       "page": 4
+      },
+      {
+       "key": "a4a1",
+       "label": "Área 4 · Grupo A · Nivel 1",
+       "area": 4,
+       "group": "A",
+       "level": 1,
+       "annual": 31021.24,
+       "cells": {
+        "base": 28486.27,
+        "plus": 2534.97,
+        "total": 31021.24
+       },
+       "page": 5
+      },
+      {
+       "key": "a4b1",
+       "label": "Área 4 · Grupo B · Nivel 1",
+       "area": 4,
+       "group": "B",
+       "level": 1,
+       "annual": 30853.02,
+       "cells": {
+        "base": 27767.72,
+        "plus": 3085.3,
+        "total": 30853.02
+       },
+       "page": 5
+      },
+      {
+       "key": "a4b2",
+       "label": "Área 4 · Grupo B · Nivel 2",
+       "area": 4,
+       "group": "B",
+       "level": 2,
+       "annual": 29949.83,
+       "cells": {
+        "base": 26954.84,
+        "plus": 2994.99,
+        "total": 29949.83
+       },
+       "page": 5
+      },
+      {
+       "key": "a4c1",
+       "label": "Área 4 · Grupo C · Nivel 1",
+       "area": 4,
+       "group": "C",
+       "level": 1,
+       "annual": 28970.97,
+       "cells": {
+        "base": 26073.88,
+        "plus": 2897.09,
+        "total": 28970.97
+       },
+       "page": 5
+      },
+      {
+       "key": "a4c2",
+       "label": "Área 4 · Grupo C · Nivel 2",
+       "area": 4,
+       "group": "C",
+       "level": 2,
+       "annual": 27076.93,
+       "cells": {
+        "base": 24369.25,
+        "plus": 2707.68,
+        "total": 27076.93
+       },
+       "page": 5
+      },
+      {
+       "key": "a4c3",
+       "label": "Área 4 · Grupo C · Nivel 3",
+       "area": 4,
+       "group": "C",
+       "level": 3,
+       "annual": 24409.33,
+       "cells": {
+        "base": 21968.39,
+        "plus": 2440.94,
+        "total": 24409.33
+       },
+       "page": 5
+      },
+      {
+       "key": "a4d1",
+       "label": "Área 4 · Grupo D · Nivel 1",
+       "area": 4,
+       "group": "D",
+       "level": 1,
+       "annual": 20686.62,
+       "cells": {
+        "base": 18617.95,
+        "plus": 2068.67,
+        "total": 20686.62
+       },
+       "page": 5
+      },
+      {
+       "key": "a4d2",
+       "label": "Área 4 · Grupo D · Nivel 2",
+       "area": 4,
+       "group": "D",
+       "level": 2,
+       "annual": 19479.45,
+       "cells": {
+        "base": 17531.5,
+        "plus": 1947.95,
+        "total": 19479.45
+       },
+       "page": 5
+      },
+      {
+       "key": "a4d3",
+       "label": "Área 4 · Grupo D · Nivel 3",
+       "area": 4,
+       "group": "D",
+       "level": 3,
+       "annual": 18930.26,
+       "cells": {
+        "base": 17037.23,
+        "plus": 1893.03,
+        "total": 18930.26
+       },
+       "page": 5
+      },
+      {
+       "key": "a4e1",
+       "label": "Área 4 · Grupo E · Nivel 1",
+       "area": 4,
+       "group": "E",
+       "level": 1,
+       "annual": 18407.38,
+       "cells": {
+        "base": 16595.14,
+        "plus": 1812.24,
+        "total": 18407.38
+       },
+       "page": 5
+      },
+      {
+       "key": "a4e2",
+       "label": "Área 4 · Grupo E · Nivel 2",
+       "area": 4,
+       "group": "E",
+       "level": 2,
+       "annual": 18210.4,
+       "cells": {
+        "base": 16389.36,
+        "plus": 1821.04,
+        "total": 18210.4
+       },
+       "page": 5
+      },
+      {
+       "key": "a5a1",
+       "label": "Área 5 · Grupo A · Nivel 1",
+       "area": 5,
+       "group": "A",
+       "level": 1,
+       "annual": 35674.43,
+       "cells": {
+        "base": 32106.98,
+        "plus": 3567.45,
+        "total": 35674.43
+       },
+       "page": 5
+      },
+      {
+       "key": "a5b1",
+       "label": "Área 5 · Grupo B · Nivel 1",
+       "area": 5,
+       "group": "B",
+       "level": 1,
+       "annual": 35480.98,
+       "cells": {
+        "base": 31932.88,
+        "plus": 3548.1,
+        "total": 35480.98
+       },
+       "page": 5
+      },
+      {
+       "key": "a5b2",
+       "label": "Área 5 · Grupo B · Nivel 2",
+       "area": 5,
+       "group": "B",
+       "level": 2,
+       "annual": 34442.32,
+       "cells": {
+        "base": 30998.09,
+        "plus": 3444.23,
+        "total": 34442.32
+       },
+       "page": 5
+      },
+      {
+       "key": "a5c1",
+       "label": "Área 5 · Grupo C · Nivel 1",
+       "area": 5,
+       "group": "C",
+       "level": 1,
+       "annual": 33316.62,
+       "cells": {
+        "base": 29984.96,
+        "plus": 3331.66,
+        "total": 33316.62
+       },
+       "page": 5
+      },
+      {
+       "key": "a5c2",
+       "label": "Área 5 · Grupo C · Nivel 2",
+       "area": 5,
+       "group": "C",
+       "level": 2,
+       "annual": 31138.47,
+       "cells": {
+        "base": 28024.63,
+        "plus": 3113.84,
+        "total": 31138.47
+       },
+       "page": 5
+      },
+      {
+       "key": "a5c3",
+       "label": "Área 5 · Grupo C · Nivel 3",
+       "area": 5,
+       "group": "C",
+       "level": 3,
+       "annual": 28070.72,
+       "cells": {
+        "base": 25263.65,
+        "plus": 2807.07,
+        "total": 28070.72
+       },
+       "page": 5
+      },
+      {
+       "key": "a5d1",
+       "label": "Área 5 · Grupo D · Nivel 1",
+       "area": 5,
+       "group": "D",
+       "level": 1,
+       "annual": 23375.89,
+       "cells": {
+        "base": 21038.3,
+        "plus": 2337.59,
+        "total": 23375.89
+       },
+       "page": 5
+      },
+      {
+       "key": "a5d2",
+       "label": "Área 5 · Grupo D · Nivel 2",
+       "area": 5,
+       "group": "D",
+       "level": 2,
+       "annual": 22011.78,
+       "cells": {
+        "base": 19810.6,
+        "plus": 2201.18,
+        "total": 22011.78
+       },
+       "page": 5
+      },
+      {
+       "key": "a5d3",
+       "label": "Área 5 · Grupo D · Nivel 3",
+       "area": 5,
+       "group": "D",
+       "level": 3,
+       "annual": 21391.2,
+       "cells": {
+        "base": 19252.08,
+        "plus": 2139.12,
+        "total": 21391.2
+       },
+       "page": 5
+      },
+      {
+       "key": "a5e1",
+       "label": "Área 5 · Grupo E · Nivel 1",
+       "area": 5,
+       "group": "E",
+       "level": 1,
+       "annual": 20248.14,
+       "cells": {
+        "base": 18223.32,
+        "plus": 2024.82,
+        "total": 20248.14
+       },
+       "page": 5
+      },
+      {
+       "key": "a5e2",
+       "label": "Área 5 · Grupo E · Nivel 2",
+       "area": 5,
+       "group": "E",
+       "level": 2,
+       "annual": 20031.44,
+       "cells": {
+        "base": 18028.3,
+        "plus": 2003.14,
+        "total": 20031.44
+       },
+       "page": 5
+      },
+      {
+       "key": "a6a1",
+       "label": "Área 6 · Grupo A · Nivel 1",
+       "area": 6,
+       "group": "A",
+       "level": 1,
+       "annual": 22557.27,
+       "cells": {
+        "base": 19997.34,
+        "plus": 2559.93,
+        "total": 22557.27
+       },
+       "page": 5
+      },
+      {
+       "key": "a6b1",
+       "label": "Área 6 · Grupo B · Nivel 1",
+       "area": 6,
+       "group": "B",
+       "level": 1,
+       "annual": 20635.33,
+       "cells": {
+        "base": 18555.85,
+        "plus": 2079.48,
+        "total": 20635.33
+       },
+       "page": 5
+      },
+      {
+       "key": "a6b2",
+       "label": "Área 6 · Grupo B · Nivel 2",
+       "area": 6,
+       "group": "B",
+       "level": 2,
+       "annual": 18658.93,
+       "cells": {
+        "base": 16650.25,
+        "plus": 2008.68,
+        "total": 18658.93
+       },
+       "page": 5
+      },
+      {
+       "key": "a6c1",
+       "label": "Área 6 · Grupo C · Nivel 1",
+       "area": 6,
+       "group": "C",
+       "level": 1,
+       "annual": 17654.0,
+       "cells": {
+        "base": 15337.8,
+        "plus": 2316.2,
+        "total": 17654.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6c2",
+       "label": "Área 6 · Grupo C · Nivel 2",
+       "area": 6,
+       "group": "C",
+       "level": 2,
+       "annual": 17574.0,
+       "cells": {
+        "base": 15025.77,
+        "plus": 2548.23,
+        "total": 17574.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6c3",
+       "label": "Área 6 · Grupo C · Nivel 3",
+       "area": 6,
+       "group": "C",
+       "level": 3,
+       "annual": 17494.0,
+       "cells": {
+        "base": 14815.66,
+        "plus": 2678.34,
+        "total": 17494.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6d1",
+       "label": "Área 6 · Grupo D · Nivel 1",
+       "area": 6,
+       "group": "D",
+       "level": 1,
+       "annual": 17414.0,
+       "cells": {
+        "base": 14850.66,
+        "plus": 2563.34,
+        "total": 17414.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6d2",
+       "label": "Área 6 · Grupo D · Nivel 2",
+       "area": 6,
+       "group": "D",
+       "level": 2,
+       "annual": 17334.0,
+       "cells": {
+        "base": 14780.7,
+        "plus": 2553.3,
+        "total": 17334.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6d3",
+       "label": "Área 6 · Grupo D · Nivel 3",
+       "area": 6,
+       "group": "D",
+       "level": 3,
+       "annual": 17254.0,
+       "cells": {
+        "base": 14598.61,
+        "plus": 2655.39,
+        "total": 17254.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6e1",
+       "label": "Área 6 · Grupo E · Nivel 1",
+       "area": 6,
+       "group": "E",
+       "level": 1,
+       "annual": 17174.0,
+       "cells": {
+        "base": 14074.09,
+        "plus": 3099.91,
+        "total": 17174.0
+       },
+       "page": 5
+      },
+      {
+       "key": "a6e2",
+       "label": "Área 6 · Grupo E · Nivel 2",
+       "area": 6,
+       "group": "E",
+       "level": 2,
+       "annual": 17094.0,
+       "cells": {
+        "base": 13979.47,
+        "plus": 3114.53,
+        "total": 17094.0
+       },
+       "page": 5
+      },
+      {
+       "key": "tit-grado-superior",
+       "label": "Tit. grado superior",
+       "area": null,
+       "adp": true,
+       "annual": 29949.83,
+       "cells": {
+        "base": 26954.84,
+        "plus": 2994.99,
+        "total": 29949.83
+       },
+       "page": 5
+      },
+      {
+       "key": "tit-grado-medio",
+       "label": "Tit. grado medio",
+       "area": null,
+       "adp": true,
+       "annual": 21355.39,
+       "cells": {
+        "base": 19219.86,
+        "plus": 2135.53,
+        "total": 21355.39
+       },
+       "page": 5
+      },
+      {
+       "key": "delineante",
+       "label": "Delineante",
+       "area": null,
+       "adp": true,
+       "annual": 17094.0,
+       "cells": {
+        "base": 15384.6,
+        "plus": 1709.4,
+        "total": 17094.0
+       },
+       "page": 5
+      }
+     ],
+     "cols": [
+      [
+       "base",
+       "Salario base"
+      ],
+      [
+       "plus",
+       "Plus convenio"
+      ],
+      [
+       "total",
+       "Total anual"
+      ]
+     ],
+     "src": {
+      "doc": "BOE-A-2026-9024",
+      "where": "Anexo I del acta de 23-03-2026",
+      "frag": "Nuevas tablas 2026 y 2027",
+      "page": 4
+     }
+    },
+    "2027": {
+     "rows": [
+      {
+       "key": "a1a1",
+       "label": "Área 1 · Grupo A · Nivel 1",
+       "area": 1,
+       "group": "A",
+       "level": 1,
+       "annual": 23233.99,
+       "cells": {
+        "base": 20597.26,
+        "plus": 2636.73,
+        "total": 23233.99
+       },
+       "page": 4
+      },
+      {
+       "key": "a1b1",
+       "label": "Área 1 · Grupo B · Nivel 1",
+       "area": 1,
+       "group": "B",
+       "level": 1,
+       "annual": 21254.39,
+       "cells": {
+        "base": 19112.53,
+        "plus": 2141.86,
+        "total": 21254.39
+       },
+       "page": 4
+      },
+      {
+       "key": "a1b2",
+       "label": "Área 1 · Grupo B · Nivel 2",
+       "area": 1,
+       "group": "B",
+       "level": 2,
+       "annual": 19218.7,
+       "cells": {
+        "base": 17149.76,
+        "plus": 2068.94,
+        "total": 19218.7
+       },
+       "page": 4
+      },
+      {
+       "key": "a1c1",
+       "label": "Área 1 · Grupo C · Nivel 1",
+       "area": 1,
+       "group": "C",
+       "level": 1,
+       "annual": 18183.62,
+       "cells": {
+        "base": 15797.93,
+        "plus": 2385.69,
+        "total": 18183.62
+       },
+       "page": 4
+      },
+      {
+       "key": "a1c2",
+       "label": "Área 1 · Grupo C · Nivel 2",
+       "area": 1,
+       "group": "C",
+       "level": 2,
+       "annual": 18101.22,
+       "cells": {
+        "base": 15476.54,
+        "plus": 2624.68,
+        "total": 18101.22
+       },
+       "page": 4
+      },
+      {
+       "key": "a1c3",
+       "label": "Área 1 · Grupo C · Nivel 3",
+       "area": 1,
+       "group": "C",
+       "level": 3,
+       "annual": 18018.82,
+       "cells": {
+        "base": 15260.13,
+        "plus": 2758.69,
+        "total": 18018.82
+       },
+       "page": 4
+      },
+      {
+       "key": "a1d1",
+       "label": "Área 1 · Grupo D · Nivel 1",
+       "area": 1,
+       "group": "D",
+       "level": 1,
+       "annual": 17936.42,
+       "cells": {
+        "base": 15296.18,
+        "plus": 2640.24,
+        "total": 17936.42
+       },
+       "page": 4
+      },
+      {
+       "key": "a1d2",
+       "label": "Área 1 · Grupo D · Nivel 2",
+       "area": 1,
+       "group": "D",
+       "level": 2,
+       "annual": 17854.02,
+       "cells": {
+        "base": 15224.12,
+        "plus": 2629.9,
+        "total": 17854.02
+       },
+       "page": 4
+      },
+      {
+       "key": "a1d3",
+       "label": "Área 1 · Grupo D · Nivel 3",
+       "area": 1,
+       "group": "D",
+       "level": 3,
+       "annual": 17771.62,
+       "cells": {
+        "base": 15036.57,
+        "plus": 2735.05,
+        "total": 17771.62
+       },
+       "page": 4
+      },
+      {
+       "key": "a1e1",
+       "label": "Área 1 · Grupo E · Nivel 1",
+       "area": 1,
+       "group": "E",
+       "level": 1,
+       "annual": 17689.22,
+       "cells": {
+        "base": 14496.31,
+        "plus": 3192.91,
+        "total": 17689.22
+       },
+       "page": 4
+      },
+      {
+       "key": "a1e2",
+       "label": "Área 1 · Grupo E · Nivel 2",
+       "area": 1,
+       "group": "E",
+       "level": 2,
+       "annual": 17606.82,
+       "cells": {
+        "base": 14400.63,
+        "plus": 3206.19,
+        "total": 17606.82
+       },
+       "page": 4
+      },
+      {
+       "key": "a2a1",
+       "label": "Área 2 · Grupo A · Nivel 1",
+       "area": 2,
+       "group": "A",
+       "level": 1,
+       "annual": 23600.95,
+       "cells": {
+        "base": 20780.74,
+        "plus": 2820.21,
+        "total": 23600.95
+       },
+       "page": 4
+      },
+      {
+       "key": "a2b1",
+       "label": "Área 2 · Grupo B · Nivel 1",
+       "area": 2,
+       "group": "B",
+       "level": 1,
+       "annual": 21618.72,
+       "cells": {
+        "base": 19294.69,
+        "plus": 2324.03,
+        "total": 21618.72
+       },
+       "page": 4
+      },
+      {
+       "key": "a2b2",
+       "label": "Área 2 · Grupo B · Nivel 2",
+       "area": 2,
+       "group": "B",
+       "level": 2,
+       "annual": 19611.7,
+       "cells": {
+        "base": 17346.27,
+        "plus": 2265.43,
+        "total": 19611.7
+       },
+       "page": 4
+      },
+      {
+       "key": "a2c1",
+       "label": "Área 2 · Grupo C · Nivel 1",
+       "area": 2,
+       "group": "C",
+       "level": 1,
+       "annual": 18403.3,
+       "cells": {
+        "base": 15797.81,
+        "plus": 2605.49,
+        "total": 18403.3
+       },
+       "page": 4
+      },
+      {
+       "key": "a2c2",
+       "label": "Área 2 · Grupo C · Nivel 2",
+       "area": 2,
+       "group": "C",
+       "level": 2,
+       "annual": 18101.22,
+       "cells": {
+        "base": 15313.49,
+        "plus": 2787.73,
+        "total": 18101.22
+       },
+       "page": 4
+      },
+      {
+       "key": "a2c3",
+       "label": "Área 2 · Grupo C · Nivel 3",
+       "area": 2,
+       "group": "C",
+       "level": 3,
+       "annual": 18018.82,
+       "cells": {
+        "base": 15117.79,
+        "plus": 2901.03,
+        "total": 18018.82
+       },
+       "page": 4
+      },
+      {
+       "key": "a2d1",
+       "label": "Área 2 · Grupo D · Nivel 1",
+       "area": 2,
+       "group": "D",
+       "level": 1,
+       "annual": 17936.42,
+       "cells": {
+        "base": 15170.63,
+        "plus": 2765.79,
+        "total": 17936.42
+       },
+       "page": 4
+      },
+      {
+       "key": "a2d2",
+       "label": "Área 2 · Grupo D · Nivel 2",
+       "area": 2,
+       "group": "D",
+       "level": 2,
+       "annual": 17854.02,
+       "cells": {
+        "base": 15117.0,
+        "plus": 2737.02,
+        "total": 17854.02
+       },
+       "page": 4
+      },
+      {
+       "key": "a2d3",
+       "label": "Área 2 · Grupo D · Nivel 3",
+       "area": 2,
+       "group": "D",
+       "level": 3,
+       "annual": 17771.62,
+       "cells": {
+        "base": 14951.26,
+        "plus": 2820.36,
+        "total": 17771.62
+       },
+       "page": 4
+      },
+      {
+       "key": "a2e1",
+       "label": "Área 2 · Grupo E · Nivel 1",
+       "area": 2,
+       "group": "E",
+       "level": 1,
+       "annual": 17689.22,
+       "cells": {
+        "base": 14448.55,
+        "plus": 3240.67,
+        "total": 17689.22
+       },
+       "page": 4
+      },
+      {
+       "key": "a2e2",
+       "label": "Área 2 · Grupo E · Nivel 2",
+       "area": 2,
+       "group": "E",
+       "level": 2,
+       "annual": 17606.82,
+       "cells": {
+        "base": 14388.3,
+        "plus": 3218.52,
+        "total": 17606.82
+       },
+       "page": 4
+      },
+      {
+       "key": "a3a1",
+       "label": "Área 3 · Grupo A · Nivel 1",
+       "area": 3,
+       "group": "A",
+       "level": 1,
+       "annual": 31831.5,
+       "cells": {
+        "base": 29283.18,
+        "plus": 2548.32,
+        "total": 31831.5
+       },
+       "page": 4
+      },
+      {
+       "key": "a3b1",
+       "label": "Área 3 · Grupo B · Nivel 1",
+       "area": 3,
+       "group": "B",
+       "level": 1,
+       "annual": 30877.56,
+       "cells": {
+        "base": 28407.35,
+        "plus": 2470.21,
+        "total": 30877.56
+       },
+       "page": 4
+      },
+      {
+       "key": "a3b2",
+       "label": "Área 3 · Grupo B · Nivel 2",
+       "area": 3,
+       "group": "B",
+       "level": 2,
+       "annual": 29952.39,
+       "cells": {
+        "base": 27556.2,
+        "plus": 2396.19,
+        "total": 29952.39
+       },
+       "page": 4
+      },
+      {
+       "key": "a3c1",
+       "label": "Área 3 · Grupo C · Nivel 1",
+       "area": 3,
+       "group": "C",
+       "level": 1,
+       "annual": 29276.04,
+       "cells": {
+        "base": 26945.49,
+        "plus": 2330.55,
+        "total": 29276.04
+       },
+       "page": 4
+      },
+      {
+       "key": "a3c2",
+       "label": "Área 3 · Grupo C · Nivel 2",
+       "area": 3,
+       "group": "C",
+       "level": 2,
+       "annual": 27373.92,
+       "cells": {
+        "base": 25195.26,
+        "plus": 2178.66,
+        "total": 27373.92
+       },
+       "page": 4
+      },
+      {
+       "key": "a3c3",
+       "label": "Área 3 · Grupo C · Nivel 3",
+       "area": 3,
+       "group": "C",
+       "level": 3,
+       "annual": 24828.53,
+       "cells": {
+        "base": 22801.0,
+        "plus": 2027.53,
+        "total": 24828.53
+       },
+       "page": 4
+      },
+      {
+       "key": "a3d1",
+       "label": "Área 3 · Grupo D · Nivel 1",
+       "area": 3,
+       "group": "D",
+       "level": 1,
+       "annual": 21049.09,
+       "cells": {
+        "base": 19321.7,
+        "plus": 1727.39,
+        "total": 21049.09
+       },
+       "page": 4
+      },
+      {
+       "key": "a3d2",
+       "label": "Área 3 · Grupo D · Nivel 2",
+       "area": 3,
+       "group": "D",
+       "level": 2,
+       "annual": 19484.73,
+       "cells": {
+        "base": 17925.96,
+        "plus": 1558.77,
+        "total": 19484.73
+       },
+       "page": 4
+      },
+      {
+       "key": "a3d3",
+       "label": "Área 3 · Grupo D · Nivel 3",
+       "area": 3,
+       "group": "D",
+       "level": 3,
+       "annual": 19098.61,
+       "cells": {
+        "base": 17577.0,
+        "plus": 1521.61,
+        "total": 19098.61
+       },
+       "page": 4
+      },
+      {
+       "key": "a3e1",
+       "label": "Área 3 · Grupo E · Nivel 1",
+       "area": 3,
+       "group": "E",
+       "level": 1,
+       "annual": 18844.56,
+       "cells": {
+        "base": 17309.87,
+        "plus": 1534.69,
+        "total": 18844.56
+       },
+       "page": 4
+      },
+      {
+       "key": "a3e2",
+       "label": "Área 3 · Grupo E · Nivel 2",
+       "area": 3,
+       "group": "E",
+       "level": 2,
+       "annual": 18353.57,
+       "cells": {
+        "base": 16905.47,
+        "plus": 1448.1,
+        "total": 18353.57
+       },
+       "page": 4
+      },
+      {
+       "key": "a4a1",
+       "label": "Área 4 · Grupo A · Nivel 1",
+       "area": 4,
+       "group": "A",
+       "level": 1,
+       "annual": 31951.88,
+       "cells": {
+        "base": 29340.86,
+        "plus": 2611.02,
+        "total": 31951.88
+       },
+       "page": 5
+      },
+      {
+       "key": "a4b1",
+       "label": "Área 4 · Grupo B · Nivel 1",
+       "area": 4,
+       "group": "B",
+       "level": 1,
+       "annual": 31778.61,
+       "cells": {
+        "base": 28600.75,
+        "plus": 3177.86,
+        "total": 31778.61
+       },
+       "page": 5
+      },
+      {
+       "key": "a4b2",
+       "label": "Área 4 · Grupo B · Nivel 2",
+       "area": 4,
+       "group": "B",
+       "level": 2,
+       "annual": 30848.33,
+       "cells": {
+        "base": 27763.49,
+        "plus": 3084.84,
+        "total": 30848.33
+       },
+       "page": 5
+      },
+      {
+       "key": "a4c1",
+       "label": "Área 4 · Grupo C · Nivel 1",
+       "area": 4,
+       "group": "C",
+       "level": 1,
+       "annual": 29840.1,
+       "cells": {
+        "base": 26856.1,
+        "plus": 2984.0,
+        "total": 29840.1
+       },
+       "page": 5
+      },
+      {
+       "key": "a4c2",
+       "label": "Área 4 · Grupo C · Nivel 2",
+       "area": 4,
+       "group": "C",
+       "level": 2,
+       "annual": 27889.24,
+       "cells": {
+        "base": 25100.33,
+        "plus": 2788.91,
+        "total": 27889.24
+       },
+       "page": 5
+      },
+      {
+       "key": "a4c3",
+       "label": "Área 4 · Grupo C · Nivel 3",
+       "area": 4,
+       "group": "C",
+       "level": 3,
+       "annual": 25141.61,
+       "cells": {
+        "base": 22627.44,
+        "plus": 2514.17,
+        "total": 25141.61
+       },
+       "page": 5
+      },
+      {
+       "key": "a4d1",
+       "label": "Área 4 · Grupo D · Nivel 1",
+       "area": 4,
+       "group": "D",
+       "level": 1,
+       "annual": 21307.22,
+       "cells": {
+        "base": 19176.49,
+        "plus": 2130.73,
+        "total": 21307.22
+       },
+       "page": 5
+      },
+      {
+       "key": "a4d2",
+       "label": "Área 4 · Grupo D · Nivel 2",
+       "area": 4,
+       "group": "D",
+       "level": 2,
+       "annual": 20063.84,
+       "cells": {
+        "base": 18057.45,
+        "plus": 2006.39,
+        "total": 20063.84
+       },
+       "page": 5
+      },
+      {
+       "key": "a4d3",
+       "label": "Área 4 · Grupo D · Nivel 3",
+       "area": 4,
+       "group": "D",
+       "level": 3,
+       "annual": 19498.17,
+       "cells": {
+        "base": 17548.35,
+        "plus": 1949.82,
+        "total": 19498.17
+       },
+       "page": 5
+      },
+      {
+       "key": "a4e1",
+       "label": "Área 4 · Grupo E · Nivel 1",
+       "area": 4,
+       "group": "E",
+       "level": 1,
+       "annual": 18959.6,
+       "cells": {
+        "base": 17092.99,
+        "plus": 1866.61,
+        "total": 18959.6
+       },
+       "page": 5
+      },
+      {
+       "key": "a4e2",
+       "label": "Área 4 · Grupo E · Nivel 2",
+       "area": 4,
+       "group": "E",
+       "level": 2,
+       "annual": 18756.71,
+       "cells": {
+        "base": 16881.04,
+        "plus": 1875.67,
+        "total": 18756.71
+       },
+       "page": 5
+      },
+      {
+       "key": "a5a1",
+       "label": "Área 5 · Grupo A · Nivel 1",
+       "area": 5,
+       "group": "A",
+       "level": 1,
+       "annual": 36744.66,
+       "cells": {
+        "base": 33070.19,
+        "plus": 3674.47,
+        "total": 36744.66
+       },
+       "page": 5
+      },
+      {
+       "key": "a5b1",
+       "label": "Área 5 · Grupo B · Nivel 1",
+       "area": 5,
+       "group": "B",
+       "level": 1,
+       "annual": 36545.41,
+       "cells": {
+        "base": 32890.87,
+        "plus": 3654.54,
+        "total": 36545.41
+       },
+       "page": 5
+      },
+      {
+       "key": "a5b2",
+       "label": "Área 5 · Grupo B · Nivel 2",
+       "area": 5,
+       "group": "B",
+       "level": 2,
+       "annual": 35475.59,
+       "cells": {
+        "base": 31928.03,
+        "plus": 3547.56,
+        "total": 35475.59
+       },
+       "page": 5
+      },
+      {
+       "key": "a5c1",
+       "label": "Área 5 · Grupo C · Nivel 1",
+       "area": 5,
+       "group": "C",
+       "level": 1,
+       "annual": 34316.12,
+       "cells": {
+        "base": 30884.51,
+        "plus": 3431.61,
+        "total": 34316.12
+       },
+       "page": 5
+      },
+      {
+       "key": "a5c2",
+       "label": "Área 5 · Grupo C · Nivel 2",
+       "area": 5,
+       "group": "C",
+       "level": 2,
+       "annual": 32072.63,
+       "cells": {
+        "base": 28865.37,
+        "plus": 3207.26,
+        "total": 32072.63
+       },
+       "page": 5
+      },
+      {
+       "key": "a5c3",
+       "label": "Área 5 · Grupo C · Nivel 3",
+       "area": 5,
+       "group": "C",
+       "level": 3,
+       "annual": 28912.84,
+       "cells": {
+        "base": 26021.56,
+        "plus": 2891.28,
+        "total": 28912.84
+       },
+       "page": 5
+      },
+      {
+       "key": "a5d1",
+       "label": "Área 5 · Grupo D · Nivel 1",
+       "area": 5,
+       "group": "D",
+       "level": 1,
+       "annual": 24077.17,
+       "cells": {
+        "base": 21669.45,
+        "plus": 2407.72,
+        "total": 24077.17
+       },
+       "page": 5
+      },
+      {
+       "key": "a5d2",
+       "label": "Área 5 · Grupo D · Nivel 2",
+       "area": 5,
+       "group": "D",
+       "level": 2,
+       "annual": 22672.14,
+       "cells": {
+        "base": 20404.92,
+        "plus": 2267.22,
+        "total": 22672.14
+       },
+       "page": 5
+      },
+      {
+       "key": "a5d3",
+       "label": "Área 5 · Grupo D · Nivel 3",
+       "area": 5,
+       "group": "D",
+       "level": 3,
+       "annual": 22032.93,
+       "cells": {
+        "base": 19829.64,
+        "plus": 2203.29,
+        "total": 22032.93
+       },
+       "page": 5
+      },
+      {
+       "key": "a5e1",
+       "label": "Área 5 · Grupo E · Nivel 1",
+       "area": 5,
+       "group": "E",
+       "level": 1,
+       "annual": 20855.58,
+       "cells": {
+        "base": 18770.02,
+        "plus": 2085.56,
+        "total": 20855.58
+       },
+       "page": 5
+      },
+      {
+       "key": "a5e2",
+       "label": "Área 5 · Grupo E · Nivel 2",
+       "area": 5,
+       "group": "E",
+       "level": 2,
+       "annual": 20632.38,
+       "cells": {
+        "base": 18569.15,
+        "plus": 2063.23,
+        "total": 20632.38
+       },
+       "page": 5
+      },
+      {
+       "key": "a6a1",
+       "label": "Área 6 · Grupo A · Nivel 1",
+       "area": 6,
+       "group": "A",
+       "level": 1,
+       "annual": 23233.99,
+       "cells": {
+        "base": 20597.26,
+        "plus": 2636.73,
+        "total": 23233.99
+       },
+       "page": 5
+      },
+      {
+       "key": "a6b1",
+       "label": "Área 6 · Grupo B · Nivel 1",
+       "area": 6,
+       "group": "B",
+       "level": 1,
+       "annual": 21254.39,
+       "cells": {
+        "base": 19112.53,
+        "plus": 2141.86,
+        "total": 21254.39
+       },
+       "page": 5
+      },
+      {
+       "key": "a6b2",
+       "label": "Área 6 · Grupo B · Nivel 2",
+       "area": 6,
+       "group": "B",
+       "level": 2,
+       "annual": 19218.7,
+       "cells": {
+        "base": 17149.76,
+        "plus": 2068.94,
+        "total": 19218.7
+       },
+       "page": 5
+      },
+      {
+       "key": "a6c1",
+       "label": "Área 6 · Grupo C · Nivel 1",
+       "area": 6,
+       "group": "C",
+       "level": 1,
+       "annual": 18183.62,
+       "cells": {
+        "base": 15797.93,
+        "plus": 2385.69,
+        "total": 18183.62
+       },
+       "page": 5
+      },
+      {
+       "key": "a6c2",
+       "label": "Área 6 · Grupo C · Nivel 2",
+       "area": 6,
+       "group": "C",
+       "level": 2,
+       "annual": 18101.22,
+       "cells": {
+        "base": 15476.54,
+        "plus": 2624.68,
+        "total": 18101.22
+       },
+       "page": 5
+      },
+      {
+       "key": "a6c3",
+       "label": "Área 6 · Grupo C · Nivel 3",
+       "area": 6,
+       "group": "C",
+       "level": 3,
+       "annual": 18018.82,
+       "cells": {
+        "base": 15260.13,
+        "plus": 2758.69,
+        "total": 18018.82
+       },
+       "page": 5
+      },
+      {
+       "key": "a6d1",
+       "label": "Área 6 · Grupo D · Nivel 1",
+       "area": 6,
+       "group": "D",
+       "level": 1,
+       "annual": 17936.42,
+       "cells": {
+        "base": 15296.18,
+        "plus": 2640.24,
+        "total": 17936.42
+       },
+       "page": 5
+      },
+      {
+       "key": "a6d2",
+       "label": "Área 6 · Grupo D · Nivel 2",
+       "area": 6,
+       "group": "D",
+       "level": 2,
+       "annual": 17854.02,
+       "cells": {
+        "base": 15224.12,
+        "plus": 2629.9,
+        "total": 17854.02
+       },
+       "page": 5
+      },
+      {
+       "key": "a6d3",
+       "label": "Área 6 · Grupo D · Nivel 3",
+       "area": 6,
+       "group": "D",
+       "level": 3,
+       "annual": 17771.62,
+       "cells": {
+        "base": 15036.57,
+        "plus": 2735.05,
+        "total": 17771.62
+       },
+       "page": 5
+      },
+      {
+       "key": "a6e1",
+       "label": "Área 6 · Grupo E · Nivel 1",
+       "area": 6,
+       "group": "E",
+       "level": 1,
+       "annual": 17689.22,
+       "cells": {
+        "base": 14496.31,
+        "plus": 3192.91,
+        "total": 17689.22
+       },
+       "page": 5
+      },
+      {
+       "key": "a6e2",
+       "label": "Área 6 · Grupo E · Nivel 2",
+       "area": 6,
+       "group": "E",
+       "level": 2,
+       "annual": 17606.82,
+       "cells": {
+        "base": 14398.85,
+        "plus": 3207.97,
+        "total": 17606.82
+       },
+       "page": 5
+      },
+      {
+       "key": "tit-grado-superior",
+       "label": "Tit. grado superior",
+       "area": null,
+       "adp": true,
+       "annual": 30848.33,
+       "cells": {
+        "base": 27763.49,
+        "plus": 3084.84,
+        "total": 30848.33
+       },
+       "page": 5
+      },
+      {
+       "key": "tit-grado-medio",
+       "label": "Tit. grado medio",
+       "area": null,
+       "adp": true,
+       "annual": 21996.06,
+       "cells": {
+        "base": 19796.46,
+        "plus": 2199.6,
+        "total": 21996.06
+       },
+       "page": 5
+      },
+      {
+       "key": "delineante",
+       "label": "Delineante",
+       "area": null,
+       "adp": true,
+       "annual": 17606.82,
+       "cells": {
+        "base": 15846.14,
+        "plus": 1760.68,
+        "total": 17606.82
+       },
+       "page": 5
+      }
+     ],
+     "cols": [
+      [
+       "base",
+       "Salario base"
+      ],
+      [
+       "plus",
+       "Plus convenio"
+      ],
+      [
+       "total",
+       "Total anual"
+      ]
+     ],
+     "src": {
+      "doc": "BOE-A-2026-9024",
+      "where": "Anexo I del acta de 23-03-2026",
+      "frag": "Nuevas tablas 2026 y 2027",
+      "page": 4
+     }
+    }
+   },
+   "notes": []
+  },
+  {
+   "slug": "seguridad-privada",
+   "name": "Empresas de seguridad",
+   "code": "99004615011982",
+   "title": "Convenio colectivo estatal de empresas de seguridad 2026-2030",
+   "docs": [
+    {
+     "id": "BOE-A-2026-8569",
+     "role": "convenio",
+     "title": "Resolución de 8 de abril de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo estatal de empresas de seguridad 2026-2030.",
+     "pub": "2026-04-18",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-8569",
+     "pdf": "https://www.boe.es/boe/dias/2026/04/18/pdfs/BOE-A-2026-8569.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2026-01-01",
+     "quote": "El presente Convenio entrará en vigor el día 1 de enero de 2026, con independencia de la fecha de su publicación en el «Boletín Oficial del Estado», y mantendrá su vigencia hasta el 31 de diciembre del 2030, quedando prorrogado íntegramente hasta su sustitución por otro Convenio de igual ámbito y eficacia.",
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Artículo 5",
+      "frag": "El presente Convenio entrará en",
+      "page": 9
+     }
+    },
+    "hasta": {
+     "v": "2030-12-31",
+     "quote": "El presente Convenio entrará en vigor el día 1 de enero de 2026, con independencia de la fecha de su publicación en el «Boletín Oficial del Estado», y mantendrá su vigencia hasta el 31 de diciembre del 2030, quedando prorrogado íntegramente hasta su sustitución por otro Convenio de igual ámbito y eficacia.",
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Artículo 5",
+      "frag": "El presente Convenio entrará en",
+      "page": 9
+     }
+    }
+   },
+   "jornada": {
+    "v": 1782,
+    "quote": "La jornada de trabajo será de 1.782 horas anuales de trabajo efectivo en cómputo mensual, a razón de 162 horas.",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 52",
+     "frag": "La jornada de trabajo será",
+     "page": 44
+    }
+   },
+   "jornada_mes": {
+    "v": 162,
+    "quote": "La jornada de trabajo será de 1.782 horas anuales de trabajo efectivo en cómputo mensual, a razón de 162 horas.",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 52",
+     "frag": "La jornada de trabajo será",
+     "page": 44
+    }
+   },
+   "vacaciones": {
+    "v": 31,
+    "quote": "Tendrán una duración de treinta y un días naturales para todo el personal de las Empresas sujetas a este Convenio Colectivo que lleve un año al servicio de las mismas.",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 57",
+     "frag": "Tendrán una duración de treinta",
+     "page": 54
+    }
+   },
+   "vac_unit": "naturales",
+   "pagas": {
+    "v": 15,
+    "quote": "Gratificación de Julio y Navidad.–El personal al servicio de las Empresas de Seguridad percibirá dos gratificaciones extraordinarias con los devengos y fechas de pago siguientes:",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 45",
+     "frag": "Gratificación de Julio y Navidad.–El",
+     "page": 41
+    }
+   },
+   "marzo": {
+    "v": true,
+    "quote": "Gratificación de Marzo: Todas las personas trabajadoras de las Empresas de Seguridad sujetas a este Convenio, cualquiera que sea la modalidad de su contrato de trabajo, tendrá el derecho al percibo de una paga en marzo.",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 45",
+     "frag": "Gratificación de Marzo: Todas las",
+     "page": 42
+    }
+   },
+   "pagas_note": "Tres pagas extra (julio, Navidad y marzo del año siguiente), cada una de una mensualidad de salario base más los pluses de peligrosidad y actividad, sin transporte ni vestuario. El «total anual» de la tabla ya las incluye.",
+   "years": {
+    "2026": {
+     "rows": [
+      {
+       "key": "director-a-general",
+       "label": "Director/a General",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 35640.27,
+       "cells": {
+        "base": 2265.77,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 2403.58,
+        "anual": 35640.27
+       },
+       "page": 75,
+       "extra": 2265.77,
+       "noct": null,
+       "quin": 107.75
+      },
+      {
+       "key": "director-a-comercial",
+       "label": "Director/a Comercial",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 32325.87,
+       "cells": {
+        "base": 2044.81,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 2182.62,
+        "anual": 32325.87
+       },
+       "page": 75,
+       "extra": 2044.81,
+       "noct": null,
+       "quin": 96.62
+      },
+      {
+       "key": "director-a-administrativo-a",
+       "label": "Director/a Administrativo/a",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 32325.87,
+       "cells": {
+        "base": 2044.81,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 2182.62,
+        "anual": 32325.87
+       },
+       "page": 75,
+       "extra": 2044.81,
+       "noct": null,
+       "quin": 96.62
+      },
+      {
+       "key": "director-a-tecnico-a-y-o-de-operaciones",
+       "label": "Director/a Técnico/a y/o de Operaciones",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 32325.87,
+       "cells": {
+        "base": 2044.81,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 2182.62,
+        "anual": 32325.87
+       },
+       "page": 75,
+       "extra": 2044.81,
+       "noct": null,
+       "quin": 96.62
+      },
+      {
+       "key": "director-a-de-recursos-humanos-director-a-de-personal",
+       "label": "Director/a de Recursos Humanos/Director/a de Personal",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 32325.87,
+       "cells": {
+        "base": 2044.81,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 2182.62,
+        "anual": 32325.87
+       },
+       "page": 75,
+       "extra": 2044.81,
+       "noct": null,
+       "quin": 96.62
+      },
+      {
+       "key": "jefe-a-de-personal",
+       "label": "Jefe/a de Personal",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 29011.17,
+       "cells": {
+        "base": 1823.83,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1961.64,
+        "anual": 29011.17
+       },
+       "page": 75,
+       "extra": 1823.83,
+       "noct": null,
+       "quin": 85.49
+      },
+      {
+       "key": "jefe-a-de-seguridad",
+       "label": "Jefe/a de Seguridad",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 29011.17,
+       "cells": {
+        "base": 1823.83,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1961.64,
+        "anual": 29011.17
+       },
+       "page": 75,
+       "extra": 1823.83,
+       "noct": null,
+       "quin": 85.49
+      },
+      {
+       "key": "titulado-a-de-postgrado-master-y-antiguo-titulado-a-superior",
+       "label": "Titulado/a de Postgrado/Máster (y antiguo Titulado/a Superior)",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 29011.17,
+       "cells": {
+        "base": 1823.83,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1961.64,
+        "anual": 29011.17
+       },
+       "page": 75,
+       "extra": 1823.83,
+       "noct": null,
+       "quin": null
+      },
+      {
+       "key": "titulado-a-de-grado-y-antiguo-titulado-medio",
+       "label": "Titulado/a de Grado (y antiguo Titulado Medio)",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 25695.72,
+       "cells": {
+        "base": 1602.8,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1740.61,
+        "anual": 25695.72
+       },
+       "page": 75,
+       "extra": 1602.8,
+       "noct": null,
+       "quin": 74.36
+      },
+      {
+       "key": "tecnico-a-de-prevencion-de-nivel-superior",
+       "label": "Técnico/a de Prevención de Nivel Superior",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 25695.72,
+       "cells": {
+        "base": 1602.8,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1740.61,
+        "anual": 25695.72
+       },
+       "page": 75,
+       "extra": 1602.8,
+       "noct": null,
+       "quin": 74.36
+      },
+      {
+       "key": "delegado-a-gerente",
+       "label": "Delegado/a-Gerente",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 25695.72,
+       "cells": {
+        "base": 1602.8,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1740.61,
+        "anual": 25695.72
+       },
+       "page": 75,
+       "extra": 1602.8,
+       "noct": null,
+       "quin": 74.36
+      },
+      {
+       "key": "jefe-a-de-primera",
+       "label": "Jefe/a de Primera",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 25695.72,
+       "cells": {
+        "base": 1517.21,
+        "pel": 0.0,
+        "act": 85.59,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1740.61,
+        "anual": 25695.72
+       },
+       "page": 75,
+       "extra": 1602.8,
+       "noct": 1.75,
+       "quin": 69.44
+      },
+      {
+       "key": "jefe-a-de-segunda",
+       "label": "Jefe/a de Segunda",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 24370.62,
+       "cells": {
+        "base": 1415.49,
+        "pel": 0.0,
+        "act": 98.97,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1652.27,
+        "anual": 24370.62
+       },
+       "page": 75,
+       "extra": 1514.46,
+       "noct": 1.57,
+       "quin": 64.32
+      },
+      {
+       "key": "oficial-de-primera",
+       "label": "Oficial de Primera",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 21939.57,
+       "cells": {
+        "base": 1226.24,
+        "pel": 0.0,
+        "act": 126.15,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1490.2,
+        "anual": 21939.57
+       },
+       "page": 75,
+       "extra": 1352.39,
+       "noct": 1.44,
+       "quin": 58.45
+      },
+      {
+       "key": "oficial-de-segunda",
+       "label": "Oficial de Segunda",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 21055.77,
+       "cells": {
+        "base": 1160.86,
+        "pel": 0.0,
+        "act": 132.61,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1431.28,
+        "anual": 21055.77
+       },
+       "page": 75,
+       "extra": 1293.47,
+       "noct": 1.13,
+       "quin": 46.27
+      },
+      {
+       "key": "azafato-a",
+       "label": "Azafato/a",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 19729.47,
+       "cells": {
+        "base": 1058.97,
+        "pel": 0.0,
+        "act": 146.08,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1342.86,
+        "anual": 19729.47
+       },
+       "page": 75,
+       "extra": 1205.05,
+       "noct": 1.14,
+       "quin": 46.31
+      },
+      {
+       "key": "auxiliar",
+       "label": "Auxiliar",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 19729.47,
+       "cells": {
+        "base": 1058.97,
+        "pel": 0.0,
+        "act": 146.08,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1342.86,
+        "anual": 19729.47
+       },
+       "page": 75,
+       "extra": 1205.05,
+       "noct": 1.14,
+       "quin": 46.31
+      },
+      {
+       "key": "telefonista",
+       "label": "Telefonista",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 18747.72,
+       "cells": {
+        "base": 973.21,
+        "pel": 0.0,
+        "act": 166.39,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1277.41,
+        "anual": 18747.72
+       },
+       "page": 75,
+       "extra": 1139.6,
+       "noct": 0.98,
+       "quin": 38.55
+      },
+      {
+       "key": "analista",
+       "label": "Analista",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 29011.17,
+       "cells": {
+        "base": 1823.83,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1961.64,
+        "anual": 29011.17
+       },
+       "page": 76,
+       "extra": 1823.83,
+       "noct": null,
+       "quin": 85.49
+      },
+      {
+       "key": "programador-a-de-ordenador",
+       "label": "Programador/a de Ordenador",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 25695.72,
+       "cells": {
+        "base": 1602.8,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1740.61,
+        "anual": 25695.72
+       },
+       "page": 76,
+       "extra": 1602.8,
+       "noct": 1.86,
+       "quin": 74.36
+      },
+      {
+       "key": "operador-a-grabador-a-ordenador",
+       "label": "Operador/a/Grabador/a Ordenador",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 21939.57,
+       "cells": {
+        "base": 1226.72,
+        "pel": 0.0,
+        "act": 125.67,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1490.2,
+        "anual": 21939.57
+       },
+       "page": 76,
+       "extra": 1352.39,
+       "noct": 1.33,
+       "quin": 54.73
+      },
+      {
+       "key": "tecnico-a-de-recursos-humanos-seleccion-formacion",
+       "label": "Técnico/a de Recursos Humanos (Selección/Formación)",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 24370.62,
+       "cells": {
+        "base": 1412.63,
+        "pel": 0.0,
+        "act": 101.83,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1652.27,
+        "anual": 24370.62
+       },
+       "page": 76,
+       "extra": 1514.46,
+       "noct": 1.55,
+       "quin": 64.32
+      },
+      {
+       "key": "tecnico-a-de-prevencion-de-nivel-intermedio",
+       "label": "Técnico/a de Prevención de Nivel Intermedio",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 24370.62,
+       "cells": {
+        "base": 1412.63,
+        "pel": 0.0,
+        "act": 101.83,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1652.27,
+        "anual": 24370.62
+       },
+       "page": 76,
+       "extra": 1514.46,
+       "noct": 1.55,
+       "quin": 64.32
+      },
+      {
+       "key": "delineante-proyectista",
+       "label": "Delineante Proyectista",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 24370.62,
+       "cells": {
+        "base": 1412.63,
+        "pel": 0.0,
+        "act": 101.83,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1652.27,
+        "anual": 24370.62
+       },
+       "page": 76,
+       "extra": 1514.46,
+       "noct": 1.55,
+       "quin": 64.32
+      },
+      {
+       "key": "delineante",
+       "label": "Delineante",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 21939.57,
+       "cells": {
+        "base": 1226.72,
+        "pel": 0.0,
+        "act": 125.67,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1490.2,
+        "anual": 21939.57
+       },
+       "page": 76,
+       "extra": 1352.39,
+       "noct": 1.33,
+       "quin": 54.73
+      },
+      {
+       "key": "jefe-a-de-ventas",
+       "label": "Jefe/a de Ventas",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 25695.72,
+       "cells": {
+        "base": 1514.73,
+        "pel": 0.0,
+        "act": 88.07,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1740.61,
+        "anual": 25695.72
+       },
+       "page": 76,
+       "extra": 1602.8,
+       "noct": 1.75,
+       "quin": 69.44
+      },
+      {
+       "key": "tecnico-a-comercial",
+       "label": "Técnico/a Comercial",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 24370.62,
+       "cells": {
+        "base": 1412.63,
+        "pel": 0.0,
+        "act": 101.83,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1652.27,
+        "anual": 24370.62
+       },
+       "page": 76,
+       "extra": 1514.46,
+       "noct": 1.57,
+       "quin": 64.32
+      },
+      {
+       "key": "gestor-a-de-clientes",
+       "label": "Gestor/a de Clientes",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 22400.22,
+       "cells": {
+        "base": 1259.3,
+        "pel": 0.0,
+        "act": 123.8,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1520.91,
+        "anual": 22400.22
+       },
+       "page": 76,
+       "extra": 1383.1,
+       "noct": 1.38,
+       "quin": 56.57
+      },
+      {
+       "key": "vendedor-a-promotor-a",
+       "label": "Vendedor/a-Promotor/a",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 22381.17,
+       "cells": {
+        "base": 1259.3,
+        "pel": 0.0,
+        "act": 122.53,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1519.64,
+        "anual": 22381.17
+       },
+       "page": 76,
+       "extra": 1381.83,
+       "noct": 1.38,
+       "quin": 56.57
+      },
+      {
+       "key": "jefe-a-de-trafico",
+       "label": "Jefe/a de Tráfico",
+       "group": "Mandos intermedios",
+       "annual": 25810.17,
+       "cells": {
+        "base": 1597.51,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1748.24,
+        "anual": 25810.17
+       },
+       "page": 76,
+       "extra": 1610.43,
+       "noct": 1.53,
+       "quin": 62.95
+      },
+      {
+       "key": "jefe-a-de-vigilancia",
+       "label": "Jefe/a de Vigilancia",
+       "group": "Mandos intermedios",
+       "annual": 25810.17,
+       "cells": {
+        "base": 1597.51,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1748.24,
+        "anual": 25810.17
+       },
+       "page": 76,
+       "extra": 1610.43,
+       "noct": 1.53,
+       "quin": 62.95
+      },
+      {
+       "key": "jefe-a-de-servicios",
+       "label": "Jefe/a de Servicios",
+       "group": "Mandos intermedios",
+       "annual": 25810.17,
+       "cells": {
+        "base": 1597.51,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1748.24,
+        "anual": 25810.17
+       },
+       "page": 76,
+       "extra": 1610.43,
+       "noct": 1.53,
+       "quin": 62.95
+      },
+      {
+       "key": "jefe-a-de-camara-o-tesoreria-de-manipulado",
+       "label": "Jefe/a de Cámara o Tesorería de manipulado",
+       "group": "Mandos intermedios",
+       "annual": 25810.17,
+       "cells": {
+        "base": 1597.51,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1748.24,
+        "anual": 25810.17
+       },
+       "page": 76,
+       "extra": 1610.43,
+       "noct": 1.53,
+       "quin": 62.95
+      },
+      {
+       "key": "inspector-a-de-vigilancia-de-trafico-de-servicios",
+       "label": "Inspector/a (de vigilancia, de tráfico, de servicios)",
+       "group": "Mandos intermedios",
+       "annual": 24842.22,
+       "cells": {
+        "base": 1516.11,
+        "pel": 0.0,
+        "act": 29.79,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1683.71,
+        "anual": 24842.22
+       },
+       "page": 76,
+       "extra": 1545.9,
+       "noct": 1.44,
+       "quin": 57.84
+      },
+      {
+       "key": "coordinador-a-de-servicios",
+       "label": "Coordinador/a de servicios",
+       "group": "Mandos intermedios",
+       "annual": 24842.22,
+       "cells": {
+        "base": 1516.11,
+        "pel": 0.0,
+        "act": 29.79,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1683.71,
+        "anual": 24842.22
+       },
+       "page": 76,
+       "extra": 1545.9,
+       "noct": 1.44,
+       "quin": 57.84
+      },
+      {
+       "key": "supervisor-a-cra",
+       "label": "Supervisor/a CRA",
+       "group": "Mandos intermedios",
+       "annual": 23757.42,
+       "cells": {
+        "base": 1460.66,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1611.39,
+        "anual": 23757.42
+       },
+       "page": 76,
+       "extra": 1473.58,
+       "noct": 1.4,
+       "quin": 55.37
+      },
+      {
+       "key": "jefe-a-de-turno",
+       "label": "Jefe/a de Turno",
+       "group": "Mandos intermedios",
+       "annual": 21209.97,
+       "cells": {
+        "base": 1290.83,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1441.56,
+        "anual": 21209.97
+       },
+       "page": 76,
+       "extra": 1303.75,
+       "noct": 1.4,
+       "quin": 49.65
+      },
+      {
+       "key": "coordinador-a-de-departamento",
+       "label": "Coordinador/a de departamento",
+       "group": "Mandos intermedios",
+       "annual": 19389.12,
+       "cells": {
+        "base": 1169.44,
+        "pel": 0.0,
+        "act": 12.92,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1320.17,
+        "anual": 19389.12
+       },
+       "page": 76,
+       "extra": 1182.36,
+       "noct": 0.99,
+       "quin": 39.25
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte-conductor",
+       "label": "Vigilante de Seguridad de Transporte-Conductor",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 28163.04,
+       "cells": {
+        "base": 1285.55,
+        "pel": 179.9,
+        "act": 210.19,
+        "tra": 137.81,
+        "ves": 114.56,
+        "mes": 1928.01,
+        "anual": 28163.04
+       },
+       "page": 76,
+       "extra": 1675.64,
+       "noct": 1.36,
+       "quin": 50.23
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte",
+       "label": "Vigilante de Seguridad de Transporte",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 27280.41,
+       "cells": {
+        "base": 1227.74,
+        "pel": 179.9,
+        "act": 210.19,
+        "tra": 137.81,
+        "ves": 113.27,
+        "mes": 1868.91,
+        "anual": 27280.41
+       },
+       "page": 76,
+       "extra": 1617.83,
+       "noct": 1.27,
+       "quin": 46.59
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte-explosivos-conductor",
+       "label": "Vigilante de Seguridad de Transporte Explosivos-Conductor",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 27472.14,
+       "cells": {
+        "base": 1285.55,
+        "pel": 191.59,
+        "act": 152.44,
+        "tra": 137.81,
+        "ves": 114.56,
+        "mes": 1881.95,
+        "anual": 27472.14
+       },
+       "page": 76,
+       "extra": 1629.58,
+       "noct": 1.36,
+       "quin": 50.23
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte-explosivos",
+       "label": "Vigilante de Seguridad de Transporte Explosivos",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 26589.51,
+       "cells": {
+        "base": 1227.74,
+        "pel": 191.59,
+        "act": 152.44,
+        "tra": 137.81,
+        "ves": 113.27,
+        "mes": 1822.85,
+        "anual": 26589.51
+       },
+       "page": 76,
+       "extra": 1571.77,
+       "noct": 1.27,
+       "quin": 46.59
+      },
+      {
+       "key": "vigilante-de-explosivos",
+       "label": "Vigilante de Explosivos",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 24180.72,
+       "cells": {
+        "base": 1161.28,
+        "pel": 210.55,
+        "act": 40.17,
+        "tra": 137.81,
+        "ves": 112.25,
+        "mes": 1662.06,
+        "anual": 24180.72
+       },
+       "page": 76,
+       "extra": 1412.0,
+       "noct": 1.26,
+       "quin": 45.86
+      },
+      {
+       "key": "vigilante-de-seguridad",
+       "label": "Vigilante de Seguridad",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 20781.48,
+       "cells": {
+        "base": 1161.28,
+        "pel": 24.08,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 112.28,
+        "mes": 1435.45,
+        "anual": 20781.48
+       },
+       "page": 76,
+       "extra": 1185.36,
+       "noct": 1.26,
+       "quin": 45.86
+      },
+      {
+       "key": "guarda-rural-pesca-maritima-caza-etc",
+       "label": "Guarda Rural (Pesca Marítima, Caza, etc.)",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 23484.15,
+       "cells": {
+        "base": 1161.28,
+        "pel": 201.13,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 116.19,
+        "mes": 1616.41,
+        "anual": 23484.15
+       },
+       "page": 76,
+       "extra": 1362.41,
+       "noct": 1.26,
+       "quin": 45.86
+      },
+      {
+       "key": "escolta",
+       "label": "Escolta",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 23118.21,
+       "cells": {
+        "base": 1161.28,
+        "pel": 177.15,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 115.67,
+        "mes": 1591.91,
+        "anual": 23118.21
+       },
+       "page": 76,
+       "extra": 1338.43,
+       "noct": 1.26,
+       "quin": 45.86
+      },
+      {
+       "key": "operador-de-seguridad",
+       "label": "Operador de Seguridad",
+       "group": "Personal Operativo · B) No habilitado",
+       "annual": 19570.08,
+       "cells": {
+        "base": 1139.6,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 68.53,
+        "mes": 1345.94,
+        "anual": 19570.08
+       },
+       "page": 76,
+       "extra": 1139.6,
+       "noct": 0.99,
+       "quin": 38.74
+      },
+      {
+       "key": "contador-a-pagador-a",
+       "label": "Contador/a-Pagador/a",
+       "group": "Personal Operativo · B) No habilitado",
+       "annual": 19905.27,
+       "cells": {
+        "base": 1078.17,
+        "pel": 0.0,
+        "act": 80.32,
+        "tra": 137.81,
+        "ves": 72.85,
+        "mes": 1369.15,
+        "anual": 19905.27
+       },
+       "page": 76,
+       "extra": 1158.49,
+       "noct": 1.06,
+       "quin": 38.74
+      },
+      {
+       "key": "encargado-a",
+       "label": "Encargado/a",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 26470.02,
+       "cells": {
+        "base": 1595.58,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 73.55,
+        "mes": 1806.94,
+        "anual": 26470.02
+       },
+       "page": 77,
+       "extra": 1595.58,
+       "noct": 1.78,
+       "quin": 72.52
+      },
+      {
+       "key": "ayudante-de-encargado-a",
+       "label": "Ayudante de Encargado/a",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20109.48,
+       "cells": {
+        "base": 1139.6,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 113.48,
+        "mes": 1390.89,
+        "anual": 20109.48
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 0.99,
+       "quin": 39.25
+      },
+      {
+       "key": "revisor-a-de-sistemas",
+       "label": "Revisor/a de Sistemas",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 21364.56,
+       "cells": {
+        "base": 1241.52,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 90.67,
+        "mes": 1470.0,
+        "anual": 21364.56
+       },
+       "page": 77,
+       "extra": 1241.52,
+       "noct": 1.33,
+       "quin": 54.84
+      },
+      {
+       "key": "oficial-de-primera-seguridad-electronica-y-sistemas-de-seguridad",
+       "label": "Oficial de Primera Seguridad Electrónica y Sistemas de Seguridad",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 24974.82,
+       "cells": {
+        "base": 1495.86,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 73.6,
+        "mes": 1707.27,
+        "anual": 24974.82
+       },
+       "page": 77,
+       "extra": 1495.86,
+       "noct": 1.65,
+       "quin": 67.55
+      },
+      {
+       "key": "oficial-de-segunda-seguridad-electronica-y-sistemas-de-seguridad",
+       "label": "Oficial de Segunda Seguridad Electrónica y Sistemas de Seguridad",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 22669.77,
+       "cells": {
+        "base": 1336.71,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 80.45,
+        "mes": 1554.97,
+        "anual": 22669.77
+       },
+       "page": 77,
+       "extra": 1336.71,
+       "noct": 1.44,
+       "quin": 59.61
+      },
+      {
+       "key": "oficial-de-tercera-seguridad-electronica-y-sistemas-de-seguridad",
+       "label": "Oficial de Tercera Seguridad Electrónica y Sistemas de Seguridad",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20583.93,
+       "cells": {
+        "base": 1178.95,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 103.83,
+        "mes": 1420.59,
+        "anual": 20583.93
+       },
+       "page": 77,
+       "extra": 1178.95,
+       "noct": 1.3,
+       "quin": 51.68
+      },
+      {
+       "key": "especialista",
+       "label": "Especialista",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20109.48,
+       "cells": {
+        "base": 1139.6,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 113.48,
+        "mes": 1390.89,
+        "anual": 20109.48
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 0.99,
+       "quin": 39.25
+      },
+      {
+       "key": "operador-a-de-soporte-tecnico",
+       "label": "Operador/a de soporte técnico",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20109.0,
+       "cells": {
+        "base": 1139.6,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 137.81,
+        "ves": 113.44,
+        "mes": 1390.85,
+        "anual": 20109.0
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 1.04,
+       "quin": 42.05
+      },
+      {
+       "key": "oficial-de-primera",
+       "label": "Oficial de Primera",
+       "group": "Personal de Oficios Varios",
+       "annual": 22415.52,
+       "cells": {
+        "base": 1296.64,
+        "pel": 0.0,
+        "act": 87.48,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1521.93,
+        "anual": 22415.52
+       },
+       "page": 77,
+       "extra": 1384.12,
+       "noct": 1.44,
+       "quin": 58.45
+      },
+      {
+       "key": "oficial-de-segunda",
+       "label": "Oficial de Segunda",
+       "group": "Personal de Oficios Varios",
+       "annual": 19066.32,
+       "cells": {
+        "base": 1054.32,
+        "pel": 0.0,
+        "act": 106.52,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1298.65,
+        "anual": 19066.32
+       },
+       "page": 77,
+       "extra": 1160.84,
+       "noct": 1.13,
+       "quin": 46.27
+      },
+      {
+       "key": "ayudante",
+       "label": "Ayudante",
+       "group": "Personal de Oficios Varios",
+       "annual": 18747.72,
+       "cells": {
+        "base": 1011.23,
+        "pel": 0.0,
+        "act": 128.37,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1277.41,
+        "anual": 18747.72
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 0.98,
+       "quin": 38.58
+      },
+      {
+       "key": "peon-a",
+       "label": "Peón/a",
+       "group": "Personal de Oficios Varios",
+       "annual": 18747.72,
+       "cells": {
+        "base": 1099.66,
+        "pel": 0.0,
+        "act": 39.94,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1277.41,
+        "anual": 18747.72
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 0.98,
+       "quin": 38.58
+      },
+      {
+       "key": "conductor-a",
+       "label": "Conductor/a",
+       "group": "Personal Subalterno",
+       "annual": 21876.12,
+       "cells": {
+        "base": 1074.37,
+        "pel": 0.0,
+        "act": 183.07,
+        "tra": 137.81,
+        "ves": 113.4,
+        "mes": 1508.65,
+        "anual": 21876.12
+       },
+       "page": 77,
+       "extra": 1257.44,
+       "noct": 1.14,
+       "quin": 46.8
+      },
+      {
+       "key": "ordenanza",
+       "label": "Ordenanza",
+       "group": "Personal Subalterno",
+       "annual": 18747.72,
+       "cells": {
+        "base": 1112.76,
+        "pel": 0.0,
+        "act": 26.84,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1277.41,
+        "anual": 18747.72
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 1.05,
+       "quin": 42.47
+      },
+      {
+       "key": "almacenero-a",
+       "label": "Almacenero/a",
+       "group": "Personal Subalterno",
+       "annual": 18747.72,
+       "cells": {
+        "base": 1112.76,
+        "pel": 0.0,
+        "act": 26.84,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1277.41,
+        "anual": 18747.72
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 1.05,
+       "quin": 42.47
+      },
+      {
+       "key": "limpiador-limpiadora",
+       "label": "Limpiador-Limpiadora",
+       "group": "Personal Subalterno",
+       "annual": 18747.72,
+       "cells": {
+        "base": 1099.66,
+        "pel": 0.0,
+        "act": 39.94,
+        "tra": 137.81,
+        "ves": 0.0,
+        "mes": 1277.41,
+        "anual": 18747.72
+       },
+       "page": 77,
+       "extra": 1139.6,
+       "noct": 0.98,
+       "quin": 38.58
+      }
+     ],
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Anexo primero, tabla 2026",
+      "frag": "Anexo de salarios y otras retribuciones 2026",
+      "page": 75
+     },
+     "cols": [
+      [
+       "base",
+       "Salario base"
+      ],
+      [
+       "pel",
+       "Plus peligrosidad"
+      ],
+      [
+       "act",
+       "Plus actividad"
+      ],
+      [
+       "tra",
+       "Plus transporte"
+      ],
+      [
+       "ves",
+       "Plus vestuario"
+      ],
+      [
+       "mes",
+       "Total mensual"
+      ],
+      [
+       "anual",
+       "Total anual"
+      ]
+     ]
+    },
+    "2027": {
+     "rows": [
+      {
+       "key": "director-a-general",
+       "label": "Director/a General",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 36887.76,
+       "cells": {
+        "base": 2345.08,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2487.71,
+        "anual": 36887.76
+       },
+       "page": 77,
+       "extra": 2345.08,
+       "noct": null,
+       "quin": 111.52
+      },
+      {
+       "key": "director-a-comercial",
+       "label": "Director/a Comercial",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 33457.26,
+       "cells": {
+        "base": 2116.38,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2259.01,
+        "anual": 33457.26
+       },
+       "page": 77,
+       "extra": 2116.38,
+       "noct": null,
+       "quin": 100.0
+      },
+      {
+       "key": "director-a-administrativo-a",
+       "label": "Director/a Administrativo/a",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 33457.26,
+       "cells": {
+        "base": 2116.38,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2259.01,
+        "anual": 33457.26
+       },
+       "page": 77,
+       "extra": 2116.38,
+       "noct": null,
+       "quin": 100.0
+      },
+      {
+       "key": "director-a-tecnico-a-y-o-de-operaciones",
+       "label": "Director/a Técnico/a y/o de Operaciones",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 33457.26,
+       "cells": {
+        "base": 2116.38,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2259.01,
+        "anual": 33457.26
+       },
+       "page": 77,
+       "extra": 2116.38,
+       "noct": null,
+       "quin": 100.0
+      },
+      {
+       "key": "director-a-de-recursos-humanos-director-a-de-personal",
+       "label": "Director/a de Recursos Humanos/Director/a de Personal",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 33457.26,
+       "cells": {
+        "base": 2116.38,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2259.01,
+        "anual": 33457.26
+       },
+       "page": 77,
+       "extra": 2116.38,
+       "noct": null,
+       "quin": 100.0
+      },
+      {
+       "key": "jefe-a-de-personal",
+       "label": "Jefe/a de Personal",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 30026.61,
+       "cells": {
+        "base": 1887.67,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2030.3,
+        "anual": 30026.61
+       },
+       "page": 77,
+       "extra": 1887.67,
+       "noct": null,
+       "quin": 88.48
+      },
+      {
+       "key": "jefe-a-de-seguridad",
+       "label": "Jefe/a de Seguridad",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 30026.61,
+       "cells": {
+        "base": 1887.67,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2030.3,
+        "anual": 30026.61
+       },
+       "page": 77,
+       "extra": 1887.67,
+       "noct": null,
+       "quin": 88.48
+      },
+      {
+       "key": "titulado-a-de-postgrado-master-y-antiguo-titulado-a-superior",
+       "label": "Titulado/a de Postgrado/Máster (y antiguo Titulado/a Superior)",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 30026.61,
+       "cells": {
+        "base": 1887.67,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2030.3,
+        "anual": 30026.61
+       },
+       "page": 77,
+       "extra": 1887.67,
+       "noct": null,
+       "quin": null
+      },
+      {
+       "key": "titulado-a-de-grado-y-antiguo-titulado-medio",
+       "label": "Titulado/a de Grado (y antiguo Titulado Medio)",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 26595.06,
+       "cells": {
+        "base": 1658.9,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1801.53,
+        "anual": 26595.06
+       },
+       "page": 77,
+       "extra": 1658.9,
+       "noct": null,
+       "quin": 76.96
+      },
+      {
+       "key": "tecnico-a-de-prevencion-de-nivel-superior",
+       "label": "Técnico/a de Prevención de Nivel Superior",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 26595.06,
+       "cells": {
+        "base": 1658.9,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1801.53,
+        "anual": 26595.06
+       },
+       "page": 78,
+       "extra": 1658.9,
+       "noct": null,
+       "quin": 76.96
+      },
+      {
+       "key": "delegado-a-gerente",
+       "label": "Delegado/a-Gerente",
+       "group": "Personal Directivo, Titulado y Técnico",
+       "annual": 26595.06,
+       "cells": {
+        "base": 1658.9,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1801.53,
+        "anual": 26595.06
+       },
+       "page": 78,
+       "extra": 1658.9,
+       "noct": null,
+       "quin": 76.96
+      },
+      {
+       "key": "jefe-a-de-primera",
+       "label": "Jefe/a de Primera",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 26595.06,
+       "cells": {
+        "base": 1570.31,
+        "pel": 0.0,
+        "act": 88.59,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1801.53,
+        "anual": 26595.06
+       },
+       "page": 78,
+       "extra": 1658.9,
+       "noct": 1.81,
+       "quin": 71.87
+      },
+      {
+       "key": "jefe-a-de-segunda",
+       "label": "Jefe/a de Segunda",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 25223.61,
+       "cells": {
+        "base": 1465.03,
+        "pel": 0.0,
+        "act": 102.44,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1710.1,
+        "anual": 25223.61
+       },
+       "page": 78,
+       "extra": 1567.47,
+       "noct": 1.62,
+       "quin": 66.57
+      },
+      {
+       "key": "oficial-de-primera",
+       "label": "Oficial de Primera",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 22707.51,
+       "cells": {
+        "base": 1269.16,
+        "pel": 0.0,
+        "act": 130.57,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1542.36,
+        "anual": 22707.51
+       },
+       "page": 78,
+       "extra": 1399.73,
+       "noct": 1.49,
+       "quin": 60.5
+      },
+      {
+       "key": "oficial-de-segunda",
+       "label": "Oficial de Segunda",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 21792.66,
+       "cells": {
+        "base": 1201.49,
+        "pel": 0.0,
+        "act": 137.25,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1481.37,
+        "anual": 21792.66
+       },
+       "page": 78,
+       "extra": 1338.74,
+       "noct": 1.17,
+       "quin": 47.89
+      },
+      {
+       "key": "azafato-a",
+       "label": "Azafato/a",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 20420.01,
+       "cells": {
+        "base": 1096.03,
+        "pel": 0.0,
+        "act": 151.2,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1389.86,
+        "anual": 20420.01
+       },
+       "page": 78,
+       "extra": 1247.23,
+       "noct": 1.18,
+       "quin": 47.93
+      },
+      {
+       "key": "auxiliar",
+       "label": "Auxiliar",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 20420.01,
+       "cells": {
+        "base": 1096.03,
+        "pel": 0.0,
+        "act": 151.2,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1389.86,
+        "anual": 20420.01
+       },
+       "page": 78,
+       "extra": 1247.23,
+       "noct": 1.18,
+       "quin": 47.93
+      },
+      {
+       "key": "telefonista",
+       "label": "Telefonista",
+       "group": "Personal Administrativo · A) Administrativos/as",
+       "annual": 19403.91,
+       "cells": {
+        "base": 1007.27,
+        "pel": 0.0,
+        "act": 172.22,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1322.12,
+        "anual": 19403.91
+       },
+       "page": 78,
+       "extra": 1179.49,
+       "noct": 1.01,
+       "quin": 39.9
+      },
+      {
+       "key": "analista",
+       "label": "Analista",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 30026.61,
+       "cells": {
+        "base": 1887.67,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 2030.3,
+        "anual": 30026.61
+       },
+       "page": 78,
+       "extra": 1887.67,
+       "noct": null,
+       "quin": 88.48
+      },
+      {
+       "key": "programador-a-de-ordenador",
+       "label": "Programador/a de Ordenador",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 26595.06,
+       "cells": {
+        "base": 1658.9,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1801.53,
+        "anual": 26595.06
+       },
+       "page": 78,
+       "extra": 1658.9,
+       "noct": 1.93,
+       "quin": 76.96
+      },
+      {
+       "key": "operador-a-grabador-a-ordenador",
+       "label": "Operador/a/Grabador/a Ordenador",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 22707.51,
+       "cells": {
+        "base": 1269.66,
+        "pel": 0.0,
+        "act": 130.07,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1542.36,
+        "anual": 22707.51
+       },
+       "page": 78,
+       "extra": 1399.73,
+       "noct": 1.38,
+       "quin": 56.65
+      },
+      {
+       "key": "tecnico-a-de-recursos-humanos-seleccion-formacion",
+       "label": "Técnico/a de Recursos Humanos (Selección/Formación)",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 25223.61,
+       "cells": {
+        "base": 1462.07,
+        "pel": 0.0,
+        "act": 105.4,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1710.1,
+        "anual": 25223.61
+       },
+       "page": 78,
+       "extra": 1567.47,
+       "noct": 1.6,
+       "quin": 66.57
+      },
+      {
+       "key": "tecnico-a-de-prevencion-de-nivel-intermedio",
+       "label": "Técnico/a de Prevención de Nivel Intermedio",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 25223.61,
+       "cells": {
+        "base": 1462.07,
+        "pel": 0.0,
+        "act": 105.4,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1710.1,
+        "anual": 25223.61
+       },
+       "page": 78,
+       "extra": 1567.47,
+       "noct": 1.6,
+       "quin": 66.57
+      },
+      {
+       "key": "delineante-proyectista",
+       "label": "Delineante Proyectista",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 25223.61,
+       "cells": {
+        "base": 1462.07,
+        "pel": 0.0,
+        "act": 105.4,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1710.1,
+        "anual": 25223.61
+       },
+       "page": 78,
+       "extra": 1567.47,
+       "noct": 1.6,
+       "quin": 66.57
+      },
+      {
+       "key": "delineante",
+       "label": "Delineante",
+       "group": "Personal Administrativo · B) Técnicos/as y Especialistas de oficina",
+       "annual": 22707.51,
+       "cells": {
+        "base": 1269.66,
+        "pel": 0.0,
+        "act": 130.07,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1542.36,
+        "anual": 22707.51
+       },
+       "page": 78,
+       "extra": 1399.73,
+       "noct": 1.38,
+       "quin": 56.65
+      },
+      {
+       "key": "jefe-a-de-ventas",
+       "label": "Jefe/a de Ventas",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 26595.06,
+       "cells": {
+        "base": 1567.75,
+        "pel": 0.0,
+        "act": 91.15,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1801.53,
+        "anual": 26595.06
+       },
+       "page": 78,
+       "extra": 1658.9,
+       "noct": 1.81,
+       "quin": 71.87
+      },
+      {
+       "key": "tecnico-a-comercial",
+       "label": "Técnico/a Comercial",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 25223.61,
+       "cells": {
+        "base": 1462.07,
+        "pel": 0.0,
+        "act": 105.4,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1710.1,
+        "anual": 25223.61
+       },
+       "page": 78,
+       "extra": 1567.47,
+       "noct": 1.62,
+       "quin": 66.57
+      },
+      {
+       "key": "gestor-a-de-clientes",
+       "label": "Gestor/a de Clientes",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 23184.21,
+       "cells": {
+        "base": 1303.38,
+        "pel": 0.0,
+        "act": 128.13,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1574.14,
+        "anual": 23184.21
+       },
+       "page": 78,
+       "extra": 1431.51,
+       "noct": 1.43,
+       "quin": 58.55
+      },
+      {
+       "key": "vendedor-a-promotor-a",
+       "label": "Vendedor/a-Promotor/a",
+       "group": "Personal Administrativo · C) Comerciales",
+       "annual": 23164.56,
+       "cells": {
+        "base": 1303.38,
+        "pel": 0.0,
+        "act": 126.82,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1572.83,
+        "anual": 23164.56
+       },
+       "page": 78,
+       "extra": 1430.2,
+       "noct": 1.43,
+       "quin": 58.55
+      },
+      {
+       "key": "jefe-a-de-trafico",
+       "label": "Jefe/a de Tráfico",
+       "group": "Mandos intermedios",
+       "annual": 26713.56,
+       "cells": {
+        "base": 1653.42,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1809.43,
+        "anual": 26713.56
+       },
+       "page": 78,
+       "extra": 1666.8,
+       "noct": 1.58,
+       "quin": 65.15
+      },
+      {
+       "key": "jefe-a-de-vigilancia",
+       "label": "Jefe/a de Vigilancia",
+       "group": "Mandos intermedios",
+       "annual": 26713.56,
+       "cells": {
+        "base": 1653.42,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1809.43,
+        "anual": 26713.56
+       },
+       "page": 78,
+       "extra": 1666.8,
+       "noct": 1.58,
+       "quin": 65.15
+      },
+      {
+       "key": "jefe-a-de-servicios",
+       "label": "Jefe/a de Servicios",
+       "group": "Mandos intermedios",
+       "annual": 26713.56,
+       "cells": {
+        "base": 1653.42,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1809.43,
+        "anual": 26713.56
+       },
+       "page": 78,
+       "extra": 1666.8,
+       "noct": 1.58,
+       "quin": 65.15
+      },
+      {
+       "key": "jefe-a-de-camara-o-tesoreria-de-manipulado",
+       "label": "Jefe/a de Cámara o Tesorería de manipulado",
+       "group": "Mandos intermedios",
+       "annual": 26713.56,
+       "cells": {
+        "base": 1653.42,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1809.43,
+        "anual": 26713.56
+       },
+       "page": 78,
+       "extra": 1666.8,
+       "noct": 1.58,
+       "quin": 65.15
+      },
+      {
+       "key": "inspector-a-de-vigilancia-de-trafico-de-servicios",
+       "label": "Inspector/a (de vigilancia, de tráfico, de servicios)",
+       "group": "Mandos intermedios",
+       "annual": 25711.71,
+       "cells": {
+        "base": 1569.17,
+        "pel": 0.0,
+        "act": 30.84,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1742.64,
+        "anual": 25711.71
+       },
+       "page": 78,
+       "extra": 1600.01,
+       "noct": 1.49,
+       "quin": 59.86
+      },
+      {
+       "key": "coordinador-a-de-servicios",
+       "label": "Coordinador/a de servicios",
+       "group": "Mandos intermedios",
+       "annual": 25711.71,
+       "cells": {
+        "base": 1569.17,
+        "pel": 0.0,
+        "act": 30.84,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1742.64,
+        "anual": 25711.71
+       },
+       "page": 78,
+       "extra": 1600.01,
+       "noct": 1.49,
+       "quin": 59.86
+      },
+      {
+       "key": "supervisor-a-cra",
+       "label": "Supervisor/a CRA",
+       "group": "Mandos intermedios",
+       "annual": 24588.96,
+       "cells": {
+        "base": 1511.78,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1667.79,
+        "anual": 24588.96
+       },
+       "page": 78,
+       "extra": 1525.16,
+       "noct": 1.45,
+       "quin": 57.31
+      },
+      {
+       "key": "jefe-a-de-turno",
+       "label": "Jefe/a de Turno",
+       "group": "Mandos intermedios",
+       "annual": 21952.26,
+       "cells": {
+        "base": 1336.0,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1492.01,
+        "anual": 21952.26
+       },
+       "page": 78,
+       "extra": 1349.38,
+       "noct": 1.45,
+       "quin": 51.39
+      },
+      {
+       "key": "coordinador-a-de-departamento",
+       "label": "Coordinador/a de departamento",
+       "group": "Mandos intermedios",
+       "annual": 20067.81,
+       "cells": {
+        "base": 1210.37,
+        "pel": 0.0,
+        "act": 13.38,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1366.38,
+        "anual": 20067.81
+       },
+       "page": 78,
+       "extra": 1223.75,
+       "noct": 1.02,
+       "quin": 40.62
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte-conductor",
+       "label": "Vigilante de Seguridad de Transporte-Conductor",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 29148.75,
+       "cells": {
+        "base": 1330.54,
+        "pel": 186.2,
+        "act": 217.55,
+        "tra": 142.63,
+        "ves": 118.57,
+        "mes": 1995.49,
+        "anual": 29148.75
+       },
+       "page": 79,
+       "extra": 1734.29,
+       "noct": 1.41,
+       "quin": 51.99
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte",
+       "label": "Vigilante de Seguridad de Transporte",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 28235.22,
+       "cells": {
+        "base": 1270.71,
+        "pel": 186.2,
+        "act": 217.55,
+        "tra": 142.63,
+        "ves": 117.23,
+        "mes": 1934.32,
+        "anual": 28235.22
+       },
+       "page": 79,
+       "extra": 1674.46,
+       "noct": 1.31,
+       "quin": 48.22
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte-explosivos-conductor",
+       "label": "Vigilante de Seguridad de Transporte Explosivos-Conductor",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 28433.7,
+       "cells": {
+        "base": 1330.54,
+        "pel": 198.3,
+        "act": 157.78,
+        "tra": 142.63,
+        "ves": 118.57,
+        "mes": 1947.82,
+        "anual": 28433.7
+       },
+       "page": 79,
+       "extra": 1686.62,
+       "noct": 1.4,
+       "quin": 51.74
+      },
+      {
+       "key": "vigilante-de-seguridad-de-transporte-explosivos",
+       "label": "Vigilante de Seguridad de Transporte Explosivos",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 27520.17,
+       "cells": {
+        "base": 1270.71,
+        "pel": 198.3,
+        "act": 157.78,
+        "tra": 142.63,
+        "ves": 117.23,
+        "mes": 1886.65,
+        "anual": 27520.17
+       },
+       "page": 79,
+       "extra": 1626.79,
+       "noct": 1.31,
+       "quin": 47.99
+      },
+      {
+       "key": "vigilante-de-explosivos",
+       "label": "Vigilante de Explosivos",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 25027.02,
+       "cells": {
+        "base": 1201.92,
+        "pel": 217.92,
+        "act": 41.58,
+        "tra": 142.63,
+        "ves": 116.18,
+        "mes": 1720.23,
+        "anual": 25027.02
+       },
+       "page": 79,
+       "extra": 1461.42,
+       "noct": 1.3,
+       "quin": 47.47
+      },
+      {
+       "key": "vigilante-de-seguridad",
+       "label": "Vigilante de Seguridad",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 21508.83,
+       "cells": {
+        "base": 1201.92,
+        "pel": 24.93,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 116.21,
+        "mes": 1485.69,
+        "anual": 21508.83
+       },
+       "page": 79,
+       "extra": 1226.85,
+       "noct": 1.3,
+       "quin": 47.47
+      },
+      {
+       "key": "guarda-rural-pesca-maritima-caza-etc",
+       "label": "Guarda Rural (Pesca Marítima, Caza, etc.)",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 24306.03,
+       "cells": {
+        "base": 1201.92,
+        "pel": 208.17,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 120.26,
+        "mes": 1672.98,
+        "anual": 24306.03
+       },
+       "page": 79,
+       "extra": 1410.09,
+       "noct": 1.3,
+       "quin": 47.47
+      },
+      {
+       "key": "escolta",
+       "label": "Escolta",
+       "group": "Personal Operativo · A) Habilitado",
+       "annual": 23927.4,
+       "cells": {
+        "base": 1201.92,
+        "pel": 183.36,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 119.72,
+        "mes": 1647.63,
+        "anual": 23927.4
+       },
+       "page": 79,
+       "extra": 1385.28,
+       "noct": 1.3,
+       "quin": 47.47
+      },
+      {
+       "key": "operador-de-seguridad",
+       "label": "Operador de Seguridad",
+       "group": "Personal Operativo · B) No habilitado",
+       "annual": 20255.07,
+       "cells": {
+        "base": 1179.49,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 70.93,
+        "mes": 1393.05,
+        "anual": 20255.07
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.02,
+       "quin": 40.1
+      },
+      {
+       "key": "contador-a-pagador-a",
+       "label": "Contador/a-Pagador/a",
+       "group": "Personal Operativo · B) No habilitado",
+       "annual": 20601.96,
+       "cells": {
+        "base": 1115.91,
+        "pel": 0.0,
+        "act": 83.13,
+        "tra": 142.63,
+        "ves": 75.4,
+        "mes": 1417.07,
+        "anual": 20601.96
+       },
+       "page": 79,
+       "extra": 1199.04,
+       "noct": 1.1,
+       "quin": 40.1
+      },
+      {
+       "key": "encargado-a",
+       "label": "Encargado/a",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 27396.45,
+       "cells": {
+        "base": 1651.43,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 76.12,
+        "mes": 1870.18,
+        "anual": 27396.45
+       },
+       "page": 79,
+       "extra": 1651.43,
+       "noct": 1.84,
+       "quin": 75.06
+      },
+      {
+       "key": "ayudante-de-encargado-a",
+       "label": "Ayudante de Encargado/a",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20813.31,
+       "cells": {
+        "base": 1179.49,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 117.45,
+        "mes": 1439.57,
+        "anual": 20813.31
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.02,
+       "quin": 40.62
+      },
+      {
+       "key": "revisor-a-de-sistemas",
+       "label": "Revisor/a de Sistemas",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 22112.31,
+       "cells": {
+        "base": 1284.97,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 93.85,
+        "mes": 1521.45,
+        "anual": 22112.31
+       },
+       "page": 79,
+       "extra": 1284.97,
+       "noct": 1.38,
+       "quin": 56.76
+      },
+      {
+       "key": "oficial-de-primera-seguridad-electronica-y-sistemas-de-seguridad",
+       "label": "Oficial de Primera Seguridad Electrónica y Sistemas de Seguridad",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 25848.9,
+       "cells": {
+        "base": 1548.22,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 76.17,
+        "mes": 1767.02,
+        "anual": 25848.9
+       },
+       "page": 79,
+       "extra": 1548.22,
+       "noct": 1.71,
+       "quin": 69.91
+      },
+      {
+       "key": "oficial-de-segunda-seguridad-electronica-y-sistemas-de-seguridad",
+       "label": "Oficial de Segunda Seguridad Electrónica y Sistemas de Seguridad",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 23463.15,
+       "cells": {
+        "base": 1383.49,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 83.27,
+        "mes": 1609.39,
+        "anual": 23463.15
+       },
+       "page": 79,
+       "extra": 1383.49,
+       "noct": 1.49,
+       "quin": 61.7
+      },
+      {
+       "key": "oficial-de-tercera-seguridad-electronica-y-sistemas-de-seguridad",
+       "label": "Oficial de Tercera Seguridad Electrónica y Sistemas de Seguridad",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 21304.35,
+       "cells": {
+        "base": 1220.21,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 107.47,
+        "mes": 1470.31,
+        "anual": 21304.35
+       },
+       "page": 79,
+       "extra": 1220.21,
+       "noct": 1.35,
+       "quin": 53.49
+      },
+      {
+       "key": "especialista",
+       "label": "Especialista",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20813.31,
+       "cells": {
+        "base": 1179.49,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 117.45,
+        "mes": 1439.57,
+        "anual": 20813.31
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.02,
+       "quin": 40.62
+      },
+      {
+       "key": "operador-a-de-soporte-tecnico",
+       "label": "Operador/a de soporte técnico",
+       "group": "Personal de Seguridad Mecánico-Electrónica",
+       "annual": 20812.83,
+       "cells": {
+        "base": 1179.49,
+        "pel": 0.0,
+        "act": 0.0,
+        "tra": 142.63,
+        "ves": 117.41,
+        "mes": 1439.53,
+        "anual": 20812.83
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.08,
+       "quin": 43.52
+      },
+      {
+       "key": "oficial-de-primera",
+       "label": "Oficial de Primera",
+       "group": "Personal de Oficios Varios",
+       "annual": 23200.11,
+       "cells": {
+        "base": 1342.02,
+        "pel": 0.0,
+        "act": 90.55,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1575.2,
+        "anual": 23200.11
+       },
+       "page": 79,
+       "extra": 1432.57,
+       "noct": 1.49,
+       "quin": 60.5
+      },
+      {
+       "key": "oficial-de-segunda",
+       "label": "Oficial de Segunda",
+       "group": "Personal de Oficios Varios",
+       "annual": 19733.61,
+       "cells": {
+        "base": 1091.22,
+        "pel": 0.0,
+        "act": 110.25,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1344.1,
+        "anual": 19733.61
+       },
+       "page": 79,
+       "extra": 1201.47,
+       "noct": 1.17,
+       "quin": 47.89
+      },
+      {
+       "key": "ayudante",
+       "label": "Ayudante",
+       "group": "Personal de Oficios Varios",
+       "annual": 19403.91,
+       "cells": {
+        "base": 1046.62,
+        "pel": 0.0,
+        "act": 132.87,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1322.12,
+        "anual": 19403.91
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.01,
+       "quin": 39.93
+      },
+      {
+       "key": "peon-a",
+       "label": "Peón/a",
+       "group": "Personal de Oficios Varios",
+       "annual": 19403.91,
+       "cells": {
+        "base": 1138.15,
+        "pel": 0.0,
+        "act": 41.34,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1322.12,
+        "anual": 19403.91
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.01,
+       "quin": 39.93
+      },
+      {
+       "key": "conductor-a",
+       "label": "Conductor/a",
+       "group": "Personal Subalterno",
+       "annual": 22641.75,
+       "cells": {
+        "base": 1111.97,
+        "pel": 0.0,
+        "act": 189.48,
+        "tra": 142.63,
+        "ves": 117.37,
+        "mes": 1561.45,
+        "anual": 22641.75
+       },
+       "page": 79,
+       "extra": 1301.45,
+       "noct": 1.18,
+       "quin": 48.44
+      },
+      {
+       "key": "ordenanza",
+       "label": "Ordenanza",
+       "group": "Personal Subalterno",
+       "annual": 19403.91,
+       "cells": {
+        "base": 1151.71,
+        "pel": 0.0,
+        "act": 27.78,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1322.12,
+        "anual": 19403.91
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.09,
+       "quin": 43.96
+      },
+      {
+       "key": "almacenero-a",
+       "label": "Almacenero/a",
+       "group": "Personal Subalterno",
+       "annual": 19403.91,
+       "cells": {
+        "base": 1151.71,
+        "pel": 0.0,
+        "act": 27.78,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1322.12,
+        "anual": 19403.91
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.09,
+       "quin": 43.96
+      },
+      {
+       "key": "limpiador-limpiadora",
+       "label": "Limpiador-Limpiadora",
+       "group": "Personal Subalterno",
+       "annual": 19403.91,
+       "cells": {
+        "base": 1138.15,
+        "pel": 0.0,
+        "act": 41.34,
+        "tra": 142.63,
+        "ves": 0.0,
+        "mes": 1322.12,
+        "anual": 19403.91
+       },
+       "page": 79,
+       "extra": 1179.49,
+       "noct": 1.01,
+       "quin": 39.93
+      }
+     ],
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Anexo primero, tabla 2027",
+      "frag": "Anexo de salarios y otras retribuciones 2027",
+      "page": 77
+     },
+     "cols": [
+      [
+       "base",
+       "Salario base"
+      ],
+      [
+       "pel",
+       "Plus peligrosidad"
+      ],
+      [
+       "act",
+       "Plus actividad"
+      ],
+      [
+       "tra",
+       "Plus transporte"
+      ],
+      [
+       "ves",
+       "Plus vestuario"
+      ],
+      [
+       "mes",
+       "Total mensual"
+      ],
+      [
+       "anual",
+       "Total anual"
+      ]
+     ]
+    }
+   },
+   "nocturno": {
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Anexo segundo, apartado 10",
+     "frag": "Apartado 10. Artículo 43 letra",
+     "page": 92
+    }
+   },
+   "quinquenio": {
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Anexo segundo, apartado 2",
+     "frag": "Apartado 2. Artículo 42 letra",
+     "page": 89
+    }
+   },
+   "supplements_by_year": [
+    {
+     "name": "Plus de fin de semana y festivos",
+     "unit": "€ por hora trabajada",
+     "2026": 1.02,
+     "2027": 1.06,
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Anexo segundo, apartado 11",
+      "frag": "Apartado 11. Artículo 43 letra",
+      "page": 94
+     }
+    },
+    {
+     "name": "Plus de Nochebuena y Nochevieja",
+     "unit": "€ por noche trabajada",
+     "2026": 83.48,
+     "2027": 86.4,
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Anexo segundo, apartado 12",
+      "frag": "Apartado 12. Artículo 44. Pluses",
+      "page": 94
+     }
+    },
+    {
+     "name": "Plus de peligrosidad del vigilante de vigilancia con arma",
+     "unit": "€ al mes",
+     "2026": 179.9,
+     "2027": 186.2,
+     "src": {
+      "doc": "BOE-A-2026-8569",
+      "where": "Anexo segundo, apartado 3",
+      "frag": "Apartado 3. Artículo 43 letra",
+      "page": 91
+     }
+    }
+   ],
+   "notes": [],
+   "antiguedad": {
+    "v": true,
+    "quote": "b) Desde el 1 de enero de 1997 los aumentos a que hubiere lugar por este concepto de Complemento de Antigüedad consisten en Quinquenios, comenzándose a devengar desde el primer día del mes en que se cumple el quinquenio.",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 42",
+     "frag": "b) Desde el 1 de",
+     "page": 37
+    }
+   },
+   "jornada_nocturna": {
+    "v": true,
+    "quote": "Se entenderá como trabajo nocturno el que se realice entre las veintidós horas y las seis horas.",
+    "src": {
+     "doc": "BOE-A-2026-8569",
+     "where": "Artículo 52",
+     "frag": "Se entenderá como trabajo nocturno",
+     "page": 44
+    }
+   }
+  },
+  {
+   "slug": "contact-center",
+   "name": "Contact center",
+   "code": "99012145012002",
+   "title": "III Convenio colectivo de ámbito estatal del sector de contact center",
+   "docs": [
+    {
+     "id": "BOE-A-2023-13741",
+     "role": "convenio",
+     "title": "Resolución de 30 de mayo de 2023, de la Dirección General de Trabajo, por la que se registra y publica el III Convenio colectivo de ámbito estatal del sector de contact center.",
+     "pub": "2023-06-09",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13741",
+     "pdf": "https://www.boe.es/boe/dias/2023/06/09/pdfs/BOE-A-2023-13741.pdf"
+    },
+    {
+     "id": "BOE-A-2026-5300",
+     "role": "tablas 2026",
+     "title": "Resolución de 23 de febrero de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acta de la Comisión paritaria en la que se aprueban las tablas salariales para el año 2026 del Convenio colectivo de Contact Center.",
+     "pub": "2026-03-06",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-5300",
+     "pdf": "https://www.boe.es/boe/dias/2026/03/06/pdfs/BOE-A-2026-5300.pdf"
+    },
+    {
+     "id": "BOE-A-2025-8781",
+     "role": "tablas 2025 (comprobación)",
+     "title": "Resolución de 22 de abril de 2025, de la Dirección General de Trabajo, por la que se registra y publica el Acta de aprobación y actualización de las tablas salariales para el año 2025 del III Convenio colectivo de ámbito estatal del sector de contact center.",
+     "pub": "2025-05-02",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-8781",
+     "pdf": "https://www.boe.es/boe/dias/2025/05/02/pdfs/BOE-A-2025-8781.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2020-01-01",
+     "quote": "El Convenio con carácter general entrará en vigor, al momento de su firma, retrotrayéndose sus efectos económicos al 1 de enero de 2020, en la forma y con el alcance establecido en el artículo 45.",
+     "src": {
+      "doc": "BOE-A-2023-13741",
+      "where": "Artículo 5",
+      "frag": "El Convenio con carácter general",
+      "page": 2
+     }
+    },
+    "hasta": {
+     "v": "2026-12-31",
+     "quote": "La duración de este Convenio se extenderá hasta el 31 de diciembre del 2026, entendiéndose prorrogado tácitamente de año en año, salvo que el Convenio fuera denunciado por cualquiera de las partes legitimadas para negociarlo, de acuerdo con el artículo 87 del Estatuto de los Trabajadores.",
+     "src": {
+      "doc": "BOE-A-2023-13741",
+      "where": "Artículo 6",
+      "frag": "La duración de este Convenio",
+      "page": 2
+     }
+    }
+   },
+   "jornada": {
+    "v": 1764,
+    "quote": "Durante la vigencia del presente Convenio, incluida en su caso la prórroga o ultraactividad, la duración máxima de la jornada ordinaria de trabajo en cómputo anual será de mil setecientas sesenta y cuatro horas, y de 39 horas semanales de trabajo efectivo.",
+    "src": {
+     "doc": "BOE-A-2023-13741",
+     "where": "Artículo 22",
+     "frag": "Durante la vigencia del presente",
+     "page": 13
+    }
+   },
+   "jornada_semana": {
+    "v": 39,
+    "quote": "Durante la vigencia del presente Convenio, incluida en su caso la prórroga o ultraactividad, la duración máxima de la jornada ordinaria de trabajo en cómputo anual será de mil setecientas sesenta y cuatro horas, y de 39 horas semanales de trabajo efectivo.",
+    "src": {
+     "doc": "BOE-A-2023-13741",
+     "where": "Artículo 22",
+     "frag": "Durante la vigencia del presente",
+     "page": 13
+    }
+   },
+   "vacaciones": {
+    "v": 32,
+    "quote": "Las vacaciones serán de treinta y dos días naturales.",
+    "src": {
+     "doc": "BOE-A-2023-13741",
+     "where": "Artículo 29",
+     "frag": "Las vacaciones serán de treinta",
+     "page": 17
+    }
+   },
+   "vac_unit": "naturales",
+   "pagas": {
+    "v": 14,
+    "quote": "Los importes anuales que se recogen en las tablas salariales que se contienen en el anexo de este Convenio, incluyen el salario base correspondiente a los doce meses naturales del año, más las dos pagas extraordinarias de junio y navidad.",
+    "src": {
+     "doc": "BOE-A-2023-13741",
+     "where": "Artículo 47",
+     "frag": "Los importes anuales que se",
+     "page": 27
+    }
+   },
+   "pagas_note": "El importe anual de la tabla ya incluye las dos pagas extra (junio y Navidad): se cobra en 14 pagas iguales, o en 12 si se pacta el prorrateo.",
+   "years": {
+    "2026": {
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de la comisión paritaria (19-01-2026)",
+      "frag": "Una vez publicado el IPC",
+      "page": 2
+     },
+     "cols": [
+      [
+       "base",
+       "Salario base anual"
+      ],
+      [
+       "fest",
+       "Recargo festivo"
+      ],
+      [
+       "fesp",
+       "Recargo festivo especial"
+      ],
+      [
+       "dom",
+       "Recargo domingo"
+      ]
+     ],
+     "rows": [
+      {
+       "key": "n1",
+       "label": "Nivel 1",
+       "level": 1,
+       "annual": 41801.45,
+       "cells": {
+        "base": 41801.45,
+        "fest": 109.1,
+        "fesp": 231.16,
+        "dom": 37.62
+       },
+       "page": 2
+      },
+      {
+       "key": "n2",
+       "label": "Nivel 2",
+       "level": 2,
+       "annual": 37882.25,
+       "cells": {
+        "base": 37882.25,
+        "fest": 98.87,
+        "fesp": 209.49,
+        "dom": 34.09
+       },
+       "page": 2
+      },
+      {
+       "key": "n3",
+       "label": "Nivel 3",
+       "level": 3,
+       "annual": 32662.92,
+       "cells": {
+        "base": 32662.92,
+        "fest": 85.25,
+        "fesp": 180.63,
+        "dom": 29.4
+       },
+       "page": 2
+      },
+      {
+       "key": "n4",
+       "label": "Nivel 4",
+       "level": 4,
+       "annual": 27443.59,
+       "cells": {
+        "base": 27443.59,
+        "fest": 71.64,
+        "fesp": 151.77,
+        "dom": 24.7
+       },
+       "page": 2
+      },
+      {
+       "key": "n5",
+       "label": "Nivel 5",
+       "level": 5,
+       "annual": 24179.17,
+       "cells": {
+        "base": 24179.17,
+        "fest": 63.11,
+        "fesp": 133.71,
+        "dom": 21.76
+       },
+       "page": 2
+      },
+      {
+       "key": "n6",
+       "label": "Nivel 6",
+       "level": 6,
+       "annual": 20624.78,
+       "cells": {
+        "base": 20624.78,
+        "fest": 53.79,
+        "fesp": 114.06,
+        "dom": 18.52
+       },
+       "page": 2
+      },
+      {
+       "key": "n7",
+       "label": "Nivel 7",
+       "level": 7,
+       "annual": 19689.43,
+       "cells": {
+        "base": 19689.43,
+        "fest": 51.37,
+        "fesp": 108.88,
+        "dom": 17.7
+       },
+       "page": 2
+      },
+      {
+       "key": "n8",
+       "label": "Nivel 8",
+       "level": 8,
+       "annual": 18707.27,
+       "cells": {
+        "base": 18707.27,
+        "fest": 48.77,
+        "fesp": 103.44,
+        "dom": 16.81
+       },
+       "page": 2
+      },
+      {
+       "key": "n9",
+       "label": "Nivel 9",
+       "level": 9,
+       "annual": 18052.54,
+       "cells": {
+        "base": 18052.54,
+        "fest": 47.06,
+        "fesp": 99.81,
+        "dom": 16.22
+       },
+       "page": 2
+      },
+      {
+       "key": "n10",
+       "label": "Nivel 10",
+       "level": 10,
+       "annual": 17139.58,
+       "cells": {
+        "base": 17139.58,
+        "fest": 44.51,
+        "fesp": 94.39,
+        "dom": 15.33
+       },
+       "page": 2
+      }
+     ]
+    }
+   },
+   "categories": [
+    {
+     "name": "Directivos/as",
+     "level": 1
+    },
+    {
+     "name": "Jefes/as de Departamentos o áreas",
+     "level": 2
+    },
+    {
+     "name": "Titulados/as superiores",
+     "level": 4
+    },
+    {
+     "name": "Titulados/as medios",
+     "level": 5
+    },
+    {
+     "name": "Jefes/as de Proyectos",
+     "level": 3
+    },
+    {
+     "name": "Analistas funcionales",
+     "level": 3
+    },
+    {
+     "name": "Analistas",
+     "level": 4
+    },
+    {
+     "name": "Técnicos/as de sistemas A",
+     "level": 4
+    },
+    {
+     "name": "Técnicos/as de sistemas B",
+     "level": 5
+    },
+    {
+     "name": "Ayudante de sistemas",
+     "level": 8
+    },
+    {
+     "name": "Analista-Programador/a",
+     "level": 5
+    },
+    {
+     "name": "Programador/a senior",
+     "level": 5
+    },
+    {
+     "name": "Programador/a junior",
+     "level": 6
+    },
+    {
+     "name": "Jefe/a de Administración",
+     "level": 5
+    },
+    {
+     "name": "Técnico/a Administrativo/a",
+     "level": 6
+    },
+    {
+     "name": "Oficial/a Administrativo/a",
+     "level": 8
+    },
+    {
+     "name": "Auxiliar Administrativo",
+     "level": 10
+    },
+    {
+     "name": "Responsable de servicios",
+     "level": 5
+    },
+    {
+     "name": "Supervisor/a A",
+     "level": 6
+    },
+    {
+     "name": "Supervisor/a B",
+     "level": 7
+    },
+    {
+     "name": "Coordinador/a",
+     "level": 8
+    },
+    {
+     "name": "Formador/a",
+     "level": 8
+    },
+    {
+     "name": "Agente de calidad (Quality)",
+     "level": 8
+    },
+    {
+     "name": "Gestor/a Telefónico/a",
+     "level": 9
+    },
+    {
+     "name": "Teleoperador/a/Operador/a",
+     "level": 10
+    },
+    {
+     "name": "Personal de Oficios Propios",
+     "level": 10
+    }
+   ],
+   "categories_src": {
+    "doc": "BOE-A-2023-13741",
+    "where": "Disposición transitoria segunda",
+    "frag": "A partir de dicha fecha,",
+    "page": 50
+   },
+   "supplements": [
+    {
+     "name": "Plus de idioma",
+     "unit": "€ al mes (jornada completa)",
+     "v": 130.95,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Plus de idioma (mensual): 130,95.",
+      "page": 2
+     }
+    },
+    {
+     "name": "Plus de nocturnidad (22:00 a 06:00)",
+     "unit": "€ por hora",
+     "v": 1.96,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Plus de nocturnidad (hora): 1,96.",
+      "page": 2
+     }
+    },
+    {
+     "name": "Plus de transporte (entrar o salir entre las 24:00 y las 06:00)",
+     "unit": "€ por día",
+     "v": 6.56,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Plus de transporte (día): 6,56.",
+      "page": 2
+     }
+    },
+    {
+     "name": "Gastos de teletrabajo, jornada de 30 horas o más",
+     "unit": "€ por día en remoto",
+     "v": 1.34,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Jornada de treinta horas o",
+      "page": 2
+     }
+    },
+    {
+     "name": "Gastos de teletrabajo, jornada de menos de 30 horas",
+     "unit": "€ por día en remoto",
+     "v": 1.05,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Jornada menos de treinta horas:",
+      "page": 2
+     }
+    },
+    {
+     "name": "Dieta: una comida fuera, sin dormir fuera",
+     "unit": "€",
+     "v": 17.96,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Una comida sin pernocta: 17,96.",
+      "page": 2
+     }
+    },
+    {
+     "name": "Dieta: dos comidas fuera, sin dormir fuera",
+     "unit": "€",
+     "v": 31.65,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Dos comidas sin pernocta: 31,65.",
+      "page": 2
+     }
+    },
+    {
+     "name": "Kilometraje con vehículo propio",
+     "unit": "€ por km",
+     "v": 0.24,
+     "src": {
+      "doc": "BOE-A-2026-5300",
+      "where": "Acta de 19-01-2026",
+      "frag": "Precio por kilómetro: 0,24.",
+      "page": 2
+     }
+    }
+   ],
+   "notes": [],
+   "festivos_especiales": {
+    "quote": "25 de diciembre, 1 de enero y 6 de enero (y el 24 y el 31 de diciembre desde las 20:00)",
+    "src": {
+     "doc": "BOE-A-2023-13741",
+     "where": "Artículo 49",
+     "frag": "Tendrán la consideración de festivos",
+     "page": 27
+    }
+   },
+   "recargo_note": {
+    "quote": "Los recargos de festivo y domingo de la tabla son por una jornada de 8 horas; en jornadas más cortas se paga la parte proporcional.",
+    "src": {
+     "doc": "BOE-A-2023-13741",
+     "where": "Anexo II, nota",
+     "frag": "Nota: Estos importes vienen referidos",
+     "page": 53
+    }
+   }
+  }
+ ]
+}
