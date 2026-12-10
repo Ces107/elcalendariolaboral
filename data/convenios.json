@@ -5255,6 +5255,735 @@
      "page": 53
     }
    }
+  },
+  {
+   "slug": "industria-quimica",
+   "name": "Industria química",
+   "code": "99004235011981",
+   "title": "XXI Convenio colectivo general de la industria química",
+   "docs": [
+    {
+     "id": "BOE-A-2025-3083",
+     "role": "convenio",
+     "title": "Resolución de 6 de febrero de 2025, de la Dirección General de Trabajo, por la que se registra y publica el XXI Convenio colectivo general de la industria química.",
+     "pub": "2025-02-17",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-3083",
+     "pdf": "https://www.boe.es/boe/dias/2025/02/17/pdfs/BOE-A-2025-3083.pdf"
+    },
+    {
+     "id": "BOE-A-2026-3870",
+     "role": "tablas 2026",
+     "title": "Resolución de 6 de febrero de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de revisión salarial del XXI Convenio colectivo general de la industria química.",
+     "pub": "2026-02-19",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3870",
+     "pdf": "https://www.boe.es/boe/dias/2026/02/19/pdfs/BOE-A-2026-3870.pdf"
+    },
+    {
+     "id": "BOE-A-2025-6079",
+     "role": "tablas 2025 (comprobación)",
+     "title": "Resolución de 13 de marzo de 2025, de la Dirección General de Trabajo, por la que se registra y publica la revisión salarial del año 2024 y el incremento salarial del año 2025 del Convenio colectivo general del sector de la Industria Química.",
+     "pub": "2025-03-26",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-6079",
+     "pdf": "https://www.boe.es/boe/dias/2025/03/26/pdfs/BOE-A-2025-6079.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2025-02-17",
+     "quote": "El presente convenio entrará en vigor a partir de su publicación en el «Boletín Oficial del Estado».",
+     "src": {
+      "doc": "BOE-A-2025-3083",
+      "where": "Artículo 4",
+      "frag": "El presente convenio entrará en",
+      "page": 5
+     }
+    },
+    "hasta": {
+     "v": "2026-12-31",
+     "quote": "Su duración será hasta el 31 de diciembre del año 2026.",
+     "src": {
+      "doc": "BOE-A-2025-3083",
+      "where": "Artículo 4",
+      "frag": "Su duración será hasta el",
+      "page": 5
+     }
+    }
+   },
+   "jornada": {
+    "v": 1744,
+    "quote": "Las personas trabajadoras afectadas por el XXI Convenio General de la Industria Química tendrán una jornada laboral máxima anual de 1.752 horas de trabajo efectivo en los años 2024 y 2025 y de 1.744 horas de trabajo efectivo desde el 1 de enero de 2026.",
+    "src": {
+     "doc": "BOE-A-2025-3083",
+     "where": "Artículo 42",
+     "frag": "Las personas trabajadoras afectadas por el XXI",
+     "page": 56
+    }
+   },
+   "vacaciones": {
+    "v": 30,
+    "quote": "El régimen de vacaciones anuales retribuidas del personal afectado por el presente convenio será de treinta días naturales o veintidós laborables.",
+    "src": {
+     "doc": "BOE-A-2025-3083",
+     "where": "Artículo 49",
+     "frag": "El régimen de vacaciones anuales",
+     "page": 67
+    }
+   },
+   "vac_unit": "naturales",
+   "vac_lab": {
+    "v": 22,
+    "quote": "El régimen de vacaciones anuales retribuidas del personal afectado por el presente convenio será de treinta días naturales o veintidós laborables.",
+    "src": {
+     "doc": "BOE-A-2025-3083",
+     "where": "Artículo 49",
+     "frag": "El régimen de vacaciones anuales",
+     "page": 67
+    }
+   },
+   "pagas": {
+    "v": 14,
+    "quote": "Respetando los posibles sistemas existentes o los acuerdos que se puedan alcanzar en el seno de las empresas con los representantes de las personas trabajadoras, la distribución del salario se hará en doce mensualidades más dos pagas extraordinarias que se abonarán como fecha límite el quince de julio la de Verano y el quince de diciembre la de Navidad.",
+    "src": {
+     "doc": "BOE-A-2025-3083",
+     "where": "Artículo 30",
+     "frag": "Respetando los posibles sistemas existentes",
+     "page": 41
+    }
+   },
+   "smg_def": {
+    "v": true,
+    "quote": "No se incluyen en el SMG los siguientes conceptos:",
+    "src": {
+     "doc": "BOE-A-2025-3083",
+     "where": "Artículo 31",
+     "frag": "No se incluyen en el",
+     "page": 42
+    }
+   },
+   "antiguedad": {
+    "v": true,
+    "quote": "El plus de antigüedad para las personas trabajadoras afectadas por el presente convenio quedará congelado en su base de cálculo actual, siguiendo su natural evolución los trienios, quinquenios y otros modelos vigentes en el sector.",
+    "src": {
+     "doc": "BOE-A-2025-3083",
+     "where": "Artículo 39",
+     "frag": "El plus de antigüedad para",
+     "page": 54
+    }
+   },
+   "factor": {
+    "smg": {
+     "v": 1.03,
+     "quote": "Igual porcentaje de incremento del 3 % se aplica sobre las tablas de Salarios Mínimos Garantizados de los artículos 32 y 44, compensación de trabajo a distancia del artículo 11 y los valores de dietas y kilometraje del artículo 28.4.",
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, punto II",
+      "frag": "Igual porcentaje de incremento del",
+      "page": 2
+     }
+    },
+    "plus": {
+     "v": 1.05,
+     "quote": "En cuanto a los valores mínimos del plus de nocturnidad del artículo 40 y pluses de turnicidad y festivos del artículo 44.7, de conformidad con lo establecido en los citados artículos, se actualizan en un 5 %.",
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, punto II",
+      "frag": "En cuanto a los valores",
+      "page": 2
+     }
+    }
+   },
+   "years": {
+    "2026": {
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 32",
+      "frag": "Artículo 32. Tabla de salarios",
+      "page": 2
+     },
+     "src2": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 47.6",
+      "frag": "Artículo 47.6 Tabla de salarios",
+      "page": 3
+     },
+     "rows": [
+      {
+       "key": "g1",
+       "label": "Grupo 1",
+       "group": "",
+       "annual": 20311.46,
+       "page": 2,
+       "cells": {
+        "smg": 20311.46,
+        "turnos": 25023.72
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g1",
+         "label": "Grupo 1",
+         "a": 20311.46
+        },
+        {
+         "key": "g1t",
+         "label": "Grupo 1, turnos en proceso continuo",
+         "a": 25023.72
+        }
+       ]
+      },
+      {
+       "key": "g2",
+       "label": "Grupo 2",
+       "group": "",
+       "annual": 21733.25,
+       "page": 2,
+       "cells": {
+        "smg": 21733.25,
+        "turnos": 26445.52
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g2",
+         "label": "Grupo 2",
+         "a": 21733.25
+        },
+        {
+         "key": "g2t",
+         "label": "Grupo 2, turnos en proceso continuo",
+         "a": 26445.52
+        }
+       ]
+      },
+      {
+       "key": "g3",
+       "label": "Grupo 3",
+       "group": "",
+       "annual": 23561.31,
+       "page": 2,
+       "cells": {
+        "smg": 23561.31,
+        "turnos": 28273.56
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g3",
+         "label": "Grupo 3",
+         "a": 23561.31
+        },
+        {
+         "key": "g3t",
+         "label": "Grupo 3, turnos en proceso continuo",
+         "a": 28273.56
+        }
+       ]
+      },
+      {
+       "key": "g4",
+       "label": "Grupo 4",
+       "group": "",
+       "annual": 26201.81,
+       "page": 2,
+       "cells": {
+        "smg": 26201.81,
+        "turnos": 30914.04
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g4",
+         "label": "Grupo 4",
+         "a": 26201.81
+        },
+        {
+         "key": "g4t",
+         "label": "Grupo 4, turnos en proceso continuo",
+         "a": 30914.04
+        }
+       ]
+      },
+      {
+       "key": "g5",
+       "label": "Grupo 5",
+       "group": "",
+       "annual": 29856.97,
+       "page": 2,
+       "cells": {
+        "smg": 29856.97,
+        "turnos": 34570.13
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g5",
+         "label": "Grupo 5",
+         "a": 29856.97
+        },
+        {
+         "key": "g5t",
+         "label": "Grupo 5, turnos en proceso continuo",
+         "a": 34570.13
+        }
+       ]
+      },
+      {
+       "key": "g6",
+       "label": "Grupo 6",
+       "group": "",
+       "annual": 34935.76,
+       "page": 2,
+       "cells": {
+        "smg": 34935.76,
+        "turnos": 39648.0
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g6",
+         "label": "Grupo 6",
+         "a": 34935.76
+        },
+        {
+         "key": "g6t",
+         "label": "Grupo 6, turnos en proceso continuo",
+         "a": 39648.0
+        }
+       ]
+      },
+      {
+       "key": "g7",
+       "label": "Grupo 7",
+       "group": "",
+       "annual": 42450.95,
+       "page": 2,
+       "cells": {
+        "smg": 42450.95,
+        "turnos": 47163.22
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g7",
+         "label": "Grupo 7",
+         "a": 42450.95
+        },
+        {
+         "key": "g7t",
+         "label": "Grupo 7, turnos en proceso continuo",
+         "a": 47163.22
+        }
+       ]
+      },
+      {
+       "key": "g8",
+       "label": "Grupo 8",
+       "group": "",
+       "annual": 53825.35,
+       "page": 2,
+       "cells": {
+        "smg": 53825.35,
+        "turnos": 58537.63
+       },
+       "pages": {
+        "turnos": 3
+       },
+       "opts": [
+        {
+         "key": "g8",
+         "label": "Grupo 8",
+         "a": 53825.35
+        },
+        {
+         "key": "g8t",
+         "label": "Grupo 8, turnos en proceso continuo",
+         "a": 58537.63
+        }
+       ]
+      }
+     ],
+     "cols": [
+      [
+       "smg",
+       "Salario mínimo garantizado anual"
+      ],
+      [
+       "turnos",
+       "Turnos en proceso continuo (anual)"
+      ]
+     ]
+    }
+   },
+   "supplements": [
+    {
+     "name": "Plus de nocturnidad (mínimo)",
+     "unit": "€ por noche completa trabajada",
+     "v": 15.3,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 40",
+      "frag": "Artículo 40. Plus de nocturnidad",
+      "page": 3
+     }
+    },
+    {
+     "name": "Plus de turnicidad (turnos rotativos que no son de proceso continuo)",
+     "unit": "€ por día trabajado a turnos",
+     "v": 1.68,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 47.7",
+      "frag": "Artículo 47.7 Pluses de turnicidad",
+      "page": 3
+     }
+    },
+    {
+     "name": "Plus de festivo (en esos mismos turnos)",
+     "unit": "€ por domingo o festivo completo trabajado",
+     "v": 41.48,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 47.7",
+      "frag": "Artículo 47.7 Pluses de turnicidad",
+      "page": 3
+     }
+    },
+    {
+     "name": "Compensación por trabajo a distancia",
+     "unit": "€ al mes (jornada completa, 100 % en remoto)",
+     "v": 44.1,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 11.6",
+      "frag": "Artículo 11.6 Compensación trabajo a",
+      "page": 3
+     }
+    },
+    {
+     "name": "Dieta: una comida fuera",
+     "unit": "€ por día",
+     "v": 27.31,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 28.4",
+      "frag": "Artículo 28.4 Dietas y kilometraje",
+      "page": 3
+     }
+    },
+    {
+     "name": "Dieta: dos comidas fuera",
+     "unit": "€ por día",
+     "v": 54.54,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 28.4",
+      "frag": "Artículo 28.4 Dietas y kilometraje",
+      "page": 3
+     }
+    },
+    {
+     "name": "Dieta: dos comidas y dormir fuera",
+     "unit": "€ por día",
+     "v": 163.06,
+     "src": {
+      "doc": "BOE-A-2026-3870",
+      "where": "Acta de 27-01-2026, artículo 28.4",
+      "frag": "Artículo 28.4 Dietas y kilometraje",
+      "page": 3
+     }
+    }
+   ],
+   "notes": []
+  },
+  {
+   "slug": "grandes-almacenes",
+   "name": "Grandes almacenes",
+   "code": "99002405011982",
+   "title": "Convenio colectivo del sector de grandes almacenes 2023-2026",
+   "docs": [
+    {
+     "id": "BOE-A-2023-13740",
+     "role": "convenio",
+     "title": "Resolución de 30 de mayo de 2023, de la Dirección General de Trabajo, por la que se registra y publica el Convenio colectivo del sector de grandes almacenes.",
+     "pub": "2023-06-09",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13740",
+     "pdf": "https://www.boe.es/boe/dias/2023/06/09/pdfs/BOE-A-2023-13740.pdf"
+    },
+    {
+     "id": "BOE-A-2026-3276",
+     "role": "tablas 2026",
+     "title": "Resolución de 15 de enero de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acta en la que se acuerda el incremento salarial fijo para el año 2026, de la Comisión Mixta del Convenio colectivo de grandes almacenes.",
+     "pub": "2026-02-12",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3276",
+     "pdf": "https://www.boe.es/boe/dias/2026/02/12/pdfs/BOE-A-2026-3276.pdf"
+    },
+    {
+     "id": "BOE-A-2026-12012",
+     "role": "revisión 2026",
+     "title": "Resolución de 21 de mayo de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de la Comisión Mixta sobre revisión del incremento salarial para el año 2026 del Convenio colectivo de grandes almacenes.",
+     "pub": "2026-06-04",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-12012",
+     "pdf": "https://www.boe.es/boe/dias/2026/06/04/pdfs/BOE-A-2026-12012.pdf"
+    },
+    {
+     "id": "BOE-A-2024-15640",
+     "role": "tablas 2025 (comprobación)",
+     "title": "Resolución de 18 de julio de 2024, de la Dirección General de Trabajo, por la que se registra y publica la revisión del incremento salarial para el año 2024 y se aprueban las tablas salariales provisionales de 2025 del Convenio colectivo del sector de grandes almacenes.",
+     "pub": "2024-07-29",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-15640",
+     "pdf": "https://www.boe.es/boe/dias/2024/07/29/pdfs/BOE-A-2024-15640.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2023-01-01",
+     "quote": "La vigencia general del presente convenio se iniciará a partir de primero de enero de 2023, finalizando el 31 de diciembre de 2026 salvo para las materias que tengan una vigencia específica expresada en el propio convenio.",
+     "src": {
+      "doc": "BOE-A-2023-13740",
+      "where": "Artículo 3",
+      "frag": "La vigencia general del presente",
+      "page": 2
+     }
+    },
+    "hasta": {
+     "v": "2026-12-31",
+     "quote": "La vigencia general del presente convenio se iniciará a partir de primero de enero de 2023, finalizando el 31 de diciembre de 2026 salvo para las materias que tengan una vigencia específica expresada en el propio convenio.",
+     "src": {
+      "doc": "BOE-A-2023-13740",
+      "where": "Artículo 3",
+      "frag": "La vigencia general del presente",
+      "page": 2
+     }
+    }
+   },
+   "jornada": {
+    "v": 1770,
+    "quote": "La jornada de trabajo efectivo máxima laboral convencional anual, a partir del 1 de enero de 2023 será de 1770 horas de trabajo efectivo, distribuyéndose la misma conforme a lo dispuesto en el artículo siguiente.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 26",
+     "frag": "La jornada de trabajo efectivo",
+     "page": 20
+    }
+   },
+   "vacaciones": {
+    "v": 31,
+    "quote": "Las personas trabajadoras afectadas por el presente convenio disfrutarán de treinta y un días naturales de vacaciones al año.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 35",
+     "frag": "Las personas trabajadoras afectadas por",
+     "page": 25
+    }
+   },
+   "vac_unit": "naturales",
+   "pagas": {
+    "v": 16,
+    "quote": "Las retribuciones básicas establecidas en el presente convenio, se entienden distribuidas en 16 pagas, por lo que las cuatro pagas extraordinarias se percibirán conforme a la costumbre o pacto establecido en cada empresa.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 23",
+     "frag": "Las retribuciones básicas establecidas en",
+     "page": 18
+    }
+   },
+   "hora_def": {
+    "v": true,
+    "quote": "El salario hora se incluye el pago de las vacaciones.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 24",
+     "frag": "El salario hora se incluye",
+     "page": 18
+    }
+   },
+   "factor": {
+    "v": 1.02,
+    "quote": "Abierta la sesión, y en cumplimiento de lo previsto en el Convenio Colectivo de Grandes Almacenes (BOE 9 de junio de 2023) la Comisión Mixta por unanimidad acuerda aplicar con efectos 1 de enero de 2026, el incremento fijo del 2%, de acuerdo con lo dispuesto en el apartado 1 del artículo 25 del Convenio del Sector de Grandes Almacenes.",
+    "src": {
+     "doc": "BOE-A-2026-3276",
+     "where": "Acta de 29-12-2025",
+     "frag": "Abierta la sesión, y en",
+     "page": 1
+    }
+   },
+   "nocturnidad": {
+    "v": 0.2,
+    "quote": "La retribución del plus de nocturnidad por hora efectivamente trabajada en período nocturno para todas las personas trabajadoras será del 20 por 100 del valor/hora correspondiente del artículo 24 del presente convenio colectivo, salvo que, por razón del trabajo contratado, la nocturnidad estuviera comprendida en la retribución pactada.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 21",
+     "frag": "La retribución del plus de",
+     "page": 17
+    }
+   },
+   "nivel": {
+    "v": 3,
+    "quote": "B) Este nivel de desarrollo profesional personal lleva aparejado un complemento del 3 % del salario base del Grupo de profesionales vigente en cada momento.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 20",
+     "frag": "B) Este nivel de desarrollo",
+     "page": 17
+    }
+   },
+   "bolsa": {
+    "v": 450,
+    "quote": "Su cuantía se fija en 450 euros durante la vigencia del convenio referida al período de 21 días.",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 36",
+     "frag": "Su cuantía se fija en",
+     "page": 25
+    }
+   },
+   "antiguedad": {
+    "v": true,
+    "quote": "Se mantienen los importes de antigüedad de los cuatrienios ya perfeccionados, los nuevos cuatrienios que se perfeccionen o reconozcan, se abonarán a la persona trabajadora en la cuantía que corresponda al número de cuatrienio que cumple, conforme a las cantidades previstas en la siguiente tabla:",
+    "src": {
+     "doc": "BOE-A-2023-13740",
+     "where": "Artículo 19",
+     "frag": "Se mantienen los importes de",
+     "page": 16
+    }
+   },
+   "variable": {
+    "v": 1,
+    "quote": "Garantía extraordinaria de incremento variable no consolidable, sin perjuicio de lo señalado en el punto anterior, se acuerda que procede la aplicación de la garantía del 1% anual de pago como complemento salarial variable no consolidable.",
+    "src": {
+     "doc": "BOE-A-2026-12012",
+     "where": "Acta de 4-05-2026, punto segundo",
+     "frag": "Garantía extraordinaria de incremento variable no consolidable,",
+     "page": 2
+    }
+   },
+   "groups_src": {
+    "doc": "BOE-A-2023-13740",
+    "where": "Artículo 6",
+    "frag": "Definición de los grupos profesionales:",
+    "page": 4
+   },
+   "years": {
+    "2026": {
+     "src": {
+      "doc": "BOE-A-2026-3276",
+      "where": "Acta de 29-12-2025",
+      "frag": "A tales efectos, se procede",
+      "page": 2
+     },
+     "rows": [
+      {
+       "key": "base",
+       "label": "Base",
+       "name": "Personal base",
+       "group": "",
+       "annual": 17284.12,
+       "page": 2,
+       "def": "Formación teórica básica equivalente, como mínimo, a graduado en Educación Secundaria, graduado escolar o similar",
+       "cells": {
+        "anual": 17284.12,
+        "hora": 9.76504
+       },
+       "noct": 1.95,
+       "opts": [
+        {
+         "key": "base",
+         "label": "Personal base (grupo base)",
+         "a": 17284.12
+        }
+       ]
+      },
+      {
+       "key": "profesional",
+       "label": "Profesional",
+       "name": "Profesionales",
+       "group": "",
+       "annual": 17802.65,
+       "page": 2,
+       "def": "Formación teórica o adquirida en la práctica hasta un nivel equivalente a ESO 2.º Ciclo, FP de grado medio o similar",
+       "cells": {
+        "anual": 17802.65,
+        "hora": 10.058
+       },
+       "noct": 2.01,
+       "opts": [
+        {
+         "key": "profesional",
+         "label": "Profesionales (grupo profesional)",
+         "a": 17802.65
+        }
+       ]
+      },
+      {
+       "key": "coordinador",
+       "label": "Coordinador",
+       "name": "Profesionales de coordinación",
+       "group": "",
+       "annual": 19404.86,
+       "page": 2,
+       "def": "Formación teórica o adquirida en la práctica, hasta un nivel equivalente a FP de grado superior o similar",
+       "cells": {
+        "anual": 19404.86,
+        "hora": 10.9632
+       },
+       "noct": 2.19,
+       "opts": [
+        {
+         "key": "coordinador",
+         "label": "Profesionales de coordinación (grupo coordinador)",
+         "a": 19404.86
+        }
+       ]
+      },
+      {
+       "key": "tecnicos",
+       "label": "Técnicos",
+       "name": "Técnicos",
+       "group": "",
+       "annual": 21151.32,
+       "page": 2,
+       "def": "Titulación a nivel de escuela superior o de grado medio o facultades, complementada con estudios específicos",
+       "cells": {
+        "anual": 21151.32,
+        "hora": 11.9499
+       },
+       "noct": 2.39,
+       "opts": [
+        {
+         "key": "tecnicos",
+         "label": "Técnicos (grupo técnicos)",
+         "a": 21151.32
+        }
+       ]
+      }
+     ],
+     "cols": [
+      [
+       "anual",
+       "Salario anual"
+      ],
+      [
+       "hora",
+       "Salario hora"
+      ]
+     ]
+    }
+   },
+   "notes": []
   }
  ]
 }

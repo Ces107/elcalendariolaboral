@@ -32,6 +32,7 @@ OUT = ROOT / "data" / "convenios.json"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; elcalendariolaboral.es data refresh)"}
 REFRESH = "--refresh" in sys.argv
 ERRORS = []
+CHECKED = [0]  # table rows found in the PDF (all tables read, not only the published ones)
 
 
 def err(msg):
@@ -101,7 +102,9 @@ class Doc:
             if m.group(0).startswith("<table"):
                 rows = [[clean(c) for c in re.findall(r"<t[dh][^>]*>(.*?)</t[dh]>", tr, re.S)]
                         for tr in re.findall(r"<tr.*?</tr>", m.group(0), re.S)]
-                self.tables.append({"rows": rows, "heading": heading, "after": last, "n": len(self.tables)})
+                cap = re.search(r"<caption>(.*?)</caption>", m.group(0), re.S)
+                self.tables.append({"rows": rows, "heading": heading, "after": last, "n": len(self.tables),
+                                    "caption": clean(cap.group(1)) if cap else ""})
                 continue
             cls, text = m.group(1), clean(m.group(2))
             if cls in ("articulo", "anexo_num", "anexo", "capitulo_num") and text:
@@ -155,10 +158,10 @@ def pdf_rows(doc):
             s = line.strip()
             if FOOT.match(s):
                 continue
-            if NUM.match(s):
+            if s and all(NUM.match(w) for w in s.split()):  # one number, or several cells on one line ("186,50 2.213,64")
                 if not vals:
                     page = pi
-                vals.append(s)
+                vals.extend(s.split())
             elif s == "" and line != "":  # a cell with a space only: an empty cell inside the row
                 if vals:
                     vals.append(None)
@@ -192,6 +195,7 @@ class Verifier:
             lab, vals, page = self.rows[k]
             if vals == want and (not label or squash(label)[-25:] in squash(lab)):
                 self.i = k + 1
+                CHECKED[0] += 1
                 return page
         err(f"{self.doc.id}: row {label!r} {values} not found in the PDF in this order")
         return None
@@ -202,7 +206,8 @@ class Verifier:
         q = full[:160]
         for pi, t in enumerate(self.doc.pdf, 1):
             nxt = self.doc.pdf[pi] if pi < len(self.doc.pdf) else ""
-            joined = squash(re.sub(r"-\n", "", t + "\n" + "\n".join(nxt.split("\n")[:12])))
+            both = (t + "\n" + "\n".join(nxt.split("\n")[:12])).split("\n")  # a sentence may run onto the next page
+            joined = squash(re.sub(r"-\n", "", "\n".join(x for x in both if not FOOT.match(x.strip()))))
             if q in joined:
                 if squash(value_txt) not in full:
                     err(f"{self.doc.id}: value {value_txt!r} not in quote {quote[:80]!r}")
@@ -514,7 +519,366 @@ def tic():
     return data
 
 
-BUILDERS = [tic, seguridad, contact_center]
+def heading_src(doc, ver, start, where, value_txt):
+    """Source pointing at the paragraph that starts with `start` (a heading of an act), checked in the PDF."""
+    p = next((t for _, t, _ in doc.paras if t.startswith(start)), None)
+    if p is None:
+        err(f"{doc.id}: no paragraph starting {start!r}")
+        return {"doc": doc.id, "where": where, "frag": start, "page": None}
+    return src(doc, where, p, ver.quote(p, value_txt))
+
+
+def factor_check(name, old, new, f, tol=0.011):
+    """new must be old x f before rounding to the cent (the acts round each amount on its own)."""
+    if abs(old * f - new) > tol:
+        err(f"{name}: {old} x {f} = {old * f:.4f}, the BOE says {new}")
+
+
+# ---------------------------------------------------------------- industria química
+
+def quimica():
+    base, t26, t25 = Doc("BOE-A-2025-3083"), Doc("BOE-A-2026-3870"), Doc("BOE-A-2025-6079")
+    vb, v26, v25 = Verifier(base), Verifier(t26), Verifier(t25)
+
+    def read(doc, ver):
+        """Every table row with a number, PDF-checked in document order -> {(section, label): (value, page, label)}.
+        The first table with Grupo 1..8 is the SMG (art. 32), the second the SMG of continuous shifts (art. 47.6)."""
+        out, n_grupo = {}, 0
+        for tb in doc.tables:
+            sec = "plus"
+            if any(r and r[0].startswith("Grupo 1") for r in tb["rows"]):
+                n_grupo += 1
+                sec = "smg" if n_grupo == 1 else "turnos"
+            for r in tb["rows"]:
+                a, b = numeric_span(r)
+                if a is None:
+                    continue
+                page = ver.row(r[0], r[a:b + 1])
+                out[(sec, r[0].rstrip(".").lower())] = (num(r[a]), page, r[0].rstrip("."))
+        return out
+
+    m26, m25 = read(t26, v26), read(t25, v25)
+    f_smg = rule(t26, v26, "", r"Igual porcentaje de incremento del (3) %", lambda m: 1 + int(m.group(1)) / 100, "3 %",
+                 where="Acta de 27-01-2026, punto II")
+    f_plus = rule(t26, v26, "", r"se actualizan en un (5) %", lambda m: 1 + int(m.group(1)) / 100, "5 %",
+                  where="Acta de 27-01-2026, punto II")
+    five = {("plus", "nocturnidad"), ("plus", "plus de turnicidad"), ("plus", "plus de festivo")}
+    for k, (v, _, lab) in m26.items():
+        if k not in m25:
+            err(f"química: {k} has no 2025 value")
+            continue
+        factor_check(f"química {k[0]} {lab}", m25[k][0], v, f_plus["v"] if k in five else f_smg["v"])
+    if sorted(k[1] for k in m26 if k[0] == "smg") != [f"grupo {g}" for g in range(1, 9)]:
+        err("química: SMG table is not grupos 1 to 8")
+
+    rows = []
+    for g in range(1, 9):
+        smg, page, _ = m26[("smg", f"grupo {g}")]
+        tur, tpage, _ = m26[("turnos", f"grupo {g}")]
+        rows.append({"key": f"g{g}", "label": f"Grupo {g}", "group": "", "annual": smg, "page": page,
+                     "cells": {"smg": smg, "turnos": tur}, "pages": {"turnos": tpage},
+                     "opts": [{"key": f"g{g}", "label": f"Grupo {g}", "a": smg},
+                              {"key": f"g{g}t", "label": f"Grupo {g}, turnos en proceso continuo", "a": tur}]})
+    s32 = heading_src(t26, v26, "Artículo 32.", "Acta de 27-01-2026, artículo 32", "2026")
+    s476 = heading_src(t26, v26, "Artículo 47.6", "Acta de 27-01-2026, artículo 47.6", "2026")
+    s32["page"], s476["page"] = rows[0]["page"], rows[0]["pages"]["turnos"]
+
+    def sup(key, name, unit, start, where):
+        v, page, _ = m26[key]
+        s = heading_src(t26, v26, start, where, "2026")
+        s["page"] = page
+        return {"name": name, "unit": unit, "v": v, "src": s}
+
+    data = {
+        "slug": "industria-quimica", "name": "Industria química", "code": code(base),
+        "title": "XXI Convenio colectivo general de la industria química",
+        "docs": [doc_meta(base, "convenio"), doc_meta(t26, "tablas 2026"), doc_meta(t25, "tablas 2025 (comprobación)")],
+        "vigencia": {
+            "desde": rule(base, vb, "Artículo 4.", r"(entrará en vigor a partir de su publicación)", lambda m: base.pub, "publicación"),
+            "hasta": rule(base, vb, "Artículo 4.", r"hasta el (31 de diciembre del año 2026)", lambda m: "2026-12-31", "31 de diciembre del año 2026"),
+        },
+        "jornada": rule(base, vb, "Artículo 42.", r"y de (1\.744) horas de trabajo efectivo desde el 1 de enero de 2026",
+                        lambda m: int(m.group(1).replace(".", "")), "1.744 horas"),
+        "vacaciones": rule(base, vb, "Artículo 49.", r"será de (treinta) días naturales", lambda m: words_to_int(m.group(1)), "treinta días naturales"),
+        "vac_unit": "naturales",
+        "vac_lab": rule(base, vb, "Artículo 49.", r"o (veintidós) laborables", lambda m: words_to_int(m.group(1)), "veintidós laborables"),
+        "pagas": rule(base, vb, "Artículo 30.", r"en (doce) mensualidades más (dos) pagas extraordinarias",
+                      lambda m: words_to_int(m.group(1)) + words_to_int(m.group(2)), "doce mensualidades más dos pagas extraordinarias"),
+        "smg_def": rule(base, vb, "Artículo 31.", r"(No se incluyen en el SMG)", lambda m: True, "No se incluyen en el SMG"),
+        "antiguedad": rule(base, vb, "Artículo 39.", r"(quedará congelado)", lambda m: True, "congelado"),
+        "factor": {"smg": f_smg, "plus": f_plus},
+        "years": {"2026": {"src": s32, "src2": s476, "rows": rows,
+                           "cols": [("smg", "Salario mínimo garantizado anual"), ("turnos", "Turnos en proceso continuo (anual)")]}},
+        "supplements": [sup(("plus", "nocturnidad"), "Plus de nocturnidad (mínimo)", "€ por noche completa trabajada", "Artículo 40.", "Acta de 27-01-2026, artículo 40"),
+                        sup(("plus", "plus de turnicidad"), "Plus de turnicidad (turnos rotativos que no son de proceso continuo)", "€ por día trabajado a turnos", "Artículo 47.7", "Acta de 27-01-2026, artículo 47.7"),
+                        sup(("plus", "plus de festivo"), "Plus de festivo (en esos mismos turnos)", "€ por domingo o festivo completo trabajado", "Artículo 47.7", "Acta de 27-01-2026, artículo 47.7"),
+                        sup(("plus", "compensación trabajo a distancia"), "Compensación por trabajo a distancia", "€ al mes (jornada completa, 100 % en remoto)", "Artículo 11.6", "Acta de 27-01-2026, artículo 11.6"),
+                        sup(("plus", "realizando una comida fuera"), "Dieta: una comida fuera", "€ por día", "Artículo 28.4", "Acta de 27-01-2026, artículo 28.4"),
+                        sup(("plus", "realizando dos comidas fuera"), "Dieta: dos comidas fuera", "€ por día", "Artículo 28.4", "Acta de 27-01-2026, artículo 28.4"),
+                        sup(("plus", "realizando dos comidas fuera y pernoctando fuera del domicilio"), "Dieta: dos comidas y dormir fuera", "€ por día", "Artículo 28.4", "Acta de 27-01-2026, artículo 28.4")],
+        "notes": [],
+    }
+    return data
+
+
+# ---------------------------------------------------------------- grandes almacenes
+
+def grandes_almacenes():
+    base, t26, t25, rev = Doc("BOE-A-2023-13740"), Doc("BOE-A-2026-3276"), Doc("BOE-A-2024-15640"), Doc("BOE-A-2026-12012")
+    vb, v26, v25, vr = Verifier(base), Verifier(t26), Verifier(t25), Verifier(rev)
+    HOUR = re.compile(r"^\d{1,2},\d{5}$")
+
+    def read(doc, ver, year):
+        """Rows of the table headed «Salario anual <year>»: {group: (annual, hourly, page)}. Every table with numbers is
+        matched against the PDF in order; the hourly value (5 decimals) must be on the PDF page of its row."""
+        out = {}
+        for tb in doc.tables:
+            this = bool(tb["rows"]) and any(f"Salario anual {year}" in c for c in tb["rows"][0])
+            for r in tb["rows"]:
+                a, b = numeric_span(r)
+                if a is None:
+                    continue
+                page = ver.row(r[0], r[a:b + 1])
+                if this:
+                    hour = r[b + 1] if len(r) > b + 1 else ""
+                    if not HOUR.match(hour) or not page or hour not in doc.pdf[page - 1]:
+                        err(f"{doc.id}: hourly value {hour!r} of {r[0]} not on its PDF page")
+                    out[r[0].rstrip(".")] = (num(r[a]), num(hour) if HOUR.match(hour) else 0.0, page)
+        if not out:
+            err(f"{doc.id}: no table «Salario anual {year}»")
+        return out
+
+    g26, g25 = read(t26, v26, "2026"), read(t25, v25, "2025")
+    inc = rule(t26, v26, "", r"el incremento fijo del (2)%", lambda m: 1 + int(m.group(1)) / 100, "2%", where="Acta de 29-12-2025")
+    jor = rule(base, vb, "Artículo 26.", r"será de (1770) horas de trabajo efectivo", lambda m: int(m.group(1)), "1770 horas")
+    for g, (a, h, _) in g26.items():
+        a0, h0, _ = g25[g]
+        factor_check(f"grandes almacenes {g} anual", a0, a, inc["v"])
+        factor_check(f"grandes almacenes {g} hora", h0, h, inc["v"], tol=0.000011)
+        # art. 24: salario/hora = retribución anual / horas anuales del art. 26 (hourly rounded to 5 decimals)
+        factor_check(f"grandes almacenes {g} hora x {jor['v']}", h, a, jor["v"], tol=0.015)
+    if list(g26) != ["Base", "Profesional", "Coordinador", "Técnicos"]:
+        err(f"grandes almacenes: groups {list(g26)}")
+    # what each group is: the first sentence (training level) of its definition, art. 6
+    gdef = {}
+    for p in base.article("Artículo 6."):
+        m = re.match(r"^Grupo de (personal base|profesionales de coordinación|profesionales|técnicos/técnicas)\. ((?:Formación|Titulación) .+?)\.(?= [A-ZÁÉÍÓÚ])", p)
+        if m:
+            gdef[{"personal base": "Base", "profesionales": "Profesional", "profesionales de coordinación": "Coordinador",
+                  "técnicos/técnicas": "Técnicos"}[m.group(1)]] = m.group(2)
+            vb.quote(p, m.group(2)[:40])
+    if sorted(gdef) != sorted(g26):
+        err(f"grandes almacenes: group definitions {sorted(gdef)}")
+    def_src = src(base, "Artículo 6", next(p for p in base.article("Artículo 6.") if p.startswith("Definición de los grupos")),
+                  vb.quote("Definición de los grupos profesionales:", "Definición"))
+    noct = rule(base, vb, "Artículo 21.", r"será del (20) por 100 del valor/hora", lambda m: int(m.group(1)) / 100, "20 por 100")
+    rows = []
+    names = {"Base": ("base", "Personal base"), "Profesional": ("profesional", "Profesionales"),
+             "Coordinador": ("coordinador", "Profesionales de coordinación"), "Técnicos": ("tecnicos", "Técnicos")}
+    for g, (a, h, page) in g26.items():
+        key, name = names[g]
+        rows.append({"key": key, "label": g, "name": name, "group": "", "annual": a, "page": page, "def": gdef[g],
+                     "cells": {"anual": a, "hora": h}, "noct": round(h * noct["v"], 2),
+                     "opts": [{"key": key, "label": f"{name} (grupo {g.lower()})", "a": a}]})
+    stab = heading_src(t26, v26, "A tales efectos, se procede a aprobar las nuevas tablas", "Acta de 29-12-2025", "2026")
+    stab["page"] = rows[0]["page"]
+    data = {
+        "slug": "grandes-almacenes", "name": "Grandes almacenes", "code": code(base),
+        "title": "Convenio colectivo del sector de grandes almacenes 2023-2026",
+        "docs": [doc_meta(base, "convenio"), doc_meta(t26, "tablas 2026"), doc_meta(rev, "revisión 2026"),
+                 doc_meta(t25, "tablas 2025 (comprobación)")],
+        "vigencia": {
+            "desde": rule(base, vb, "Artículo 3.", r"a partir de (primero de enero de 2023)", lambda m: "2023-01-01", "primero de enero de 2023"),
+            "hasta": rule(base, vb, "Artículo 3.", r"finalizando el (31 de diciembre de 2026)", lambda m: "2026-12-31", "31 de diciembre de 2026"),
+        },
+        "jornada": jor,
+        "vacaciones": rule(base, vb, "Artículo 35.", r"disfrutarán de ([a-z ]+?) días naturales", lambda m: words_to_int(m.group(1)), "treinta y un días naturales"),
+        "vac_unit": "naturales",
+        "pagas": rule(base, vb, "Artículo 23.", r"distribuidas en (16) pagas", lambda m: int(m.group(1)), "16 pagas"),
+        "hora_def": rule(base, vb, "Artículo 24.", r"(El salario hora se incluye el pago de las vacaciones)", lambda m: True, "vacaciones"),
+        "factor": inc,
+        "nocturnidad": noct,
+        "nivel": rule(base, vb, "Artículo 20.", r"complemento del (3) % del salario base", lambda m: int(m.group(1)), "3 %"),
+        "bolsa": rule(base, vb, "Artículo 36.", r"Su cuantía se fija en (450) euros", lambda m: int(m.group(1)), "450 euros"),
+        "antiguedad": rule(base, vb, "Artículo 19.", r"(Se mantienen los importes de antigüedad de los cuatrienios ya perfeccionados)", lambda m: True, "cuatrienios"),
+        "variable": rule(rev, vr, "", r"procede la aplicación de la garantía del (1)% anual", lambda m: int(m.group(1)), "1%", where="Acta de 4-05-2026, punto segundo"),
+        "groups_src": def_src,
+        "years": {"2026": {"src": stab, "rows": rows, "cols": [("anual", "Salario anual"), ("hora", "Salario hora")]}},
+        "notes": [],
+    }
+    return data
+
+
+def slug(s):
+    return re.sub(r"[^a-z0-9]+", "-", unicodedata.normalize("NFKD", s.lower()).encode("ascii", "ignore").decode()).strip("-")
+
+
+# ---------------------------------------------------------------- dependencia (residencias, ayuda a domicilio, teleasistencia)
+
+def dependencia():
+    d = Doc("BOE-A-2023-13742")
+    v = Verifier(d)
+    COLS = [("base", "Salario base mensual"), ("antig", "Trienio"), ("fest", "Domingo o festivo"), ("noct", "Hora nocturna"),
+            ("disp", "Turno de disponibilidad"), ("hext", "Hora extra"), ("fesp", "Festivo especial")]
+    HDR = ["Categoría profesional", "Sueldo base – Euros", "Antig. – Euros", "Fest/dom – Euros", "H. Noct – Euros",
+           "Disponib. – Euros", "H. Extra – Euros", "Fest. Espec. – Euros"]
+    tabs = {}  # year -> [(sector, [(label, cells, page)])] in document order
+    for tb in d.tables:
+        m = re.fullmatch(r"(?:20\d\d - )*(20\d\d)", tb["after"])
+        rows, a, b = [], None, None
+        for r in tb["rows"]:
+            a, b = numeric_span(r)
+            if a is None:
+                continue
+            page = v.row(r[0], r[a:b + 1])
+            rows.append((r[0].rstrip("."), {k: num(c) for (k, _), c in zip(COLS, r[1:8])}, page))
+        if not rows:
+            continue
+        if not m or tb["rows"][0] != HDR or b - a != 6:
+            err(f"dependencia: unexpected table after {tb['after']!r}: {tb['rows'][0]}")
+            continue
+        tabs.setdefault(m.group(1), []).append((tb["caption"], rows))
+    if sorted(tabs) != ["2021", "2022", "2023", "2024", "2025"] or [s for s, _ in tabs.get("2025", [])] != \
+            ["Residencias personas mayores", "Ayuda a domicilio", "Teleasistencia"]:
+        err(f"dependencia: tables {[(y, [s for s, _ in t]) for y, t in tabs.items()]}")
+    # The tables of 2023, 2024 and 2025 each raise every amount of the year before by one factor; those yearly
+    # increases must add up to the 9 % that the disposición final names as the increases agreed for 2023-2025.
+    nine = rule(d, v, "Disposición final.", r"para los citados años \((9) ?%\)", lambda m: int(m.group(1)), "(9%)")
+    steps = {}
+    for y0, y1 in (("2022", "2023"), ("2023", "2024"), ("2024", "2025")):
+        f = round(tabs[y1][0][1][0][1]["base"] / tabs[y0][0][1][0][1]["base"], 3)
+        steps[y1] = f
+        for (s0, r0), (s1, r1) in zip(tabs[y0], tabs[y1]):
+            if s0 != s1 or len(r0) != len(r1):
+                err(f"dependencia: {y0}/{y1} tables differ in shape ({s0}, {s1})")
+            for (l0, c0, _), (l1, c1, _) in zip(r0, r1):
+                if squash(l0) != squash(l1):
+                    err(f"dependencia: {y0} {l0!r} vs {y1} {l1!r}")
+                for k in c0:
+                    factor_check(f"dependencia {s1} {l1} {k} {y1}", c0[k], c1[k], f)
+    if abs(sum(f - 1 for f in steps.values()) * 100 - nine["v"]) > 0.001:
+        err(f"dependencia: yearly increases {steps} do not add up to {nine['v']} %")
+    # 2026: the guarantee of the disposición final applies only if the IPC of 2023 + 2024 + 2025 adds up to more
+    # than 9 %. The three December IPC figures, as BOE acts of other convenios state them:
+    ipc = []
+    for bid, rx, shown in (("BOE-A-2024-3008", r"\+ (3,1) de diciembre de 2023", "3,1 de diciembre de 2023"),
+                           ("BOE-A-2025-6079", r"a fecha 31 de diciembre de 2024 es del (2,8) %", "2,8 %"),
+                           ("BOE-A-2026-3870", r"a fecha 31 de diciembre de 2025 es del (2,9) %", "2,9 %")):
+        x = Doc(bid)
+        yr = 2023 + len(ipc)
+        r_ = rule(x, Verifier(x), "", rx, lambda m: float(m.group(1).replace(",", ".")), shown, where=f"IPC de diciembre de {yr}")
+        r_["year"] = yr
+        r_["doc"] = doc_meta(x, f"IPC de diciembre de {yr}, citado en un acta de la industria química")
+        ipc.append(r_)
+    garantia = rule(d, v, "Disposición final.", r"(exclusivamente desde el primero de enero de 2026)", lambda m: True, "2026")
+    desde27 = rule(d, v, "Disposición final.", r"únicamente operará a partir del (ejercicio 2027)", lambda m: 2027, "ejercicio 2027")
+
+    rows = []
+    for sector, rs in tabs["2025"]:
+        for label, cells, page in rs:
+            key = slug(f"{sector.split()[0][:3]} {label}")
+            a = round(cells["base"] * 14, 2)
+            rows.append({"key": key, "label": label, "group": sector, "annual": a, "cells": cells, "page": page,
+                         "opts": [{"key": key, "label": label, "a": a, "m": cells["base"], "x": cells["base"], "n": 2}]})
+    if len({r["key"] for r in rows}) != len(rows):
+        err("dependencia: duplicate keys")
+    s25 = heading_src(d, v, "Se anexan al presente convenio las tablas salariales", "Artículo 43 y anexo I (tabla 2025)", "tablas")
+    s25["page"] = rows[0]["page"]
+    data = {
+        "slug": "dependencia", "name": "Atención a la dependencia", "code": code(d),
+        "title": "VIII Convenio colectivo marco estatal de servicios de atención a las personas dependientes y desarrollo de la promoción de la autonomía personal",
+        "docs": [doc_meta(d, "convenio y tablas")] + [x.pop("doc") for x in ipc],
+        "vigencia": {
+            "desde": rule(d, v, "Artículo 4.", r"entrará en vigor el (1 de enero de 2019)", lambda m: "2019-01-01", "1 de enero de 2019"),
+            "hasta": rule(d, v, "Artículo 4.", r"hasta el (31 de diciembre de 2025)", lambda m: "2025-12-31", "31 de diciembre de 2025"),
+        },
+        "jornada": rule(d, v, "Artículo 39.", r"^Resto de ámbitos: (1\.784) horas", lambda m: int(m.group(1).replace(".", "")), "1.784 horas"),
+        "jornada_sad": rule(d, v, "Artículo 39.", r"^Ayuda a Domicilio: (1\.747) horas", lambda m: int(m.group(1).replace(".", "")), "1.747 horas"),
+        "vacaciones": rule(d, v, "Artículo 41.", r"su duración será de (treinta) días naturales", lambda m: words_to_int(m.group(1)), "treinta días naturales"),
+        "vac_unit": "naturales",
+        "pagas": rule(d, v, "Artículo 42.", r"Se abonarán (dos) pagas extraordinarias", lambda m: 12 + words_to_int(m.group(1)), "dos pagas extraordinarias"),
+        "antiguedad": rule(d, v, "Artículo 42.", r"por (cada tres años) de servicio", lambda m: 3, "cada tres años"),
+        "nocturno": rule(d, v, "Artículo 42.", r"entre las (22 horas y las 7 horas)", lambda m: True, "22 horas y las 7 horas"),
+        "smi": rule(d, v, "Artículo 42.", r"(percibirán, al menos, el SMI vigente)", lambda m: True, "SMI vigente"),
+        "festivos_especiales": rule(d, v, "Artículo 45.", r"(Navidad y Año Nuevo)", lambda m: True, "Navidad y Año Nuevo"),
+        "increases": {"steps": steps, "nine": nine},
+        "y2026": {"ipc": ipc, "garantia": garantia, "desde27": desde27, "ipc_sum": round(sum(x["v"] for x in ipc), 1)},
+        "years": {"2025": {"src": s25, "rows": rows, "cols": COLS}},
+        "notes": [],
+    }
+    return data
+
+
+# ---------------------------------------------------------------- discapacidad (centros de atención especializada y centros especiales de empleo)
+
+def discapacidad():
+    d, acta = Doc("BOE-A-2025-7169"), Doc("BOE-A-2026-16076")
+    v = Verifier(d)
+    COLS = [("base", "Salario de entrada"), ("n1", "CD N1"), ("sbn1", "Base + N1"), ("n2", "CD N2"), ("ref", "Base + N1 + N2"),
+            ("noct", "Hora nocturna")]
+    p1 = rule(d, v, "Artículo 34.", r"será del (9´2) %", lambda m: float(m.group(1).replace("´", ".")) / 100, "9´2 %")
+    p2 = rule(d, v, "Artículo 34.", r"N2 será del (7´2) %", lambda m: float(m.group(1).replace("´", ".")) / 100, "7´2 %")
+    years = {}
+    for tb in d.tables:
+        m = re.fullmatch(r"Año (20\d\d)", tb["after"])
+        if not m:
+            err(f"discapacidad: table after {tb['after']!r}")
+            continue
+        if tb["rows"][0][2:4] != ["CD N1 (9,2 %)", "SB+N1"]:
+            err(f"discapacidad: header {tb['rows'][0]}")
+        rows, group, y = [], "", m.group(1)
+        for r in tb["rows"]:
+            a, b = numeric_span(r)
+            if a is None:
+                continue
+            lab = [c for c in r[:a] if c]
+            if len(lab) == 2:
+                group = lab[0].rstrip(".")
+            label = lab[-1].rstrip(".")
+            page = v.row(label, r[a:b + 1])
+            c = {k: num(x) for (k, _), x in zip(COLS, r[a:b + 1])}
+            factor_check(f"discapacidad {y} {label} N1", c["base"], c["n1"], p1["v"], tol=0.006)
+            factor_check(f"discapacidad {y} {label} N2", c["base"], c["n2"], p2["v"], tol=0.006)
+            if abs(round(c["base"] + c["n1"], 2) - c["sbn1"]) > 0.011 or abs(round(c["sbn1"] + c["n2"], 2) - c["ref"]) > 0.011:
+                err(f"discapacidad {y} {label}: base + N1 + N2 do not add up")
+            key = slug(label)
+            rows.append({"key": key, "label": label, "group": group, "cells": c, "page": page, "annual": round(c["ref"] * 14, 2),
+                         "opts": [{"key": f"{key}-{t}", "label": f"{label}: {name}", "a": round(c[k] * 14, 2), "m": c[k], "x": c[k], "n": 2}
+                                  for t, k, name in (("e", "base", "salario de entrada"), ("n1", "sbn1", "con N1"), ("n2", "ref", "con N1 y N2"))]})
+        years[y] = {"rows": rows, "cols": COLS, "src": src(d, f"Anexo II, año {y}", tb["after"], rows[0]["page"] if rows else None)}
+    if sorted(years) != ["2025", "2026", "2027"] or any(len(Y["rows"]) != 6 for Y in years.values()):
+        err(f"discapacidad: years {sorted(years)}")
+    for Y in years.values():  # «Año 2026» is not unique in the text: point at the annex title instead
+        Y["src"]["frag"] = frag(d, "Tablas salariales Centros de Atención Especializada y Centros Especiales de Empleo")
+    data = {
+        "slug": "discapacidad", "name": "Centros de atención a personas con discapacidad", "code": code(acta),
+        "title": "XVI Convenio colectivo general de centros y servicios de atención a personas con discapacidad",
+        "docs": [doc_meta(d, "convenio y tablas 2025-2027"), doc_meta(acta, "acta de 2026: complemento de Aragón y código del convenio")],
+        "vigencia": {
+            "desde": rule(d, v, "Artículo 6.", r"(será al día siguiente de su publicación)",
+                          lambda m: (dt.date.fromisoformat(d.pub) + dt.timedelta(days=1)).isoformat(), "día siguiente"),
+            "hasta": rule(d, v, "Artículo 6.", r"hasta el (31 de diciembre de 2027)", lambda m: "2027-12-31", "31 de diciembre de 2027"),
+        },
+        "ambito": rule(d, v, "Artículo 32.", r"(centros especiales de empleo y centros de atención especializada)", lambda m: True, "centros especiales de empleo"),
+        "jornada": rule(d, v, "Artículo 92.", r"jornada laboral máxima anual de (1\.720) horas", lambda m: int(m.group(1).replace(".", "")), "1.720 horas"),
+        "vacaciones": rule(d, v, "Artículo 51.", r"de (25) días laborables", lambda m: int(m.group(1)), "25 días laborables"),
+        "vac_unit": "laborables",
+        "pagas": rule(d, v, "Artículo 44.", r"Se establecen (dos) pagas extraordinarias", lambda m: 12 + words_to_int(m.group(1)), "dos pagas extraordinarias"),
+        "n1": rule(d, v, "Artículo 34.", r"N1 se devengará una vez pasados (tres) años", lambda m: words_to_int(m.group(1)), "tres años"),
+        "n2": rule(d, v, "Artículo 34.", r"N2 se devengará a los (tres) años siguientes", lambda m: words_to_int(m.group(1)), "tres años"),
+        "pcts": {"n1": p1, "n2": p2},
+        "smi": rule(d, v, "Disposición transitoria sexta.", r"(complemento personal y absorbible)", lambda m: True, "absorbible"),
+        "solape": {k: rule(d, v, "Disposición transitoria cuarta.", rx, lambda m: True, shown) for k, rx, shown in (
+            ("op", r"^a\) (Para el operario, el importe del complemento será de 15 euros tras alcanzar el N1 y de otros 30 euros tras alcanzar el N2)", "15 euros"),
+            ("aux", r"^b\) (Para el auxiliar técnico, el importe será de 15 euros hasta alcanzar el N1 y de otros 15 euros adicionales tras alcanzar el N1)", "15 euros"),
+            ("tec", r"^c\) (Para el técnico, el importe será de 40 euros hasta alcanzar el N1)", "40 euros"))},
+        "years": {y: years[y] for y in ("2026", "2027") if y in years},
+        "notes": [],
+    }
+    return data
+
+
+BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes]
 
 
 def main():
@@ -534,7 +898,7 @@ def main():
             updated = old["updated"]
     payload = {"updated": updated, "convenios": out}
     OUT.write_text(json.dumps(payload, ensure_ascii=False, indent=1) + "\n", "utf-8", newline="\n")
-    print(f"ok · {len(out)} convenios · {n} table rows checked against the PDF · {OUT.relative_to(ROOT)}")
+    print(f"ok · {len(out)} convenios · {n} published table rows · {CHECKED[0]} BOE table rows matched in the PDF · 0 mismatches · {OUT.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":
