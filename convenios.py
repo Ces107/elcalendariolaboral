@@ -79,9 +79,19 @@ TXT.update({
                  "grupos profesionales: base, profesionales, coordinación y técnicos. Estas son las tablas de {years} que publicó el BOE.",
         "who": "dependiente/a",
     },
+    "dependencia": {
+        "short": "Dependencia",
+        "h1": "Convenio de dependencia: tablas salariales que se aplican en 2026",
+        "title": "Convenio de dependencia 2026: tablas salariales",
+        "desc": "Salario de gerocultores, auxiliares de ayuda a domicilio, teleoperadores y demás categorías del convenio estatal de dependencia, con enlace al BOE.",
+        "intro": "El convenio marco estatal de atención a las personas dependientes se aplica a residencias de personas mayores, "
+                 "centros de día y de noche, viviendas tuteladas, ayuda a domicilio y teleasistencia. Sus últimas tablas en el BOE "
+                 "son las de 2025, y en 2026 se siguen aplicando sin subida: abajo está el porqué.",
+        "who": "gerocultor/a",
+    },
 })
-ORDER = ["consultoria-tic", "seguridad-privada", "contact-center", "industria-quimica", "grandes-almacenes"]
-GENERIC = {"industria-quimica", "grandes-almacenes"}
+ORDER = ["consultoria-tic", "seguridad-privada", "contact-center", "industria-quimica", "grandes-almacenes", "dependencia"]
+GENERIC = {"industria-quimica", "grandes-almacenes", "dependencia"}
 HUB_NAMES = {"consultoria-tic": "TIC", "seguridad-privada": "seguridad", "contact-center": "contact center",
              "industria-quimica": "química", "grandes-almacenes": "grandes almacenes", "dependencia": "dependencia",
              "discapacidad": "discapacidad"}
@@ -406,6 +416,8 @@ def factor_txt(f):
 PAGAS_NOTE = {
     "industria-quimica": "Doce mensualidades y dos pagas extra, la de verano (hasta el 15 de julio) y la de Navidad (hasta el 15 de "
                          "diciembre), salvo que la empresa tenga otro reparto pactado.",
+    "dependencia": "Doce mensualidades y dos pagas extra (15 de junio y 15 de diciembre), cada una de un mes de salario base más "
+                   "antigüedad. Solo se prorratean en contratos de menos de seis meses o si se pacta con la representación de la plantilla.",
     "grandes-almacenes": "El salario anual del convenio se reparte en 16 pagas: 12 mensualidades y cuatro pagas extra, que cada "
                          "empresa paga según su costumbre o pacto. También se pueden prorratear en las mensualidades si se acuerda.",
 }
@@ -413,6 +425,8 @@ PAGAS_NOTE = {
 JORNADA_TXT = {
     "industria-quimica": lambda c: f'{fnum(c["jornada"]["v"], 0)} horas de trabajo efectivo al año desde el 1 de enero de 2026 (1.752 en 2024 y 2025)',
     "grandes-almacenes": lambda c: f'{fnum(c["jornada"]["v"], 0)} horas de trabajo efectivo al año',
+    "dependencia": lambda c: (f'{fnum(c["jornada"]["v"], 0)} horas de trabajo efectivo al año desde 2024; en ayuda a domicilio, '
+                              f'{fnum(c["jornada_sad"]["v"], 0)}'),
 }
 
 
@@ -435,9 +449,29 @@ def _basics_ga(c, L):
              'el acta (junio de 2026), o cuando la empresa lo pague por costumbre, y como tarde el 31 de diciembre de 2026.', L.cite(c["variable"]["src"]))]
 
 
-BASICS_EXTRA = {"industria-quimica": _basics_quimica, "grandes-almacenes": _basics_ga}
+def _basics_dep(c, L):
+    y = c["y2026"]
+    ipc = " + ".join(f'{fnum(x["v"], 1)} ({L.cite(x["src"])})' for x in y["ipc"])
+    return [("¿Y en 2026?", f'El convenio venció el {dlong(c["vigencia"]["hasta"]["v"])} y se sigue aplicando mientras se negocia otro. '
+             f'Para 2026 solo habría subida si el IPC de diciembre de 2023, 2024 y 2025 sumara más del {c["increases"]["nine"]["v"]} % '
+             f'({L.cite(y["garantia"]["src"])}). Sumó {fnum(y["ipc_sum"], 1)} %: {ipc}. Así que no hay subida y siguen las tablas de 2025. '
+             f'La subida anual por IPC de la prórroga empieza a contar en {y["desde27"]["v"]} ({L.cite(y["desde27"]["src"])}).', ""),
+            ("Antigüedad", "Un trienio por cada tres años en la empresa; su importe mensual está en la tabla y es el mismo para todas las categorías.",
+             L.cite(c["antiguedad"]["src"])),
+            ("Nocturnidad", "Las horas entre las 22:00 y las 7:00 se pagan aparte, con el importe por hora de la tabla.", L.cite(c["nocturno"]["src"])),
+            ("Salario mínimo", "Nadie puede cobrar menos que el salario mínimo interprofesional (SMI) en cómputo anual. Varias categorías "
+             "quedan por debajo con la tabla de 2025: en ese caso la empresa completa la diferencia hasta el SMI.", L.cite(c["smi"]["src"]))]
+
+
+BASICS_EXTRA = {"industria-quimica": _basics_quimica, "grandes-almacenes": _basics_ga, "dependencia": _basics_dep}
 
 CALC = {
+    "dependencia": {
+        "label": "Categoría", "default": "res-gerocultor",
+        "how": lambda c: ("Usa el salario base mensual de tu categoría y le suma las dos pagas extra (14 pagas). No suma la antigüedad, "
+                          "los domingos y festivos, la nocturnidad ni otros pluses. Si el total del año queda por debajo del salario "
+                          "mínimo interprofesional, la empresa tiene que completarlo hasta el SMI."),
+    },
     "industria-quimica": {
         "label": "Grupo profesional", "default": "g4",
         "how": lambda c: ("Usa el salario mínimo garantizado (SMG) anual de tu grupo y lo reparte en 14 pagas, como dice el "
@@ -487,7 +521,33 @@ def _table_ga(c, L, y):
     return head, body, foot
 
 
-TABLE = {"industria-quimica": _table_quimica, "grandes-almacenes": _table_ga}
+def _table_dep(c, L, y):
+    Y = c["years"][y]
+    s, n = Y["src"], c["pagas"]["v"]
+    cols = Y["cols"]
+    head = (f'<tr><th>Categoría</th><th>{E(cols[0][1])}</th><th>Anual ({n} pagas)</th>'
+            + "".join(f"<th>{E(name)}</th>" for _, name in cols[1:]) + "</tr>")
+    body, g = "", None
+    for r in Y["rows"]:
+        if r["group"] != g:
+            g = r["group"]
+            body += f'<tr class="cv-g"><th colspan="{len(cols) + 2}" scope="rowgroup">{E(g)}</th></tr>'
+        cl = r["cells"]
+        body += (f'<tr><th scope="row">{E(r["label"])}</th><td class="num"><b>{L.num(cl["base"], s, r["page"])}</b></td>'
+                 f'<td class="num">{eur(r["annual"])}</td>'
+                 + "".join(f'<td class="num">{L.num(cl[k], s, r["page"])}</td>' for k, _ in cols[1:]) + "</tr>")
+    st = c["increases"]["steps"]
+    pct = lambda f: fnum((f - 1) * 100, 1).replace(",0", "") + " %"  # noqa: E731
+    foot = (f'Fuente: {L.cite(s)}. Anual = salario base × {n}: 12 mensualidades y dos pagas extra de salario base '
+            f'({L.cite(c["pagas"]["src"])}), sin antigüedad ni pluses. Trienio: al mes, por cada tres años. Domingo o festivo: por jornada '
+            f'trabajada. Disponibilidad: por turno. Festivo especial: Navidad y Año Nuevo ({L.cite(c["festivos_especiales"]["src"])}). '
+            f'Comprobación: cada importe de 2025 es el de 2024 más un {pct(st["2025"])}, el de 2024 el de 2023 más un {pct(st["2024"])} '
+            f'y el de 2023 el de 2022 más un {pct(st["2023"])}; suman el {c["increases"]["nine"]["v"]} % que cita el convenio '
+            f'({L.cite(c["increases"]["nine"]["src"])}).')
+    return head, body, foot
+
+
+TABLE = {"industria-quimica": _table_quimica, "grandes-almacenes": _table_ga, "dependencia": _table_dep}
 
 
 def _supp_quimica(c, L):
@@ -512,7 +572,14 @@ def _supp_ga(c, L):
             'a cada persona (artículo 31) y fija los fines de semana de descanso al año (artículo 30).</p>')
 
 
-SUPP = {"industria-quimica": _supp_quimica, "grandes-almacenes": _supp_ga}
+def _supp_dep(c, L):
+    return ('<p>Los pluses de domingos y festivos, nocturnidad, disponibilidad, horas extra y festivos especiales están en la tabla de '
+            'arriba, con el importe de cada categoría. Las horas extra se compensan preferentemente con tiempo libre.</p>'
+            f'<ul class="notes"><li><b>Kilometraje</b>: {L.num(c["km"]["v"], c["km"]["src"])} por km si usas tu coche para el servicio; '
+            f'si no, la empresa paga el transporte público o pone un vehículo. {L.cite(c["km"]["src"])}</li></ul>')
+
+
+SUPP = {"industria-quimica": _supp_quimica, "grandes-almacenes": _supp_ga, "dependencia": _supp_dep}
 
 
 def sources_html(c, L, updated):
@@ -544,7 +611,8 @@ def convenio_page(c, updated, hub_items):
     hasta = c["vigencia"]["hasta"]
     after = ""
     if hasta["v"] <= f"{int(updated[:4])}-12-31":
-        after = (f'<p>El convenio vence el {dlong(hasta["v"])}. Si nadie lo denuncia se prorroga año a año, y si se denuncia sigue '
+        vv = "venció" if hasta["v"] < updated else "vence"
+        after = (f'<p>El convenio {vv} el {dlong(hasta["v"])}. Si nadie lo denuncia se prorroga año a año, y si se denuncia sigue '
                  f'aplicándose hasta que se firme otro ({L.cite(hasta["src"])}).</p>')
     sections = [B.section("basico", "Lo básico", basics(c, L) + after),
                 B.section("calculadora", "¿Cuánto me corresponde?", calculator(c, L))]
@@ -579,13 +647,16 @@ def hub_page(conv, updated):
         lo, hi = min(r["annual"] for r in rows if not r.get("adp")), max(r["annual"] for r in rows if not r.get("adp"))
         L = Links(c)
         s = c["years"][ys[0]]["src"]
+        h = c["vigencia"]["hasta"]["v"]
+        yl = f"2026 (tablas de {ys[0]})" if ys[0] < updated[:4] else ys[0]
+        vig = f"vigente hasta el {dlong(h)}" if h >= updated else f"vencido el {dlong(h)}, sigue aplicándose en prórroga"
         items.append(f'<li><a href="{B.BASE}{HUB}{c["slug"]}/"><b>{E(T["h1"].format(years=years_txt(c)))}</b></a><br>'
-                     f'Salario anual de convenio en {ys[0]}: de {L.num(lo, s, cents=False)} a {L.num(hi, s, cents=False)} · '
+                     f'Salario anual de convenio en {yl}: de {L.num(lo, s, cents=False)} a {L.num(hi, s, cents=False)} · '
                      f'{c["jornada"]["v"]:,} horas al año · {c["vacaciones"]["v"]} días {c["vac_unit"]} de vacaciones · '.replace(",", ".")
-                     + f'vigente hasta el {dlong(c["vigencia"]["hasta"]["v"])}</li>')
+                     + f'{vig}</li>')
     title = "Tablas salariales de convenios colectivos 2026 (BOE)"
     desc = ("Tablas salariales 2026 de convenios estatales: " + ", ".join(HUB_NAMES[c["slug"]] for c in conv)
-            + ". Cada cifra enlazada al BOE y calculadora.")
+            + ". Cada cifra con enlace al BOE.")
     lead = ("<p class=\"lead\">Tablas salariales de convenios colectivos estatales, sacadas del BOE y comprobadas cifra a cifra. Cada "
             "importe enlaza a la página del BOE de donde sale, y cada convenio tiene una calculadora del sueldo según tu categoría "
             "y tu jornada.</p>")

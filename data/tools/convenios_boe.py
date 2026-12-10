@@ -800,6 +800,7 @@ def dependencia():
         "antiguedad": rule(d, v, "Artículo 42.", r"por (cada tres años) de servicio", lambda m: 3, "cada tres años"),
         "nocturno": rule(d, v, "Artículo 42.", r"entre las (22 horas y las 7 horas)", lambda m: True, "22 horas y las 7 horas"),
         "smi": rule(d, v, "Artículo 42.", r"(percibirán, al menos, el SMI vigente)", lambda m: True, "SMI vigente"),
+        "km": rule(d, v, "Artículo 42.", r"Abonando a (0,18) euros por km", lambda m: num(m.group(1)), "0,18 euros"),
         "festivos_especiales": rule(d, v, "Artículo 45.", r"(Navidad y Año Nuevo)", lambda m: True, "Navidad y Año Nuevo"),
         "increases": {"steps": steps, "nine": nine},
         "y2026": {"ipc": ipc, "garantia": garantia, "desde27": desde27, "ipc_sum": round(sum(x["v"] for x in ipc), 1)},
@@ -840,7 +841,7 @@ def discapacidad():
             factor_check(f"discapacidad {y} {label} N1", c["base"], c["n1"], p1["v"], tol=0.006)
             factor_check(f"discapacidad {y} {label} N2", c["base"], c["n2"], p2["v"], tol=0.006)
             if abs(round(c["base"] + c["n1"], 2) - c["sbn1"]) > 0.011 or abs(round(c["sbn1"] + c["n2"], 2) - c["ref"]) > 0.011:
-                err(f"discapacidad {y} {label}: base + N1 + N2 do not add up")
+                err(f"discapacidad {y} {label}: SB+N1 {c['sbn1']} / SB+N1+N2 {c['ref']} are not the sum of {c['base']} + {c['n1']} + {c['n2']}")
             key = slug(label)
             rows.append({"key": key, "label": label, "group": group, "cells": c, "page": page, "annual": round(c["ref"] * 14, 2),
                          "opts": [{"key": f"{key}-{t}", "label": f"{label}: {name}", "a": round(c[k] * 14, 2), "m": c[k], "x": c[k], "n": 2}
@@ -878,7 +879,11 @@ def discapacidad():
     return data
 
 
-BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes]
+# discapacidad() is not enabled: in the BOE tables of BOE-A-2025-7169 (XML and PDF agree) three «SB+N1» or
+# «SB+N1+N2» cells are not the sum of their parts: 2026 Técnico Superior nivel 1 (1.651,52, the parts give 1.651,72),
+# 2026 Operario (1.181,96, the parts give 1.181,46) and 2027 Operario (1.125,01, the parts give 1.125,03). Enable it
+# when a correction is published.
+BUILDERS = [tic, seguridad, contact_center, quimica, grandes_almacenes, dependencia]
 
 
 def main():

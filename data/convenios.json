@@ -5984,6 +5984,1421 @@
     }
    },
    "notes": []
+  },
+  {
+   "slug": "dependencia",
+   "name": "Atención a la dependencia",
+   "code": "99010825011997",
+   "title": "VIII Convenio colectivo marco estatal de servicios de atención a las personas dependientes y desarrollo de la promoción de la autonomía personal",
+   "docs": [
+    {
+     "id": "BOE-A-2023-13742",
+     "role": "convenio y tablas",
+     "title": "Resolución de 30 de mayo de 2023, de la Dirección General de Trabajo, por la que se registra y publica el VIII Convenio marco estatal de servicios de atención a las personas dependientes y desarrollo de la promoción de la autonomía personal.",
+     "pub": "2023-06-09",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2023-13742",
+     "pdf": "https://www.boe.es/boe/dias/2023/06/09/pdfs/BOE-A-2023-13742.pdf"
+    },
+    {
+     "id": "BOE-A-2024-3008",
+     "role": "IPC de diciembre de 2023, citado en un acta de la industria química",
+     "title": "Resolución de 5 de febrero de 2024, de la Dirección General de Trabajo, por la que se registra y publica la revisión salarial de los años 2021, 2022 y 2023 del XX Convenio colectivo general de la industria química.",
+     "pub": "2024-02-16",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-3008",
+     "pdf": "https://www.boe.es/boe/dias/2024/02/16/pdfs/BOE-A-2024-3008.pdf"
+    },
+    {
+     "id": "BOE-A-2025-6079",
+     "role": "IPC de diciembre de 2024, citado en un acta de la industria química",
+     "title": "Resolución de 13 de marzo de 2025, de la Dirección General de Trabajo, por la que se registra y publica la revisión salarial del año 2024 y el incremento salarial del año 2025 del Convenio colectivo general del sector de la Industria Química.",
+     "pub": "2025-03-26",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-6079",
+     "pdf": "https://www.boe.es/boe/dias/2025/03/26/pdfs/BOE-A-2025-6079.pdf"
+    },
+    {
+     "id": "BOE-A-2026-3870",
+     "role": "IPC de diciembre de 2025, citado en un acta de la industria química",
+     "title": "Resolución de 6 de febrero de 2026, de la Dirección General de Trabajo, por la que se registra y publica el Acuerdo de revisión salarial del XXI Convenio colectivo general de la industria química.",
+     "pub": "2026-02-19",
+     "html": "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3870",
+     "pdf": "https://www.boe.es/boe/dias/2026/02/19/pdfs/BOE-A-2026-3870.pdf"
+    }
+   ],
+   "vigencia": {
+    "desde": {
+     "v": "2019-01-01",
+     "quote": "El presente convenio colectivo entrará en vigor el 1 de enero de 2019 y tendrá vigencia hasta el 31 de diciembre de 2025, salvo en aquellas materias donde se establezca algo diferente.",
+     "src": {
+      "doc": "BOE-A-2023-13742",
+      "where": "Artículo 4",
+      "frag": "El presente convenio colectivo entrará",
+      "page": 2
+     }
+    },
+    "hasta": {
+     "v": "2025-12-31",
+     "quote": "El presente convenio colectivo entrará en vigor el 1 de enero de 2019 y tendrá vigencia hasta el 31 de diciembre de 2025, salvo en aquellas materias donde se establezca algo diferente.",
+     "src": {
+      "doc": "BOE-A-2023-13742",
+      "where": "Artículo 4",
+      "frag": "El presente convenio colectivo entrará",
+      "page": 2
+     }
+    }
+   },
+   "jornada": {
+    "v": 1784,
+    "quote": "Resto de ámbitos: 1.784 horas.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 39",
+     "frag": "Resto de ámbitos: 1.784 horas.",
+     "page": 40
+    }
+   },
+   "jornada_sad": {
+    "v": 1747,
+    "quote": "Ayuda a Domicilio: 1.747 horas.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 39",
+     "frag": "Ayuda a Domicilio: 1.747 horas.",
+     "page": 40
+    }
+   },
+   "vacaciones": {
+    "v": 30,
+    "quote": "El período de vacaciones anuales será retribuido y su duración será de treinta días naturales.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 41",
+     "frag": "El período de vacaciones anuales",
+     "page": 43
+    }
+   },
+   "vac_unit": "naturales",
+   "pagas": {
+    "v": 14,
+    "quote": "G) Gratificaciones extraordinarias: Se abonarán dos pagas extraordinarias, con devengo semestral, equivalentes a una mensualidad de salario base, más antigüedad, la primera con devengo del 1 de diciembre al 31 de mayo y abono el día 15 de junio y la segunda con devengo de 1 de junio al 30 de noviembre y abono el día 15 de diciembre.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 42",
+     "frag": "G) Gratificaciones extraordinarias: Se abonarán",
+     "page": 45
+    }
+   },
+   "antiguedad": {
+    "v": 3,
+    "quote": "B) Plus de antigüedad: Se establece el mismo en la cuantía reflejada en el anexo I por cada tres años de servicio prestados en la empresa.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 42",
+     "frag": "B) Plus de antigüedad: Se",
+     "page": 44
+    }
+   },
+   "nocturno": {
+    "v": true,
+    "quote": "C) Plus de nocturnidad: Las horas trabajadas entre las 22 horas y las 7 horas tendrán una retribución específica, según anexo I.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 42",
+     "frag": "C) Plus de nocturnidad: Las",
+     "page": 45
+    }
+   },
+   "smi": {
+    "v": true,
+    "quote": "I) Todas las personas trabajadoras afectadas por el presente convenio percibirán, al menos, el SMI vigente en cada momento, calculado en cómputo anual, y proporcional al período y jornada efectivamente trabajada.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 42",
+     "frag": "I) Todas las personas trabajadoras",
+     "page": 45
+    }
+   },
+   "km": {
+    "v": 0.18,
+    "quote": "– Abonando a 0,18 euros por km si el personal se desplaza con su propio vehículo.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 42",
+     "frag": "– Abonando a 0,18 euros",
+     "page": 45
+    }
+   },
+   "festivos_especiales": {
+    "v": true,
+    "quote": "Por su especial significado, el personal que preste sus servicios durante los días de Navidad y Año Nuevo, desde el inicio del turno de noche del 24 al 25 de diciembre hasta la finalización del turno de tarde del día 25, y desde el inicio del turno de la noche del 31 de diciembre al 1 de enero y hasta la finalización del turno de tarde del día 1 de enero.",
+    "src": {
+     "doc": "BOE-A-2023-13742",
+     "where": "Artículo 45",
+     "frag": "Por su especial significado, el",
+     "page": 46
+    }
+   },
+   "increases": {
+    "steps": {
+     "2023": 1.04,
+     "2024": 1.025,
+     "2025": 1.025
+    },
+    "nine": {
+     "v": 9,
+     "quote": "Si la suma de los IPC reales publicados por el INE correspondiente a los años 2023, 2024 y 2025, supera la suma de los incrementos salariales pactados en este convenio para los citados años (9%), se procederá a la actualización salarial automática, teniendo en cuenta un tope máximo de hasta un 3 % adicional (12%).",
+     "src": {
+      "doc": "BOE-A-2023-13742",
+      "where": "Disposición final",
+      "frag": "Si la suma de los",
+      "page": 64
+     }
+    }
+   },
+   "y2026": {
+    "ipc": [
+     {
+      "v": 3.1,
+      "quote": "Habiéndose constatado que la suma de los Índices de Precios al Consumo (IPC general) establecidos por el Instituto Nacional de Estadística (INE) a diciembre de cada uno de los años 2021, 2022 y 2023 es del 15,3 % (6,5 % de diciembre de 2021 + 5,7 % de diciembre de 2022 + 3,1 de diciembre de 2023) y que la suma de los incrementos pactados en el artículo 33.II del XX CGIQ para cada uno de los referidos años es del 5 % (1 % de 2021 + 2 % de 2022 + 2 % de 2023), resulta que se ha producido una diferencia del 10,3 % entre ambos sumatorios y debe, por tanto, aplicarse la revisión salarial prevista en el artículo 38 del CGIQ.",
+      "src": {
+       "doc": "BOE-A-2024-3008",
+       "where": "IPC de diciembre de 2023",
+       "frag": "Habiéndose constatado que la suma",
+       "page": 2
+      },
+      "year": 2023
+     },
+     {
+      "v": 2.8,
+      "quote": "Habiéndose constatado que el Índice de Precios al Consumo acumulado (IPC general) establecido por el Instituto Nacional de Estadística (INE) a fecha 31 de diciembre de 2024 es del 2,8 %, es decir, un 0,2 % por debajo del incremento del 3 % pactado en el XXI Convenio General de la Industria Química, la Comisión Negociadora entiende que no procede efectuar revisión salarial en el referido año.",
+      "src": {
+       "doc": "BOE-A-2025-6079",
+       "where": "IPC de diciembre de 2024",
+       "frag": "Habiéndose constatado que el Índice",
+       "page": 1
+      },
+      "year": 2024
+     },
+     {
+      "v": 2.9,
+      "quote": "Habiéndose constatado que el Índice de Precios al Consumo acumulado (IPC general) establecido por el Instituto Nacional de Estadística (INE) a fecha 31 de diciembre de 2025 es del 2,9 %, es decir, un 0,1 % por debajo del incremento del 3 % pactado en el XXI Convenio General de la Industria Química, la Comisión Negociadora entiende que no procede efectuar revisión salarial en el referido año.",
+      "src": {
+       "doc": "BOE-A-2026-3870",
+       "where": "IPC de diciembre de 2025",
+       "frag": "Habiéndose constatado que el Índice",
+       "page": 1
+      },
+      "year": 2025
+     }
+    ],
+    "garantia": {
+     "v": true,
+     "quote": "El incremento porcentual derivado de la presente cláusula de garantía salarial, caso de producirse, tendrá efectos jurídicos y económicos exclusivamente desde el primero de enero de 2026 y se aplicará sobre todos los conceptos retributivos regulados en el convenio y a sus valores aplicados en 2025 según el Anexo I del mismo, constituyendo el resultado de esa actualización las remuneraciones de partida del año 2026.",
+     "src": {
+      "doc": "BOE-A-2023-13742",
+      "where": "Disposición final",
+      "frag": "El incremento porcentual derivado de",
+      "page": 65
+     }
+    },
+    "desde27": {
+     "v": 2027,
+     "quote": "La cláusula de incremento anual de los conceptos retributivos prevista en el segundo párrafo del artículo 8.1 únicamente operará a partir del ejercicio 2027 (en función de los resultados de IPC real y PIB del ejercicio 2026), así como para los sucesivos ejercicios.",
+     "src": {
+      "doc": "BOE-A-2023-13742",
+      "where": "Disposición final",
+      "frag": "La cláusula de incremento anual",
+      "page": 64
+     }
+    },
+    "ipc_sum": 8.8
+   },
+   "years": {
+    "2025": {
+     "src": {
+      "doc": "BOE-A-2023-13742",
+      "where": "Artículo 43 y anexo I (tabla 2025)",
+      "frag": "Se anexan al presente convenio",
+      "page": 72
+     },
+     "rows": [
+      {
+       "key": "res-administrador",
+       "label": "Administrador",
+       "group": "Residencias personas mayores",
+       "annual": 29450.68,
+       "cells": {
+        "base": 2103.62,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 4.11,
+        "disp": 24.19,
+        "hext": 29.02,
+        "fesp": 69.69
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-administrador",
+         "label": "Administrador",
+         "a": 29450.68,
+         "m": 2103.62,
+         "x": 2103.62,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-gerente",
+       "label": "Gerente",
+       "group": "Residencias personas mayores",
+       "annual": 29450.68,
+       "cells": {
+        "base": 2103.62,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 4.11,
+        "disp": 24.19,
+        "hext": 29.02,
+        "fesp": 69.69
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-gerente",
+         "label": "Gerente",
+         "a": 29450.68,
+         "m": 2103.62,
+         "x": 2103.62,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-director",
+       "label": "Director",
+       "group": "Residencias personas mayores",
+       "annual": 29450.68,
+       "cells": {
+        "base": 2103.62,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 4.11,
+        "disp": 24.19,
+        "hext": 29.02,
+        "fesp": 69.69
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-director",
+         "label": "Director",
+         "a": 29450.68,
+         "m": 2103.62,
+         "x": 2103.62,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-medico",
+       "label": "Médico",
+       "group": "Residencias personas mayores",
+       "annual": 25087.44,
+       "cells": {
+        "base": 1791.96,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.5,
+        "disp": 24.19,
+        "hext": 24.72,
+        "fesp": 59.38
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-medico",
+         "label": "Médico",
+         "a": 25087.44,
+         "m": 1791.96,
+         "x": 1791.96,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-titulado-superior",
+       "label": "Titulado Superior",
+       "group": "Residencias personas mayores",
+       "annual": 25087.44,
+       "cells": {
+        "base": 1791.96,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.5,
+        "disp": 24.19,
+        "hext": 24.72,
+        "fesp": 59.38
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-titulado-superior",
+         "label": "Titulado Superior",
+         "a": 25087.44,
+         "m": 1791.96,
+         "x": 1791.96,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-supervisor",
+       "label": "Supervisor",
+       "group": "Residencias personas mayores",
+       "annual": 21951.44,
+       "cells": {
+        "base": 1567.96,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.06,
+        "disp": 24.19,
+        "hext": 21.63,
+        "fesp": 51.96
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-supervisor",
+         "label": "Supervisor",
+         "a": 21951.44,
+         "m": 1567.96,
+         "x": 1567.96,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-ats-due",
+       "label": "ATS/DUE",
+       "group": "Residencias personas mayores",
+       "annual": 21951.44,
+       "cells": {
+        "base": 1567.96,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.06,
+        "disp": 24.19,
+        "hext": 21.63,
+        "fesp": 51.96
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-ats-due",
+         "label": "ATS/DUE",
+         "a": 21951.44,
+         "m": 1567.96,
+         "x": 1567.96,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-trabajador-social",
+       "label": "Trabajador Social",
+       "group": "Residencias personas mayores",
+       "annual": 20383.72,
+       "cells": {
+        "base": 1455.98,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.85,
+        "disp": 24.19,
+        "hext": 20.09,
+        "fesp": 48.25
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-trabajador-social",
+         "label": "Trabajador Social",
+         "a": 20383.72,
+         "m": 1455.98,
+         "x": 1455.98,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-fisioterapeuta",
+       "label": "Fisioterapeuta",
+       "group": "Residencias personas mayores",
+       "annual": 20383.72,
+       "cells": {
+        "base": 1455.98,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.85,
+        "disp": 24.19,
+        "hext": 20.09,
+        "fesp": 48.25
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-fisioterapeuta",
+         "label": "Fisioterapeuta",
+         "a": 20383.72,
+         "m": 1455.98,
+         "x": 1455.98,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-terapeuta-ocupacional",
+       "label": "Terapeuta Ocupacional",
+       "group": "Residencias personas mayores",
+       "annual": 20383.72,
+       "cells": {
+        "base": 1455.98,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.85,
+        "disp": 24.19,
+        "hext": 20.09,
+        "fesp": 48.25
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-terapeuta-ocupacional",
+         "label": "Terapeuta Ocupacional",
+         "a": 20383.72,
+         "m": 1455.98,
+         "x": 1455.98,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-titulado-medio",
+       "label": "Titulado Medio",
+       "group": "Residencias personas mayores",
+       "annual": 19950.42,
+       "cells": {
+        "base": 1425.03,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.79,
+        "disp": 24.19,
+        "hext": 19.66,
+        "fesp": 47.21
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-titulado-medio",
+         "label": "Titulado Medio",
+         "a": 19950.42,
+         "m": 1425.03,
+         "x": 1425.03,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-gobernante",
+       "label": "Gobernante",
+       "group": "Residencias personas mayores",
+       "annual": 16855.3,
+       "cells": {
+        "base": 1203.95,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.35,
+        "disp": 24.19,
+        "hext": 16.61,
+        "fesp": 39.9
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-gobernante",
+         "label": "Gobernante",
+         "a": 16855.3,
+         "m": 1203.95,
+         "x": 1203.95,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-tasoc",
+       "label": "TASOC",
+       "group": "Residencias personas mayores",
+       "annual": 16510.48,
+       "cells": {
+        "base": 1179.32,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.29,
+        "disp": 24.19,
+        "hext": 16.27,
+        "fesp": 39.08
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-tasoc",
+         "label": "TASOC",
+         "a": 16510.48,
+         "m": 1179.32,
+         "x": 1179.32,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-oficial-mantenimiento",
+       "label": "Oficial Mantenimiento",
+       "group": "Residencias personas mayores",
+       "annual": 16510.48,
+       "cells": {
+        "base": 1179.32,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.29,
+        "disp": 24.19,
+        "hext": 16.27,
+        "fesp": 39.08
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-oficial-mantenimiento",
+         "label": "Oficial Mantenimiento",
+         "a": 16510.48,
+         "m": 1179.32,
+         "x": 1179.32,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-oficial-administrativo",
+       "label": "Oficial Administrativo",
+       "group": "Residencias personas mayores",
+       "annual": 16510.48,
+       "cells": {
+        "base": 1179.32,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.29,
+        "disp": 24.19,
+        "hext": 16.27,
+        "fesp": 39.08
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-oficial-administrativo",
+         "label": "Oficial Administrativo",
+         "a": 16510.48,
+         "m": 1179.32,
+         "x": 1179.32,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-conductor",
+       "label": "Conductor",
+       "group": "Residencias personas mayores",
+       "annual": 16245.18,
+       "cells": {
+        "base": 1160.37,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.26,
+        "disp": 24.19,
+        "hext": 16.0,
+        "fesp": 38.45
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-conductor",
+         "label": "Conductor",
+         "a": 16245.18,
+         "m": 1160.37,
+         "x": 1160.37,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-gerocultor",
+       "label": "Gerocultor",
+       "group": "Residencias personas mayores",
+       "annual": 16245.18,
+       "cells": {
+        "base": 1160.37,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.26,
+        "disp": 24.19,
+        "hext": 16.0,
+        "fesp": 38.45
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-gerocultor",
+         "label": "Gerocultor",
+         "a": 16245.18,
+         "m": 1160.37,
+         "x": 1160.37,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-cocinero",
+       "label": "Cocinero",
+       "group": "Residencias personas mayores",
+       "annual": 16245.18,
+       "cells": {
+        "base": 1160.37,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.26,
+        "disp": 24.19,
+        "hext": 16.0,
+        "fesp": 38.45
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-cocinero",
+         "label": "Cocinero",
+         "a": 16245.18,
+         "m": 1160.37,
+         "x": 1160.37,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-jardinero",
+       "label": "Jardinero",
+       "group": "Residencias personas mayores",
+       "annual": 15960.42,
+       "cells": {
+        "base": 1140.03,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.23,
+        "disp": 24.19,
+        "hext": 15.73,
+        "fesp": 37.77
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-jardinero",
+         "label": "Jardinero",
+         "a": 15960.42,
+         "m": 1140.03,
+         "x": 1140.03,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-auxiliar-mantenimiento",
+       "label": "Auxiliar Mantenimiento",
+       "group": "Residencias personas mayores",
+       "annual": 15960.42,
+       "cells": {
+        "base": 1140.03,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.23,
+        "disp": 24.19,
+        "hext": 15.73,
+        "fesp": 37.77
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-auxiliar-mantenimiento",
+         "label": "Auxiliar Mantenimiento",
+         "a": 15960.42,
+         "m": 1140.03,
+         "x": 1140.03,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-auxiliar-administrativo",
+       "label": "Auxiliar Administrativo",
+       "group": "Residencias personas mayores",
+       "annual": 15960.42,
+       "cells": {
+        "base": 1140.03,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.23,
+        "disp": 24.19,
+        "hext": 15.73,
+        "fesp": 37.77
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-auxiliar-administrativo",
+         "label": "Auxiliar Administrativo",
+         "a": 15960.42,
+         "m": 1140.03,
+         "x": 1140.03,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-portero-recepcionista",
+       "label": "Portero-Recepcionista",
+       "group": "Residencias personas mayores",
+       "annual": 15960.42,
+       "cells": {
+        "base": 1140.03,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.23,
+        "disp": 24.19,
+        "hext": 15.73,
+        "fesp": 37.77
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-portero-recepcionista",
+         "label": "Portero-Recepcionista",
+         "a": 15960.42,
+         "m": 1140.03,
+         "x": 1140.03,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-limpiador-planchador",
+       "label": "Limpiador/Planchador",
+       "group": "Residencias personas mayores",
+       "annual": 14725.34,
+       "cells": {
+        "base": 1051.81,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.05,
+        "disp": 24.19,
+        "hext": 14.51,
+        "fesp": 34.85
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-limpiador-planchador",
+         "label": "Limpiador/Planchador",
+         "a": 14725.34,
+         "m": 1051.81,
+         "x": 1051.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-pinche-cocina",
+       "label": "Pinche Cocina",
+       "group": "Residencias personas mayores",
+       "annual": 14725.34,
+       "cells": {
+        "base": 1051.81,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.05,
+        "disp": 24.19,
+        "hext": 14.51,
+        "fesp": 34.85
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-pinche-cocina",
+         "label": "Pinche Cocina",
+         "a": 14725.34,
+         "m": 1051.81,
+         "x": 1051.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-ayudante-oficios-varios",
+       "label": "Ayudante Oficios varios",
+       "group": "Residencias personas mayores",
+       "annual": 14725.34,
+       "cells": {
+        "base": 1051.81,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.05,
+        "disp": 24.19,
+        "hext": 14.51,
+        "fesp": 34.85
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-ayudante-oficios-varios",
+         "label": "Ayudante Oficios varios",
+         "a": 14725.34,
+         "m": 1051.81,
+         "x": 1051.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "res-personal-no-cualificado",
+       "label": "Personal no cualificado",
+       "group": "Residencias personas mayores",
+       "annual": 14725.34,
+       "cells": {
+        "base": 1051.81,
+        "antig": 21.81,
+        "fest": 21.77,
+        "noct": 2.05,
+        "disp": 24.19,
+        "hext": 14.51,
+        "fesp": 34.85
+       },
+       "page": 72,
+       "opts": [
+        {
+         "key": "res-personal-no-cualificado",
+         "label": "Personal no cualificado",
+         "a": 14725.34,
+         "m": 1051.81,
+         "x": 1051.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-responsable-coordinacion",
+       "label": "Responsable Coordinación",
+       "group": "Ayuda a domicilio",
+       "annual": 32877.74,
+       "cells": {
+        "base": 2348.41,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 4.68,
+        "disp": 24.19,
+        "hext": 32.4,
+        "fesp": 77.81
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-responsable-coordinacion",
+         "label": "Responsable Coordinación",
+         "a": 32877.74,
+         "m": 2348.41,
+         "x": 2348.41,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-jefe-administrativo",
+       "label": "Jefe Administrativo",
+       "group": "Ayuda a domicilio",
+       "annual": 24523.94,
+       "cells": {
+        "base": 1751.71,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.49,
+        "disp": 24.19,
+        "hext": 24.17,
+        "fesp": 58.04
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-jefe-administrativo",
+         "label": "Jefe Administrativo",
+         "a": 24523.94,
+         "m": 1751.71,
+         "x": 1751.71,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-coordinador",
+       "label": "Coordinador",
+       "group": "Ayuda a domicilio",
+       "annual": 23240.84,
+       "cells": {
+        "base": 1660.06,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.3,
+        "disp": 24.19,
+        "hext": 22.89,
+        "fesp": 55.01
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-coordinador",
+         "label": "Coordinador",
+         "a": 23240.84,
+         "m": 1660.06,
+         "x": 1660.06,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-oficial-administrativo",
+       "label": "Oficial Administrativo",
+       "group": "Ayuda a domicilio",
+       "annual": 21197.26,
+       "cells": {
+        "base": 1514.09,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.03,
+        "disp": 24.19,
+        "hext": 20.88,
+        "fesp": 50.15
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-oficial-administrativo",
+         "label": "Oficial Administrativo",
+         "a": 21197.26,
+         "m": 1514.09,
+         "x": 1514.09,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-ayudante-coordinacion",
+       "label": "Ayudante Coordinación",
+       "group": "Ayuda a domicilio",
+       "annual": 18592.84,
+       "cells": {
+        "base": 1328.06,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.64,
+        "disp": 24.19,
+        "hext": 18.33,
+        "fesp": 44.01
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-ayudante-coordinacion",
+         "label": "Ayudante Coordinación",
+         "a": 18592.84,
+         "m": 1328.06,
+         "x": 1328.06,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-auxiliar-administrativo",
+       "label": "Auxiliar Administrativo",
+       "group": "Ayuda a domicilio",
+       "annual": 16041.34,
+       "cells": {
+        "base": 1145.81,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.28,
+        "disp": 24.19,
+        "hext": 15.81,
+        "fesp": 37.97
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-auxiliar-administrativo",
+         "label": "Auxiliar Administrativo",
+         "a": 16041.34,
+         "m": 1145.81,
+         "x": 1145.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "ayu-auxiliar-ayuda-domicilio",
+       "label": "Auxiliar Ayuda Domicilio",
+       "group": "Ayuda a domicilio",
+       "annual": 16041.34,
+       "cells": {
+        "base": 1145.81,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.28,
+        "disp": 24.19,
+        "hext": 15.81,
+        "fesp": 37.97
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "ayu-auxiliar-ayuda-domicilio",
+         "label": "Auxiliar Ayuda Domicilio",
+         "a": 16041.34,
+         "m": 1145.81,
+         "x": 1145.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-director-gerente",
+       "label": "Director Gerente",
+       "group": "Teleasistencia",
+       "annual": 25069.94,
+       "cells": {
+        "base": 1790.71,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.5,
+        "disp": 24.19,
+        "hext": 24.7,
+        "fesp": 59.32
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-director-gerente",
+         "label": "Director Gerente",
+         "a": 25069.94,
+         "m": 1790.71,
+         "x": 1790.71,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-director-centro",
+       "label": "Director Centro",
+       "group": "Teleasistencia",
+       "annual": 24304.98,
+       "cells": {
+        "base": 1736.07,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.39,
+        "disp": 24.19,
+        "hext": 23.95,
+        "fesp": 57.52
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-director-centro",
+         "label": "Director Centro",
+         "a": 24304.98,
+         "m": 1736.07,
+         "x": 1736.07,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-director-territorial",
+       "label": "Director Territorial",
+       "group": "Teleasistencia",
+       "annual": 23922.92,
+       "cells": {
+        "base": 1708.78,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.33,
+        "disp": 24.19,
+        "hext": 23.58,
+        "fesp": 56.62
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-director-territorial",
+         "label": "Director Territorial",
+         "a": 23922.92,
+         "m": 1708.78,
+         "x": 1708.78,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-supervisor",
+       "label": "Supervisor",
+       "group": "Teleasistencia",
+       "annual": 23540.58,
+       "cells": {
+        "base": 1681.47,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 3.28,
+        "disp": 24.19,
+        "hext": 23.19,
+        "fesp": 55.72
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-supervisor",
+         "label": "Supervisor",
+         "a": 23540.58,
+         "m": 1681.47,
+         "x": 1681.47,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-coordinador",
+       "label": "Coordinador",
+       "group": "Teleasistencia",
+       "annual": 20335.98,
+       "cells": {
+        "base": 1452.57,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.84,
+        "disp": 24.19,
+        "hext": 20.04,
+        "fesp": 48.13
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-coordinador",
+         "label": "Coordinador",
+         "a": 20335.98,
+         "m": 1452.57,
+         "x": 1452.57,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-tecnico-informatico",
+       "label": "Técnico Informático",
+       "group": "Teleasistencia",
+       "annual": 20641.74,
+       "cells": {
+        "base": 1474.41,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.89,
+        "disp": 24.19,
+        "hext": 20.34,
+        "fesp": 48.86
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-tecnico-informatico",
+         "label": "Técnico Informático",
+         "a": 20641.74,
+         "m": 1474.41,
+         "x": 1474.41,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-oficial",
+       "label": "Oficial",
+       "group": "Teleasistencia",
+       "annual": 18883.34,
+       "cells": {
+        "base": 1348.81,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.63,
+        "disp": 24.19,
+        "hext": 18.61,
+        "fesp": 44.7
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-oficial",
+         "label": "Oficial",
+         "a": 18883.34,
+         "m": 1348.81,
+         "x": 1348.81,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-teleoperador",
+       "label": "Teleoperador",
+       "group": "Teleasistencia",
+       "annual": 17450.72,
+       "cells": {
+        "base": 1246.48,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.42,
+        "disp": 24.19,
+        "hext": 17.2,
+        "fesp": 41.3
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-teleoperador",
+         "label": "Teleoperador",
+         "a": 17450.72,
+         "m": 1246.48,
+         "x": 1246.48,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-instalador",
+       "label": "Instalador",
+       "group": "Teleasistencia",
+       "annual": 16819.04,
+       "cells": {
+        "base": 1201.36,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.34,
+        "disp": 24.19,
+        "hext": 16.57,
+        "fesp": 39.82
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-instalador",
+         "label": "Instalador",
+         "a": 16819.04,
+         "m": 1201.36,
+         "x": 1201.36,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-auxiliar-administrativo",
+       "label": "Auxiliar Administrativo",
+       "group": "Teleasistencia",
+       "annual": 16036.72,
+       "cells": {
+        "base": 1145.48,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.23,
+        "disp": 24.19,
+        "hext": 15.8,
+        "fesp": 37.96
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-auxiliar-administrativo",
+         "label": "Auxiliar Administrativo",
+         "a": 16036.72,
+         "m": 1145.48,
+         "x": 1145.48,
+         "n": 2
+        }
+       ]
+      },
+      {
+       "key": "tel-telefonista-recepcionista",
+       "label": "Telefonista/Recepcionista",
+       "group": "Teleasistencia",
+       "annual": 16036.72,
+       "cells": {
+        "base": 1145.48,
+        "antig": 21.81,
+        "fest": 21.78,
+        "noct": 2.23,
+        "disp": 24.19,
+        "hext": 15.8,
+        "fesp": 37.96
+       },
+       "page": 73,
+       "opts": [
+        {
+         "key": "tel-telefonista-recepcionista",
+         "label": "Telefonista/Recepcionista",
+         "a": 16036.72,
+         "m": 1145.48,
+         "x": 1145.48,
+         "n": 2
+        }
+       ]
+      }
+     ],
+     "cols": [
+      [
+       "base",
+       "Salario base mensual"
+      ],
+      [
+       "antig",
+       "Trienio"
+      ],
+      [
+       "fest",
+       "Domingo o festivo"
+      ],
+      [
+       "noct",
+       "Hora nocturna"
+      ],
+      [
+       "disp",
+       "Turno de disponibilidad"
+      ],
+      [
+       "hext",
+       "Hora extra"
+      ],
+      [
+       "fesp",
+       "Festivo especial"
+      ]
+     ]
+    }
+   },
+   "notes": []
   }
  ]
 }
