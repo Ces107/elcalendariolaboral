@@ -582,7 +582,7 @@ def home_page():
     reg_sec = B.section("comunidades", t("pick_region"), f'<ul class="chips">{chips}</ul>{school}{ul}')
     hol_sec = B.section("festivos", E(B.fill(t("h_hol"), sp)), f'<ol class="hl">{"".join(B.hol_item(h) for h in nat)}</ol>')
     prow = "".join(B.pts_row(it) for it in B.all_breaks(nat))
-    vac = f'<p class="more-l"><a href="{B.BASE}vacaciones-2027/">Maximiza tus vacaciones 2027 →</a></p>' if ES else ""
+    vac = f'<p class="more-l"><a href="{B.BASE}vacaciones-2027/">Planificador de vacaciones 2027 →</a></p>' if ES else ""
     pts_sec = B.section("puentes", E(B.fill(t("h_pts"), sp)), f'<table class="tbl pts">{B.pts_head()}<tbody>{prow}</tbody></table>{vac}')
     notes = guia.home_notes() if ES else CAT.home_notes() if CA else ""
     cmp_sec = ""

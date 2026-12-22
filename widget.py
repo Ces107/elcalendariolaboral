@@ -112,12 +112,12 @@ def widget_page(es, write):
             f'height="{d0["h"]}" loading="lazy"></iframe></div>'
             f'<div class="wg-c"><label for="wcode">Código para tu web</label><textarea id="wcode" rows="8" readonly spellcheck="false">{code}</textarea>'
             f'<div class="tools"><button class="btn p" type="button" data-copy="wcode">Copiar código</button></div>'
-            f'<label for="wlink">Solo enlace (sin iframe)</label><textarea id="wlink" rows="2" readonly spellcheck="false">{link}</textarea>'
+            f'<label for="wlink">Solo el enlace</label><textarea id="wlink" rows="2" readonly spellcheck="false">{link}</textarea>'
             f'<div class="tools"><button class="btn" type="button" data-copy="wlink">Copiar enlace</button></div></div></div>')
     path = "widget/"
     h1 = "Calendario laboral 2027 para tu web"
     crumbs = [(B.t("spain"), ""), ("Widget para tu web", path)]
-    ctx = '<p class="ctx">Gratis · sin anuncios ni cookies · 280–600 px</p>'
+    ctx = '<p class="ctx">Gratis · sin anuncios ni cookies</p>'
     cfg = json.dumps({"by": by, "groups": groups, "snippet": SNIPPET, "link": LINK, "base": f"{B.ASSETS}widget/embed/"},
                      ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
     script = (f'<script id="wg-data" type="application/json">{cfg}</script>\n<script>{PAGE_JS}</script>')

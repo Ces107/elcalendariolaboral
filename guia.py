@@ -230,7 +230,7 @@ def region_notes(r, cities):
             return ""
         return f', también en {join(o)}' if len(o) <= 4 else f', también en otras {len(o)} comunidades'
 
-    items = [f'<b>Los {len(chosen)} que elige {E(name)}:</b> '
+    items = [f'<b>Los {len(chosen)} festivos que elige {E(name)}:</b> '
              + "; ".join(f'{E(h["name"])}, {dl(h["date"])}{shared(h)}' for h in chosen) + "."]
     items.append(easter_txt(s, name))
     ago = f'<b><a href="{B.BASE}festivos/15-de-agosto/">15 de agosto</a>:</b>'
@@ -298,7 +298,7 @@ def region_notes(r, cities):
         ("festivos/puente-de-diciembre/", "puente de diciembre")]
     more += (f'<p class="more-l">En {E(name)}: ' + " · ".join(f'<a href="{B.BASE}{p}">{n} 2027</a>' for p, n in fest)
              + f' · <a href="{B.BASE}festivos/">todos los festivos 2027</a></p>')
-    return B.section("claves", f'Lo propio de {E(name)} en 2027', notes(items) + more)
+    return B.section("claves", f'Festivos propios de {E(name)} en 2027', notes(items) + more)
 
 
 # ---------------------------------------------------------------- city
@@ -374,7 +374,7 @@ def hub_notes(cities):
         f'<b>En sábado:</b> {wd[5]} días locales; para quien trabaja de lunes a viernes no suman un día libre.',
         f'<b>El mes con más fiestas locales:</b> {B.T["_months"][m - 1]}, con {mn}.',
     ]
-    return B.section("claves", "Lo que dicen los festivos locales de 2027", notes(items)
+    return B.section("claves", "Resumen de los festivos locales de 2027", notes(items)
                      + f'<p class="m">Calculado con las {len(cities)} ciudades de la tabla. '
                        f'<a href="{B.BASE}como-se-fijan-los-festivos/">Cómo se fijan los festivos locales</a></p>')
 
@@ -574,13 +574,7 @@ def trust_pages(write, cities, loc):
              f'<a href="{B.BASE}puentes/">puentes 2027</a>.</li>'
              f'<li>De noviembre a enero, cuando salen los festivos locales, revisamos los boletines con frecuencia. Cada página '
              f'muestra la fecha de su última actualización.</li></ul>'
-             f'<h2>Historial de actualizaciones</h2><ul>'
-             f'<li><b>17 nov 2026:</b> análisis propios con los datos de los municipios (<a href="{B.BASE}analisis/">/analisis/</a>); '
-             f'corregidos los festivos de parroquia en los concejos asturianos (Llanes, Piloña, Salas…).</li>'
-             f'<li><b>10 nov 2026:</b> versión en catalán de las comunidades, ciudades y municipios de Cataluña, la Comunitat Valenciana y Baleares.</li>'
-             f'<li><b>7 nov 2026:</b> una página por cada municipio y provincia con sus festivos locales de 2027, allí donde el boletín oficial ya los publica.</li>'
-             f'<li><b>26 oct 2026:</b> calendario escolar 2026-2027 de las 19 comunidades, vacaciones de Navidad y de Semana Santa y el widget gratuito.</li>'
-             f'<li><b>13-26 oct 2026:</b> calendario laboral 2027 con los festivos nacionales y de cada comunidad (BOE del 13 de octubre), puentes y planificador de vacaciones.</li></ul>'
+             f''
              f'<h2>Errores y avisos</h2><p>Si ves una fecha mal o tu municipio ya publicó sus festivos, escribe a {mail} con el '
              f'enlace al boletín o al acuerdo del pleno. Lo comprobamos con la fuente y lo corregimos.</p>'
              f'<h2>Cómo se paga</h2><p>Con publicidad de Google AdSense, cuando está activa en el sitio. Sin anuncios la '

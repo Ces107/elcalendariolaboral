@@ -771,7 +771,7 @@ def dl_page(data, write):
                  f'<b>Por trimestres</b> (lo más común): {q[0]} · {q[1]} · {q[2]} · {q[3]}.',
                  f'<b>Con los 2 festivos locales</b> en día laborable, quedan de {lo - 2} a {hi - 2}. Los de tu municipio, en '
                  f'<a href="{B.BASE}festivos-locales/">festivos locales 2027</a>.']
-        notes = B.section("claves", "Lo que dicen las cifras", '<ul class="notes">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+        notes = B.section("claves", "Resumen", '<ul class="notes">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
     main = f'{hero}<div class="wrap body">{sec}<div class="narrow">{notes}</div>{B.ad("hub")}<div class="narrow">{fh}</div></div>'
     head = B.head_html(L("dl_title"), L("dl_desc"), PATH_DL, f"{B.SITE}{B.ASSETS}og/espana.png", ld(cld, fld),
                        langs=langs_arg(ONLY_DL))

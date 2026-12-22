@@ -700,8 +700,8 @@ def page_repeated(S):
     page = render(S, path, B.pick(60, title, f"Festivos locales más repetidos de 2027: el {dm(d1)}",
                                   "Festivos locales más repetidos de 2027"), fit_desc(desc),
                   "Los festivos locales más repetidos de 2027", "Festivos más repetidos", lead,
-                  [B.section("claves", "Lo que dicen los datos", intro), t1, t2, t3,
-                   B.section("para-ti", "Qué significa y qué no sabemos", mean), meth, related(slug)],
+                  [B.section("claves", "Resumen", intro), t1, t2, t3,
+                   B.section("para-ti", "Cómo leer estos datos", mean), meth, related(slug)],
                   [DATA["source"]["url"]] + sorted({(x["src27"] or {}).get("url") for x in S["ok"] if (x["src27"] or {}).get("url")})[:20])
     summary = f'El {dm(d1)} es el festivo local más repetido de 2027 ({num(c1)} municipios). Fechas, santos y provincias.'
     return path, page, summary, (num(c1), f"municipios con fiesta local el {dm(d1)}")
@@ -809,7 +809,7 @@ def page_weekend(S):
     meth = method_box([
         f'<b>2027:</b> {num(n_m)} municipios con fiestas locales oficiales (boletín o acuerdo publicado por el ayuntamiento), datos a {dy(S["upd27"])}. '
         f'Festivos de comunidad: <a href="{DATA["source"]["url"]}" rel="noopener">{E(DATA["source"]["id"])}</a>.',
-        f'<b>2026:</b> fiestas locales oficiales de 2026 de {num(W["m26"])} municipios (data/locales-2026.json, datos a {dy(S["upd26"])}) con los '
+        f'<b>2026:</b> fiestas locales oficiales de 2026 de {num(W["m26"])} municipios (datos a {dy(S["upd26"])}) con los '
         f'festivos de comunidad de 2026 ({E((S["d26"] or {}).get("source", {}).get("id", "BOE"))}).' if W["m26"] else "",
         '<b>"Coincide":</b> el festivo local cae en un día laborable que ya es festivo en la comunidad, o en la isla en Canarias, o en '
         'Arán en Cataluña. Cada municipio se compara con los festivos de su propia isla o zona.',
@@ -820,12 +820,12 @@ def page_weekend(S):
             f"festivo. Por provincia, fechas y comparación con 2026.")
     page = render(S, path, B.pick(60, title, "Festivos locales en fin de semana en 2027"), fit_desc(desc),
                   "Festivos locales que caen en fin de semana en 2027", "Festivos en fin de semana", lead,
-                  [B.section("claves", "Lo que dicen los datos", intro + cmp_txt), t1, t2,
-                   B.section("para-ti", "Qué significa y qué no sabemos", mean), meth, related(slug)],
+                  [B.section("claves", "Resumen", intro + cmp_txt), t1, t2,
+                   B.section("para-ti", "Cómo leer estos datos", mean), meth, related(slug)],
                   [DATA["source"]["url"], (S["d26"] or {}).get("source", {}).get("url")])
     summary = (f'{num(n_lose)} municipios ({pct(n_lose, n_m)}) tienen un festivo local en sábado, domingo o sobre otro festivo. '
                f'Por provincia y frente a 2026.')
-    return path, page, summary, (num(n_lose), "municipios pierden un festivo local entre semana")
+    return path, page, summary, (num(n_lose), "municipios con un festivo local en fin de semana o en otro festivo")
 
 
 # ---------------------------------------------------------------- 3. working days per province
@@ -910,7 +910,7 @@ def page_workdays(S):
     t1 = B.section("provincias", "Días laborables 2027 por provincia",
                    guide('Provincias con boletín de 2027. Base: días laborables de la comunidad (y de la isla en Canarias) sin fiestas '
                          'locales. En mínimo y máximo, el municipio más poblado de los que empatan y cuántos más tienen esa cifra.')
-                   + table(["Provincia", "Municipios", "Base sin locales", "Mediana", "Mínimo", "Máximo"], rows))
+                   + table(["Provincia", "Municipios", "Días laborables antes de restar los festivos locales", "Mediana", "Mínimo", "Máximo"], rows))
     drow = [[str(v), num(c), pct(c, n)] for v, c in dist]
     t2 = B.section("distribucion", "Cuántos municipios hay en cada cifra",
                    table(["Días laborables", "Municipios", "%"], drow)
@@ -948,8 +948,8 @@ def page_workdays(S):
             f"cada comunidad y por qué cambia.")
     page = render(S, path, B.pick(60, title, f"Días laborables 2027 por provincia: de {lo} a {hi}", "Días laborables 2027 por provincia"), fit_desc(desc),
                   "Días laborables 2027 por provincia", "Días laborables por provincia", lead,
-                  [B.section("claves", "Lo que dicen los datos", intro + cap_txt), t1, t2, t3,
-                   B.section("para-ti", "Qué significa y qué no sabemos", mean), meth, related(slug)],
+                  [B.section("claves", "Resumen", intro + cap_txt), t1, t2, t3,
+                   B.section("para-ti", "Cómo leer estos datos", mean), meth, related(slug)],
                   [DATA["source"]["url"]])
     summary = f'Entre {lo} y {hi} días laborables según el municipio (mediana {fmt_med(med)}). Por provincia y por qué cambia.'
     return path, page, summary, (f"{lo}–{hi}", "días laborables según el municipio")
@@ -1058,9 +1058,9 @@ def page_publication(S):
     agg = [v for v in rows_all if v["agg26"]]
     no26 = sorted((v for v in rows_all if not v["b"]), key=lambda v: fold(v["p"]["name"]))
     meth = method_box([
-        f'<b>2027:</b> fecha del boletín oficial del que salen las fiestas de cada provincia (data/locales-2027-all.json, datos a {dy(S["upd27"])}). '
+        f'<b>2027:</b> fecha del boletín oficial del que salen las fiestas de cada provincia (datos a {dy(S["upd27"])}). '
         f'Si una provincia tiene más de un boletín, usamos el que da los días a más municipios.',
-        '<b>2026:</b> la misma fecha para las fiestas de 2026 (data/locales-2026.json). Es la primera publicación; las correcciones '
+        '<b>2026:</b> la misma fecha para las fiestas de 2026. Es la primera publicación; las correcciones '
         'posteriores no cambian la fecha.',
         (f'<b>Sin comparación:</b> en {few((pn(v) for v in agg), 4)} las fiestas de 2026 salen de un conjunto de datos abiertos, '
          f'no de un boletín con fecha, así que no calculamos la diferencia.') if agg else "",
@@ -1076,8 +1076,8 @@ def page_publication(S):
     page = render(S, path, B.pick(60, title, f"Festivos locales 2027: {num(len(pending))} provincias aún sin publicar",
                                   "Cuándo publica cada provincia sus festivos locales"), fit_desc(desc),
                   "Cuándo publica cada provincia sus festivos locales", "Fechas de publicación", lead,
-                  [B.section("claves", "Lo que dicen los datos", intro), t1, pend_txt,
-                   B.section("para-ti", "Qué significa y qué no sabemos", mean), meth, related(slug)],
+                  [B.section("claves", "Resumen", intro), t1, pend_txt,
+                   B.section("para-ti", "Cómo leer estos datos", mean), meth, related(slug)],
                   srcs[:20])
     summary = (f'{num(len(with27))} provincias ya tienen boletín de 2027 y {num(len(pending))} siguen pendientes. Fechas de 2026 y 2027 '
                f'por provincia.')
@@ -1164,12 +1164,12 @@ def page_bridges(S):
         def cell(it, tie=""):
             return f'{rng(it)} <span class="m">{it["len"]} días · pides {B.dlist(it["take"])}{tie}</span>'
         rows.append([rlink(r["slug"]), str(len(v["pts"])), cell(b1, " · empate" if nt > 1 else ""),
-                     cell(b2, " · empate" if nt > 1 else "") if b2 else "—", f'{v["cost"]} → {v["free"]}'])
+                     cell(b2, " · empate" if nt > 1 else "") if b2 else "—", f'{v["cost"]} de vacaciones, {v["free"]} libres'])
     t1 = B.section("tabla", "El mejor puente de cada comunidad",
                    guide('Ordenados por días libres por día de vacaciones; a igual rendimiento, el más largo, y si siguen empatados, el '
-                         'primero del año ("empate"). "Todos": días de vacaciones → días libres en total si haces todos los puentes '
+                         'primero del año ("empate"). "Todos los puentes": días de vacaciones que gastas y días libres que consigues si haces todos los '
                          'de la comunidad.')
-                   + table(["Comunidad", "Puentes", "El mejor", "El segundo", "Todos"], rows))
+                   + table(["Comunidad", "Puentes", "El mejor", "El segundo", "Todos los puentes"], rows))
     isl_txt = ""
     if Br["isl"]:
         items = []
@@ -1219,8 +1219,8 @@ def page_bridges(S):
             f"de {least} a {most} puentes según la comunidad.")
     page = render(S, path, B.pick(60, title, "Mejores puentes 2027 por comunidad y lo que cuestan", "Mejores puentes de 2027 por comunidad"), fit_desc(desc),
                   "Los mejores puentes de 2027 por comunidad", "Mejores puentes", lead,
-                  [B.section("claves", "Lo que dicen los datos", intro), t1, isl_txt, t2,
-                   B.section("para-ti", "Qué significa y qué no sabemos", mean), meth, related(slug)],
+                  [B.section("claves", "Resumen", intro), t1, isl_txt, t2,
+                   B.section("para-ti", "Cómo leer estos datos", mean), meth, related(slug)],
                   [DATA["source"]["url"]])
     summary = (f'El mejor puente de cada comunidad, lo que cuesta en vacaciones y qué añaden las fiestas locales. '
                f'De {least} a {most} puentes.')
@@ -1235,14 +1235,11 @@ def page_hub(S, items):
     li = "".join(f'<li><h3 class="h3"><a href="{B.BASE}{p}">{E(lbl)}</a></h3><p class="m">{E(B.dmy(PUBLISHED))} · actualizado '
                  f'{E(B.dmy(u))}</p><p>{summ}</p></li>' for p, lbl, summ in items)
     pend = [REG[s]["name"] for s in S["pending_regions"]]
-    lead = (f'<p class="lead">Lo que dicen los calendarios laborales de 2027 cuando se miran todos a la vez: '
+    lead = (f'<p class="lead">Datos de los calendarios laborales de 2027: '
             f'{num(len(S["ok"]))} municipios con fiestas locales oficiales, los festivos de las 19 comunidades y los boletines de 2026 '
             f'para comparar.</p>')
     intro = guide(
-        'Cada página de esta web responde a una pregunta concreta: qué días son festivos en un sitio. Estos análisis hacen la '
-        'pregunta contraria: qué patrón aparece cuando se juntan todos los sitios. Qué fechas se repiten, cuántos festivos locales se '
-        'pierden en fin de semana, cuántos días laborables quedan en cada provincia, cuándo publica cada boletín y qué puentes '
-        'compensan más.',
+        
         'Todas las cifras se calculan con los mismos datos que usan las páginas de cada municipio y se recalculan cuando entra un '
         'boletín nuevo. Cada análisis explica su método, qué municipios quedan fuera y por qué, y enlaza a las fuentes.'
         + (f' Mientras falten comunidades por publicar ({few(pend, 5)}), las cifras de fiestas locales describen solo la parte de '
@@ -1269,7 +1266,7 @@ def cards(S):
     d1, c1 = S["rep"]["top"][0]
     labs = S["wd"]["labs"]
     return [(path_of(PAGES[0][0]), num(c1), f"municipios con fiesta local el {dm(d1)}"),
-            (path_of(PAGES[1][0]), num(len(S["we"]["lose"])), "municipios pierden un festivo local entre semana"),
+            (path_of(PAGES[1][0]), num(len(S["we"]["lose"])), "municipios con un festivo local en fin de semana o en otro festivo"),
             (path_of(PAGES[2][0]), f"{min(labs)}–{max(labs)}", "días laborables según el municipio")]
 
 

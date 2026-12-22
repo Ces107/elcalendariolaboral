@@ -343,12 +343,12 @@
    "published": null
   },
   "site:barcelona": {
-   "title": "Ajuntament de Barcelona, Calendari de festius 2026-2027 (official city page)",
+   "title": "Ajuntament de Barcelona, Calendari de festius 2026-2027 (web oficial)",
    "url": "https://ajuntament.barcelona.cat/calendarifestius/ca",
    "published": null
   },
   "site:collado-villalba": {
-   "title": "Ayuntamiento de Collado Villalba, official page 'Calendario Festivos' (Festivos locales 2027), read 27-11-2026",
+   "title": "Ayuntamiento de Collado Villalba, página 'Calendario Festivos' (festivos locales 2027), consultada el 27-11-2026",
    "url": "https://www.colladovillalba.es/calendario-festivos-collado-villalba",
    "published": "2026-11-27"
   },
@@ -363,7 +363,7 @@
    "published": null
   },
   "site:las-rozas-de-madrid": {
-   "title": "Ayuntamiento de Las Rozas de Madrid, news 'El Pleno aprueba los festivos locales de 2027, los días 3 de mayo y 29 de septiembre' (16-10-2026)",
+   "title": "Ayuntamiento de Las Rozas de Madrid, noticia 'El Pleno aprueba los festivos locales de 2027, los días 3 de mayo y 29 de septiembre' (16-10-2026)",
    "url": "https://www.lasrozas.es/node/12678",
    "published": "2026-10-16"
   },
@@ -378,7 +378,7 @@
    "published": "2026-10-10"
   },
   "site:majadahonda": {
-   "title": "Ayuntamiento de Majadahonda, news 'Majadahonda aprueba sus festivos locales para 2027' (24-09-2026)",
+   "title": "Ayuntamiento de Majadahonda, noticia 'Majadahonda aprueba sus festivos locales para 2027' (24-09-2026)",
    "url": "https://www.majadahonda.org/noticias/-/asset_publisher/1vDv8dGUJ8Ho/content/majadahonda-aprueba-sus-festivos-locales-para-2027-",
    "published": "2026-09-24"
   },

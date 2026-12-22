@@ -374,7 +374,7 @@ def prov_page(p, cat, write):
                      + ". Sus páginas cambian cuando salga el boletín.")
     if st["srcs"]:
         items.append("<b>Fuente:</b> " + "; ".join(f'<a href="{E(st["urls"].get(s, ""))}" rel="noopener" title="{E(s)}">'
-                                                  f'{E(short_src(s, s[:60]))}</a>' for s in st["srcs"][:4]) + ".")
+                                                  f'{E(short_src(s, s.split(",")[0][:60]))}</a>' for s in st["srcs"][:4]) + ".")
     if n_ok:
         lead = (f'<b>{n_ok} de {n} municipios</b> de {E(place)} tienen publicados sus festivos locales de 2027'
                 + (f'; {pend} siguen pendientes.' if pend else ".") + f' A ellos se suman los {len(base)} de {E(r["name"])}.')
@@ -397,7 +397,7 @@ def prov_page(p, cat, write):
             f'<a href="{P.DATA["source"]["url"]}" rel="noopener">{P.DATA["source"]["id"]}</a></p>')
     hero = (f'<div class="hero wrap">{B.crumbs_html(crumbs)}{B.lang_chip(p["path"], B.es_ca(p["path"]))}'
             + B.hero_grid(f'<h1>{E(h1)}</h1><p class="lead">{lead}</p>', stats + B.search_box("q-prov"), meta) + '</div>')
-    body = (B.section("claves", "Lo que dicen las fechas", guia.notes(items))
+    body = (B.section("claves", "Resumen", guia.notes(items))
             + B.ad("hub", adsense=False)  # our promos only: ads=False below (seo/ads.md)
             + B.section("comunidad", f'Los {len(base)} festivos de {E(r["name"])}', f'<ul class="dchips">{chips}</ul>'
                         f'<p class="more-l"><a href="{B.BASE}{r["slug"]}/">Calendario laboral 2027 de {E(r["name"])}</a></p>')

@@ -553,7 +553,7 @@ def hub_text(cities):
     ]
     lead = guia.lead(f'{m_ok} municipis ja tenen els <b>2 festius locals del 2027</b> publicats oficialment; {m_all - m_ok} '
                      f'continuen pendents i no els posem data fins que surti al butlletí o a l\'acord del ple.')
-    sec = B.section("claves", "El que diuen els festius locals del 2027", notes(items)
+    sec = B.section("claves", "Resum dels festius locals del 2027", notes(items)
                     + f'<p class="m">Calculat amb les {len(cities)} ciutats de la taula.</p>')
     provs = [p for p in cat["provs"] if p["path"] and p["munis"] and p["region"] in B.CA_REGIONS]
     li = "".join(f'<li><a href="{B.BASE}{p["path"]}">{E(prov_label(p))}</a> <span class="m">{sum(1 for x in p["munis"] if x["ok"])}'
@@ -808,7 +808,7 @@ def prov_page(p, cat, write, REG, UPDATED):
                      + ". Les seves pàgines canvien quan surti el butlletí.")
     if st["srcs"]:
         items.append("<b>Font:</b> " + "; ".join(f'<a href="{E(st["urls"].get(s, ""))}" rel="noopener" title="{E(s)}">'
-                                                f'{E(short_src(s, s[:60]))}</a>' for s in st["srcs"][:4]) + ".")
+                                                f'{E(short_src(s, s.split(",")[0][:60]))}</a>' for s in st["srcs"][:4]) + ".")
     if n_ok:
         lead = (f'<b>{n_ok} de {n} municipis</b> {of_place(p)} tenen publicats els festius locals del 2027'
                 + (f'; {pend} continuen pendents.' if pend else ".") + f' S\'hi sumen els {len(base)} {names["region_of"]}.')
@@ -832,7 +832,7 @@ def prov_page(p, cat, write, REG, UPDATED):
     meta = (f'<p class="upd">Actualitzat: <time datetime="{upd_date}">{B.dmy(upd_date)}</time> · Comunitat: {src_link()}</p>')
     hero = (f'<div class="hero wrap">{B.crumbs_html(crumbs)}{chip(p["path"])}'
             + B.hero_grid(f'<h1>{E(h1)}</h1><p class="lead">{lead}</p>', stats + B.search_box("q-prov"), meta) + '</div>')
-    body = (B.section("claves", "El que diuen les dates", notes(items))
+    body = (B.section("claves", "Resum", notes(items))
             + B.ad("hub", adsense=False)  # our promos only, as munipages.prov_page (seo/ads.md)
             + B.section("comunidad", f'Els {len(base)} festius {names["region_of"]}', f'<ul class="dchips">{chips}</ul>'
                         f'<p class="more-l"><a href="{B.BASE}{r["slug"]}/">Calendari laboral 2027 {names["region_in"]}</a></p>')

@@ -479,7 +479,7 @@ def break_notes(kind):
         f'<b>Si trabajas de lunes a viernes:</b> de {wmin} a {wmax} días laborables sin cole (sin contar festivos). '
         f'{wmax} en {who(n for n, w in wk if w == wmax)}; {wmin} en {who(n for n, w in wk if w == wmin)}.',
     ]
-    return B.section("claves", "Lo que dicen las fechas", '<ul class="notes">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+    return B.section("claves", "Resumen", '<ul class="notes">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
 
 
 def hub_notes():
@@ -492,7 +492,7 @@ def hub_notes():
              f'las últimas, el {B.dlong(s1)} ({who(n for n, c in xs if c.start == s1)}).',
              f'<b>Terminan más tarde:</b> {who(n for n, c in xs if c.end == e1)}, el {B.dlong_y(e1)}; '
              f'antes que nadie, el {B.dlong(e0)} ({who(n for n, c in xs if c.end == e0)}).']
-    return B.section("claves", "Lo que dicen las fechas", '<ul class="notes">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
+    return B.section("claves", "Resumen", '<ul class="notes">' + "".join(f"<li>{x}</li>" for x in items) + "</ul>")
 
 
 BREAK_PAGES = {

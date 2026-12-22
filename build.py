@@ -81,7 +81,7 @@ ES = {
     "col_date": "Fecha", "col_day": "Día", "col_hol": "Festivo", "col_scope": "Ámbito", "col_bridge": "Puente",
     "col_free": "Días libres", "col_vac": "Días de vacaciones", "col_city": "Ciudad", "col_src": "Fuente",
     "k_n": "Nacional", "k_r": "Autonómico", "k_i": "Insular", "k_l": "Local", "k_v": "Vacaciones", "legend": "Leyenda",
-    "municipio": "Municipio", "pending_short": "(pendiente)", "add_short": "Añadir", "rm_short": "Quitar",
+    "municipio": "Municipio", "pending_short": "(fechas sin publicar)", "add_short": "Añadir", "rm_short": "Quitar",
     "free_n": "{n} días libres", "see_cal": "Ver en el calendario",
     "clear": "Borrar", "vac_cleared": "Vacaciones borradas",
     "vac_days": {"one": "{n} día de vacaciones", "other": "{n} días de vacaciones"},
@@ -778,7 +778,7 @@ def footer_html(data):
                f'<li><a href="{BASE}vacaciones-escolares/navidad/">Vacaciones de Navidad 2026-2027</a></li>'
                f'<li><a href="{BASE}vacaciones-escolares/semana-santa/">Vacaciones de Semana Santa 2027</a></li>'
                f'<li><a href="{BASE}vacaciones-escolares/carnaval/">Carnaval y semana blanca 2027</a></li></ul>'
-               f'<h2>Vacaciones</h2><ul><li><a href="{BASE}vacaciones-2027/">Maximiza tus vacaciones 2027</a></li></ul>' if LANG == "es" else "")
+               f'<h2>Vacaciones</h2><ul><li><a href="{BASE}vacaciones-2027/">Planificador de vacaciones 2027</a></li></ul>' if LANG == "es" else "")
             + util_footer() + '</section>'
             f'<section><h2>El Calendario Laboral</h2><ul><li><a href="{s["url"]}" rel="noopener">{t("data_source")}</a></li>'
             f'<li><a href="{ASSETS}widget/"{"" if LANG == "es" else " hreflang=es lang=es"}>{"Widget per al teu web" if LANG == "ca" else "Widget para tu web"}</a></li>'
@@ -1238,7 +1238,7 @@ def app_main(data, r, city=None, hero_extra="", more="", cities=(), pending=(), 
             f'<table class="tbl plan"><thead><tr><th scope="col">{t("col_vac")}</th><th scope="col" class="num">{t("col_free")}</th><td></td><td></td></tr></thead>'
             f'<tbody id="vlist"></tbody></table>')
     if LANG == "es":
-        plan += f'<p class="more-l"><a href="{BASE}vacaciones-2027/{slug}/{"?m=" + city["slug"] if city else ""}">Optimizar todo el año →</a></p>'
+        plan += f'<p class="more-l"><a href="{BASE}vacaciones-2027/{slug}/{"?m=" + city["slug"] if city else ""}">Planificar las vacaciones de todo el año →</a></p>'
     vac_sec = section("vacaciones", t("h_vac"), plan)
     items = "".join(hol_item(h) for h in hols) + (island_item() if is_can else "")
     addloc = "" if city else (f'<div class="tbl-f"><button type="button" class="btn" id="addloc">+ {t("add_local")}</button>'

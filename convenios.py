@@ -629,8 +629,8 @@ def _table_quimica(c, L, y):
                    f'<td class="num">{eur(round(r["cells"]["turnos"] / n, 2))}</td></tr>' for r in Y["rows"])
     f = c["factor"]["smg"]
     foot = (f'Fuente: {L.cite(s)} (SMG) y {L.cite(s2)} (turnos en proceso continuo: las 24 horas, todos los días del año). '
-            f'{monthly_note(c, L)} Cada importe de {y} es el de 2025 más el {factor_txt(f["v"])} que fija el acta ({L.cite(f["src"])}); '
-            f'el programa lo comprueba con la tabla de 2025 del BOE.')
+            f'{monthly_note(c, L)} Cada importe de {y} es el de 2025 más el {factor_txt(f["v"])} que fija el acta ({L.cite(f["src"])}). '
+            f'Está comprobado con la tabla de 2025 del BOE.')
     return head, body, foot
 
 
@@ -649,7 +649,7 @@ def _table_ga(c, L, y):
             f'El salario hora ya incluye las vacaciones y es el anual dividido entre las {fnum(c["jornada"]["v"], 0)} horas de la jornada '
             f'({L.cite(c["hora_def"]["src"])}). Nocturnidad: {fnum(nc["v"] * 100, 0)} % del salario hora por cada hora trabajada de noche '
             f'({L.cite(nc["src"])}); esa columna está calculada aquí. Cada importe de {y} es el de 2025 más el {factor_txt(f["v"])} del acta '
-            f'({L.cite(f["src"])}), y el programa lo comprueba con la tabla de 2025 del BOE.')
+            f'({L.cite(f["src"])}). Está comprobado con la tabla de 2025 del BOE.')
     return head, body, foot
 
 
@@ -708,7 +708,7 @@ def _table_banca(c, L, y):
     f = c["factor"][y]
     foot = (f'Fuente: {L.cite(s)}; nivel de acceso: {L.cite(c["nap_src"])}. Importes anuales de salario base de nivel. {monthly_note(c, L)} '
             f'El nivel de acceso es para quien entra con contrato indefinido; como mucho a los 24 meses pasa al nivel 11. Cada importe de '
-            f'{y} es el de 2025 más el {pct2(f["v"])} ({L.cite(f["src"])}), y el programa lo comprueba con la tabla de 2025 del mismo BOE.')
+            f'{y} es el de 2025 más el {pct2(f["v"])} ({L.cite(f["src"])}). Está comprobado con la tabla de 2025 del mismo BOE.')
     for o in marks:
         foot += (f' *El BOE dice {fnum(o["boe"])} €; el de 2025 más el {pct2(f["v"])} daría {fnum(o["calc"])} €. Aquí sale la cifra '
                  f'del BOE, que es la que vale.')
@@ -737,7 +737,7 @@ def _table_cajas(c, L, y):
     foot = (f'Fuente: {L.cite(s)}; plus convenio: {L.cite(ps)}. La mensualidad es el sueldo de tabla entre 12, y la columna «al año» '
             f'es la mensualidad por {fnum(n, 1)}: las dos cuentas están hechas aquí. Al plus convenio de cada nivel se suman '
             f'{eur(c["lineal"]["v"])} iguales para todos. Cada importe de {y} es el de 2025 más el {pct2(f["v"])} '
-            f'({L.cite(f["src"])}); el programa lo comprueba con las tablas de 2023, 2024 y 2025 del mismo BOE.')
+            f'({L.cite(f["src"])}). Está comprobado con las tablas de 2023, 2024 y 2025 del mismo BOE.')
     return head, body, foot
 
 
@@ -761,8 +761,7 @@ def _table_ocio(c, L, y):
                  f'<td class="num">{L.num(cl["a1"], sA, pg["a"])}</td><td class="num">{L.num(cl["a2"], sA, pg["a"])}</td></tr>')
     foot = (f'Fuente: {L.cite(sB)} y {L.cite(sA)}. Salario base anual. Mensual = anual ÷ {n} pagas: 12 mensualidades y dos extra '
             f'({L.cite(c["pagas"]["src"])}). Del 1 de enero al 10 de marzo de 2026 se aplicaban los sueldos de 2025. En la tabla B, todas '
-            'las categorías suben un 1,5 % el 1 de octubre de 2026; el programa lo comprueba fila a fila, y también que las tablas A, B '
-            'y C traen las mismas 32 categorías.')
+            'las categorías suben un 1,5 % el 1 de octubre de 2026.')
     return head, body, foot
 
 
@@ -772,8 +771,7 @@ TABLE = {"industria-quimica": _table_quimica, "grandes-almacenes": _table_ga, "d
 
 def _supp_quimica(c, L):
     t = supp_table(c, L, c["supplements"], "2026", "Importes mínimos de 2026, de la misma acta que la tabla salarial. El kilometraje "
-                   "también está en esa acta (artículo 28.4), pero no se copia aquí porque el BOE lo da con otro formato y el "
-                   "programa no lo puede comprobar en el PDF.")
+                   "también está en esa acta (artículo 28.4).")
     return t + ('<p>Los pluses de turnicidad y festivo de la tabla son para turnos rotativos que no son de proceso continuo. Quien '
                 'trabaja en proceso continuo (las 24 horas, todos los días del año) tiene su propia tabla de SMG, la de la columna de '
                 'turnos de arriba.</p>')
@@ -839,9 +837,8 @@ def note_html(updated):
     return (f'<p>Esta página es informativa. Lo que vale es el texto publicado en el BOE: si algo no coincide, manda el BOE, y tu '
             f'empresa puede pagar más de lo que dice el convenio. Si tu empresa tiene convenio propio, o hay un convenio de tu provincia o '
             f'comunidad, puede que se aplique ese.</p>'
-            f'<p>Cómo están hechas las tablas: un programa lee el texto oficial del BOE (su versión XML) y saca cada cifra; otro, distinto, '
-            f'relee el PDF del mismo BOE y compara fila por fila. Además se comprueban las sumas que el propio BOE hace. Solo se publica '
-            f'lo que coincide en las tres comprobaciones. Si ves un error, escribe a {E(B.EMAIL)} con el enlace al BOE.</p>')
+            f'<p>Cómo están hechas las tablas: cada cifra se copia del texto oficial del BOE y se compara con el PDF del mismo BOE. '
+            f'Solo se publica lo que coincide. Si ves un error, escribe a {E(B.EMAIL)} con el enlace al BOE.</p>')
 
 
 def convenio_page(c, updated, hub_items):
@@ -913,12 +910,8 @@ def hub_page(conv, updated):
     upd = f'<p class="upd">Actualizado el {dlong(updated)} · Fuente: Boletín Oficial del Estado</p>'
     body = (B.section("lista", "Convenios", f'<ul class="notes">{"".join(items)}</ul>')
             + B.section("como", "Cómo se comprueban",
-                        "<p>Un programa descarga cada documento del BOE en XML y extrae las tablas y los artículos de jornada, vacaciones "
-                        "y pagas. Un segundo programa, distinto, lee el PDF oficial del mismo documento y rehace las tablas por su cuenta: "
-                        "cada fila tiene que coincidir número a número y en el mismo orden. También se comprueban las sumas del propio BOE "
-                        "(salario base más pluses igual al total) y, cuando el BOE da un porcentaje de subida, que la tabla nueva sea la "
-                        "anterior con esa subida. Si algo no coincide, no se publica.</p>"
-                        "<p>Cuando el BOE publica una revisión de tablas, se vuelve a lanzar el mismo programa y la página se actualiza.</p>")
+                        "<p>Cada cifra se copia del BOE y se compara con el PDF oficial. Si algo no coincide, no se publica. "
+                        "Cuando el BOE publica una revisión, la página se actualiza.</p>")
             + B.section("aviso", "Aviso", "<p>Es información, no asesoramiento. Manda el texto del BOE. El convenio marca el mínimo: tu "
                                           "empresa puede pagar más, y algunas empresas tienen convenio propio o se rigen por uno provincial.</p>"))
     crumbs = [("España", ""), ("Convenios", HUB)]

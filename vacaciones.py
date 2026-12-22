@@ -185,9 +185,9 @@ def region_page(f, fs, write):
     title = B.pick(60, f"Vacaciones 2027 en {name}: {tot} días libres con 22", f"Vacaciones 2027 {name}: {tot} días libres con 22",
                    f"Vacaciones 2027 {name}: {tot} días libres")
     desc = B.pick(155,
-                  f"Días libres 2027 en {name} con 22 días de vacaciones: {tot} seguidos en {k} escapadas, con los puentes, Semana Santa y Navidad. Con 23, {p23['total']}.",
-                  f"Días libres 2027 en {name} con 22 días de vacaciones: {tot} seguidos en {k} escapadas. Con 23, {p23['total']}. Plan día a día.")
-    h1 = f"Maximiza tus vacaciones 2027 {region_in(r)}"
+                  f"Días libres 2027 en {name} con 22 días de vacaciones: {tot} en {k} escapadas, con los puentes, Semana Santa y Navidad. Con 23, {p23['total']}.",
+                  f"Días libres 2027 en {name} con 22 días de vacaciones: {tot} en {k} escapadas. Con 23, {p23['total']}. Plan día a día.")
+    h1 = f"Planificador de vacaciones 2027 {region_in(r)}"
     crumbs = [(B.t("spain"), ""), ("Vacaciones 2027", PATH), (name, path)]
     pickers = f'<div class="pickers">{region_select(slug)}{mun_select(slug)}{stepper()}</div>'
     hero = f'<div class="hero wrap">{B.crumbs_html(crumbs)}<h1>{E(h1)}</h1>{pickers}{options_html()}{result_html(p, name)}</div>'
@@ -198,7 +198,7 @@ def region_page(f, fs, write):
     nc = len(cities_of(slug))
     listing = ", ".join(f'{V.break_name(b, hols)} ({ndays(b["len"])})' for b in p["breaks"])
     qas = [(f"¿Cuántos días libres tengo en 2027 con 22 días de vacaciones {region_in(r)}?",
-            f"{tot} días libres seguidos, en {k} escapadas: {E(listing)}. Con 23 días de vacaciones, {p23['total']}."),
+            f"{tot} días libres en {k} escapadas: {E(listing)}. Con 23 días de vacaciones, {p23['total']}."),
            QA_HOW, QA_NAT]
     if nc or slug == "canarias":
         what = "tu isla o tu municipio" if slug == "canarias" else "tu municipio"
@@ -241,16 +241,16 @@ def join(names):
 def hub_page(fs, write):
     top, tops, low, lows = summary(fs)
     title = "Cómo aprovechar las vacaciones 2027: puentes y días libres"
-    desc = (f"Con 22 días de vacaciones, hasta {top} días libres seguidos en 2027. El plan óptimo de puentes y escapadas para tu comunidad y tu ciudad, día a día.")
-    h1 = "Maximiza tus vacaciones 2027"
+    desc = (f"Con 22 días de vacaciones, hasta {top} días libres en 2027. El plan óptimo de puentes y escapadas para tu comunidad y tu ciudad, día a día.")
+    h1 = "Planificador de vacaciones 2027"
     crumbs = [(B.t("spain"), ""), ("Vacaciones 2027", PATH)]
     ctx = (f'<p class="ctx">Con 22 días de vacaciones: {top} días libres en {len(tops)} comunidades, {low} en {E(join(lows))}.</p>'
-           if len(tops) > 3 else f'<p class="ctx">Con 22 días de vacaciones: hasta {top} días libres seguidos.</p>')
+           if len(tops) > 3 else f'<p class="ctx">Con 22 días de vacaciones: hasta {top} días libres.</p>')
     hero = (f'<div class="hero wrap">{B.crumbs_html(crumbs)}<h1>{E(h1)}</h1>{ctx}'
             f'<div class="pickers">{region_select(None)}{stepper()}</div></div>')
     rank = B.section("comunidades", "Días libres por comunidad", rank_table(fs))
     qas = [("¿Qué comunidad tiene más días libres en 2027?",
-            f"Con 22 días de vacaciones, {E(join(tops))} llegan a {top} días libres seguidos; {E(join(lows))}, a {low}. "
+            f"Con 22 días de vacaciones, {E(join(tops))} llegan a {top} días libres; {E(join(lows))}, a {low}. "
             f"Los festivos locales de cada ciudad suman más."),
            QA_HOW, QA_NAT]
     import pages
