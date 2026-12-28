@@ -11,8 +11,9 @@ gets -<province_slug>). A province is /<region>/provincia-de-<slug>/; in the 7 s
 list is /<region>/municipios/ ("provincia de Madrid" is not how anyone says it). Ceuta and Melilla have no province
 page: province, city and comunidad are the same place.
 
-Indexing: a municipality with official 2027 locals is index,follow and in the sitemap; a pending one is noindex,follow
-and out of the sitemap, and flips on the next build once its bulletin is in the data. No ads on these new page types
+Indexing: a municipality with official 2027 locals can be index,follow and in the sitemap; a pending one is noindex,follow
+and out of the sitemap, and flips on the next build once its bulletin is in the data. TOWNS says which of the first go
+in: "main" = the ones offered() accepts, "all" = every one. No ads on these new page types
 (head_html(ads=False)) until AdSense has reviewed the site (seo/ads.md).
 """
 import json
@@ -25,6 +26,8 @@ import build as B
 
 MUNI_ON = os.environ.get("CL_MUNI", "1") == "1"  # CL_MUNI=0: only the existing pages
 OFFICIAL = ("boletin", "ayuntamiento")
+TOWNS = os.environ.get("CL_TOWNS", "main")  # "main" or "all": which municipality pages are index,follow and in the sitemap
+MAIN_ALSO = {"baleares", "cantabria", "navarra"}  # data/municipios-principales.txt is not complete for these: over 5,000 people too
 NO_PROV_PAGE = {"ceuta", "melilla"}
 # Val d'Aran (Conselh Generau d'Aran): its 9 municipalities take the Aran zone of data/2027.json (Fiesta de Arán)
 ARAN = {"25025", "25031", "25045", "25057", "25059", "25063", "25121", "25243", "25247"}
@@ -49,6 +52,20 @@ def names_of(m):
             a, b = n.rsplit(", ", 1)
             out.add(f"{b} {a}")
     return {fold(x) for x in out if x}
+
+
+_MAIN = None
+
+
+def offered(x):
+    """Whether a municipality page with official days is index,follow (its Spanish and Catalan versions together): listed
+    in data/municipios-principales.txt, or a town of 20,000 people or more (5,000 in MAIN_ALSO)."""
+    global _MAIN
+    if TOWNS == "all":
+        return True
+    if _MAIN is None:
+        _MAIN = set((B.ROOT / "data" / "municipios-principales.txt").read_text("utf-8").split())
+    return x["path"] in _MAIN or (x["m"].get("pop") or 0) >= (5000 if x["region"] in MAIN_ALSO else 20000)
 
 
 _CAT = None
@@ -191,6 +208,8 @@ def catalogue():
             x.update(ref26=sorted(r26.get("holidays") or [], key=lambda h: h["date"]), nuc26=r26.get("nucleos") or [],
                      src26=cat["src26"].get(r26.get("source")))
         x["ok"] = x["status"] in OFFICIAL
+        nd = ((all27 or {}).get("no_dates") or {}).get(m["ine"])  # its bulletin is out and gives it no days: not "pending"
+        x["nod"] = {"why": nd["why"], "src": cat["src27"].get(nd["source"]) or {}} if nd and not x["ok"] else None
         cat["munis"].append(x)
         cat["by_ine"][m["ine"]] = x
         cat["by_path"][path] = x

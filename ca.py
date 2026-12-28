@@ -29,7 +29,7 @@ VOW = "aeiouàáèéíïòóúüAEIOUÀÁÈÉÍÏÒÓÚÜ"
 PROV = {"alicante": "Alacant", "castellon": "Castelló", "valencia": "València", "barcelona": "Barcelona", "girona": "Girona",
         "lleida": "Lleida", "tarragona": "Tarragona", "illes-balears": "Illes Balears"}
 # Local holiday names of the rich city pages that data/locales-2027.json gives in Spanish (Palma: BOIB Spanish text)
-HOL = {"San Sebastián": "Sant Sebastià", "San Juan": "Sant Joan"}
+HOL = {"San Sebastián": "Sant Sebastià", "San Juan": "Sant Joan", "Fiesta local": "Festa local"}
 
 
 def D(iso):
@@ -224,7 +224,8 @@ def region_notes(r, cities):
         ms = [x for x in muni.catalogue()["munis"] if x["region"] == r["slug"]]
         ok = sum(1 for x in ms if x["ok"])
         items.append(f'<b>Festius locals:</b> {ok} de {len(ms)} municipis amb data oficial del 2027. '
-                     + ("La resta, pendent de publicació oficial: no n'avancem les dates." if ok < len(ms) else "Tots ja són publicats."))
+                     + ("Tots ja són publicats." if ok == len(ms) else "Els altres no tenen data al butlletí." if all(x["ok"] or x["nod"] for x in ms)
+                        else "La resta, pendent de publicació oficial: no n'avancem les dates."))
     else:
         mine = [x for x in cities if x["r"]["slug"] == r["slug"]]
         items.append(f'<b>Festius locals:</b> {len(mine)} ciutat{"s" if len(mine) != 1 else ""} ja amb data oficial. '
@@ -297,7 +298,7 @@ def link(x):
 
 def dates_of(x):
     if not x["ok"]:
-        return "pendent"
+        return "sense data al butlletí" if x["nod"] else "pendent"
     import munipages as MP
     return " · ".join(B.dmon(h["date"]) for h in MP.wide_of(x)) or "per localitat"
 
@@ -315,8 +316,9 @@ def muni_directory(r):
     out = []
     for p in sorted(ps, key=lambda p: muni.fold(prov_name(p))):
         ok = sum(1 for x in p["munis"] if x["ok"])
-        pen = len(p["munis"]) - ok
-        cnt = " · ".join(s for s in (f"{ok} publicat{'s' if ok != 1 else ''}" if ok else "",
+        nod = sum(1 for x in p["munis"] if x["nod"])
+        pen = len(p["munis"]) - ok - nod
+        cnt = " · ".join(s for s in (f"{ok} publicat{'s' if ok != 1 else ''}" if ok else "", f"{nod} sense data" if nod else "",
                                      f"{pen} pendent{'s' if pen != 1 else ''}" if pen else "") if s)
         li = "".join(f'<li>{link(x)} <span class="m{"" if x["ok"] else " pe"}">{dates_of(x)}</span></li>'
                      for x in MP.by_pop(p["munis"])[:k])
@@ -450,18 +452,23 @@ def city_titles(x):
     tail = (f'Amb els {x["boe"]} {names["region_of"]}: {x["n"]} festius, {tn("n_pts", len(x["pts"]))} i '
             f'{x["lab"]} dies feiners.')
     desc = B.pick(155,
-                  f'Festius locals {de(sn)} el 2027: {B.dlong(h1["date"])} ({h1["name"]}) i {B.dlong(h2["date"])} ({h2["name"]}). {tail}',
+                  f'Festius locals {de(sn)} el 2027: {B.dlong(h1["date"])}{paren(h1)} i {B.dlong(h2["date"])}{paren(h2)}. {tail}',
                   f'Festius locals {de(sn)} el 2027: {B.dlong(h1["date"])} i {B.dlong(h2["date"])}. {tail}',
                   f'Festius locals {de(sn)} el 2027: {d1} i {d2}. {tail}',
                   f'Festius locals {de(sn)} el 2027: {m1} i {m2}. {x["n"]} festius i {x["lab"]} dies feiners.')
     return title, desc.replace("..", ".")
 
 
+def paren(h):
+    """The name in brackets, only when the official document gives one."""
+    return "" if h["name"] == "Festa local" else f' ({h["name"]})'
+
+
 def city_lead(x):
     import guia
     h1, h2 = x["holidays"]
-    return guia.lead(f'Festius locals {de(x["title_name"])} el 2027: <b>{B.dlong(h1["date"])}</b> ({E(h1["name"])}) i '
-                     f'<b>{B.dlong(h2["date"])}</b> ({E(h2["name"])}). Amb els {x["boe"]} {rn(x["r"])["region_of"]}, '
+    return guia.lead(f'Festius locals {de(x["title_name"])} el 2027: <b>{B.dlong(h1["date"])}</b>{E(paren(h1))} i '
+                     f'<b>{B.dlong(h2["date"])}</b>{E(paren(h2))}. Amb els {x["boe"]} {rn(x["r"])["region_of"]}, '
                      f'{x["n"]} festius en total.')
 
 
@@ -551,7 +558,9 @@ def hub_text(cities):
         f'<b>En dissabte:</b> {wdc[5]} dies locals; per a qui treballa de dilluns a divendres no sumen cap dia lliure.',
         f'<b>El mes amb més festes locals:</b> {B.T["_months"][m - 1]}, amb {mn}.',
     ]
-    lead = guia.lead(f'{m_ok} municipis ja tenen els <b>2 festius locals del 2027</b> publicats oficialment; {m_all - m_ok} '
+    nod = sum(1 for x in cat["munis"] if x["nod"])
+    lead = guia.lead(f'{m_ok} municipis ja tenen els <b>2 festius locals del 2027</b> publicats oficialment. '
+                     + (f'En {nod} el butlletí no porta data. ' if nod else "") + f'{m_all - m_ok - nod} '
                      f'continuen pendents i no els posem data fins que surti al butlletí o a l\'acord del ple.')
     sec = B.section("claves", "Resum dels festius locals del 2027", notes(items)
                     + f'<p class="m">Calculat amb les {len(cities)} ciutats de la taula.</p>')
@@ -566,7 +575,7 @@ def hub_text(cities):
     qas = [("Qui fixa els festius locals?",
             "Cada ajuntament proposa 2 dies l'any i l'autoritat laboral de la comunitat els publica al butlletí oficial."),
            ("Per què no surt el meu municipi?",
-            "Perquè encara no hi ha publicació oficial. Només donem dates d'un butlletí o d'un acord del ple publicat per "
+            "Perquè encara no hi ha publicació oficial, o perquè el butlletí no en porta les dates. Només donem dates d'un butlletí o d'un acord del ple publicat per "
             "l'ajuntament.")]
     return title, desc, lead, ctx, sec, psec, qas
 
@@ -630,7 +639,7 @@ def notes_official(x, f, p, st):
 def notes_pending(x, f, p, st, r):
     import guia
     import munipages as MP
-    from muni import short_src, wide_and_partial
+    from muni import offered, short_src, wide_and_partial
     items = []
     if x["ref26"] or x.get("nuc26"):
         w26 = wide_and_partial(x["ref26"])[0]
@@ -671,7 +680,7 @@ def mini_year(hols):
 def muni_page(x, cat, write, REG, UPDATED):
     import guia
     import munipages as MP
-    from muni import short_src, wide_and_partial
+    from muni import offered, short_src, wide_and_partial
     m, p, r = x["m"], x["prov"], REG[x["region"]]
     f = MP.facts(x)
     name, ok = name_of(x), x["ok"]
@@ -694,6 +703,12 @@ def muni_page(x, cat, write, REG, UPDATED):
         lead = (f'El butlletí no fixa per al 2027 cap festiu local comú a tot el municipi {de(name)}: cada localitat té els '
                 f'seus. Amb els {nb} {names["region_of"]}{isl}, {f["blab"]} dies feiners abans dels locals.')
         items = [f'<b>Ponts i dies feiners</b> d\'aquesta pàgina: amb els festius {names["region_of"]}; els de cada localitat, a sota.']
+    elif x["nod"]:
+        why = {"no_proposal": f'sense els {de(name)}: l\'ajuntament no va fer cap proposta', "blank": f'esmenta {E(name)} sense dates',
+               "absent": f'no inclou {E(name)}'}[x["nod"]["why"]]
+        lead = (f'El butlletí oficial amb els festius locals del 2027 ja ha sortit, però {why}. Amb els {nb} festius '
+                f'{names["region_of"]}{isl}, {f["blab"]} dies feiners abans de restar-hi els locals.')
+        items = ["<b>Per saber els dies,</b> pregunta a l'ajuntament."] + notes_pending(x, f, p, st, r)
     else:
         lead = (f'Les festes locals del 2027 {de(name)} encara no s\'han publicat al butlletí oficial. Amb els {nb} festius '
                 f'{names["region_of"]}{isl}, {f["blab"]} dies feiners abans de restar-hi els locals.')
@@ -711,6 +726,9 @@ def muni_page(x, cat, write, REG, UPDATED):
         stt = " · acord de l'ajuntament, pendent del butlletí" if x["status"] == "ayuntamiento" else ", segons el butlletí"
         s_html = (f'Locals: <a href="{E(src.get("url") or "")}" rel="noopener" title="{E(src.get("title", ""))}">'
                   f'{E(short_src(src.get("title"), "Ajuntament " + de(name)))}</a>{stt}')
+    elif x["nod"]:
+        s_html = (f'Locals 2027: sense data al <a href="{E(x["nod"]["src"].get("url", ""))}" rel="noopener" '
+                  f'title="{E(x["nod"]["src"].get("title", ""))}">{E(short_src(x["nod"]["src"].get("title")))}</a>')
     else:
         s_html = "Locals 2027: pendents de publicació oficial"
     srcline = (f'<p class="src">{s_html} · Comunitat: {src_link()}'
@@ -761,11 +779,11 @@ def muni_page(x, cat, write, REG, UPDATED):
     else:
         title = B.pick(60, f"Calendari laboral {nm_t} 2027", f"Festius {nm_t} 2027")
         desc = B.pick(155, f'Calendari laboral 2027 {de(name)} ({prov_name(p)}): festius {names["region_of"]}, ponts i dies '
-                           f'feiners. Locals {"per localitat" if ok else "pendents de publicació"}.',
+                           f'feiners. Locals {"per localitat" if ok else "sense data al butlletí" if x["nod"] else "pendents de publicació"}.',
                       f'Calendari laboral 2027 {de(name)}: festius {names["region_of"]} i ponts.')
     desc = desc.replace("..", ".")
     head = B.head_html(title, desc, x["path"], f'{B.SITE}{B.ASSETS}og/{x["region"]}.png',
-                       P.ld(P.crumbs_ld(crumbs), P.webpage_ld(title, x["path"], upd_date)), langs=["es", "ca"], index=ok, ads=False)
+                       P.ld(P.crumbs_ld(crumbs), P.webpage_ld(title, x["path"], upd_date)), langs=["es", "ca"], index=ok and offered(x), ads=False)
     write(x["path"], B.page(head, "pg mu", "", main, P.DATA, js=False, lean=True), upd_date, ["es", "ca"])
 
 
@@ -777,7 +795,8 @@ def prov_page(p, cat, write, REG, UPDATED):
     st = MP.prov_stats(p)
     munis = sorted(p["munis"], key=lambda y: fold(name_of(y)))
     n, n_ok = len(munis), len(st["ok"])
-    pend = n - n_ok
+    nod = [x for x in munis if x["nod"]]
+    pend = n - n_ok - len(nod)
     base = B.region_holidays(P.DATA, r["slug"])
     lab = B.workdays(base)
     place = prov_place(p)
@@ -801,8 +820,11 @@ def prov_page(p, cat, write, REG, UPDATED):
         rng = (f'de {st["labs"][0]} a {st["labs"][-1]} segons el municipi (mediana {st["med"]})' if st["labs"][0] != st["labs"][-1]
                else f'{st["labs"][0]} a tots els municipis publicats')
         items.append(f'<b>Dies feiners</b> amb els locals: {rng}; {lab} només amb els festius {names["region_of"]}.')
+    if nod:
+        items.append(f'<b>Sense data al butlletí:</b> {len(nod)} municipi{"s" if len(nod) != 1 else ""}, gairebé sempre perquè '
+                     f'l\'ajuntament no va fer cap proposta.')
     if pend:
-        y26 = sorted({(x["src26"] or {}).get("published") for x in munis if not x["ok"] and x["src26"]} - {None})
+        y26 = sorted({(x["src26"] or {}).get("published") for x in munis if not x["ok"] and not x["nod"] and x["src26"]} - {None})
         items.append(f'<b>Pendents:</b> {pend} municipi{"s" if pend != 1 else ""} sense data oficial per al 2027'
                      + (f'; les del 2026 es van publicar el {B.dmy(y26[0])}' if y26 else "")
                      + ". Les seves pàgines canvien quan surti el butlletí.")
@@ -811,7 +833,7 @@ def prov_page(p, cat, write, REG, UPDATED):
                                                 f'{E(short_src(s, s.split(",")[0][:60]))}</a>' for s in st["srcs"][:4]) + ".")
     if n_ok:
         lead = (f'<b>{n_ok} de {n} municipis</b> {of_place(p)} tenen publicats els festius locals del 2027'
-                + (f'; {pend} continuen pendents.' if pend else ".") + f' S\'hi sumen els {len(base)} {names["region_of"]}.')
+                + (f'; {len(nod)} no tenen data al butlletí' if nod else "") + (f'; {pend} continuen pendents.' if pend else ".") + f' S\'hi sumen els {len(base)} {names["region_of"]}.')
     else:
         lead = (f'Els festius locals del 2027 dels {n} municipis {of_place(p)} encara no s\'han publicat al butlletí oficial. '
                 f'Mentrestant, valen els {len(base)} festius {names["region_of"]}.')
@@ -819,8 +841,9 @@ def prov_page(p, cat, write, REG, UPDATED):
     def ul(xs):
         return ('<ul class="links" data-sortable>' + "".join(
             f'<li data-a="{E(fold(name_of(x)))}">{link(x)} <span class="m">{dates_of(x)}</span></li>' for x in MP.by_pop(xs)) + "</ul>")
-    pub, pen = [x for x in munis if x["ok"]], [x for x in munis if not x["ok"]]
+    pub, pen = [x for x in munis if x["ok"]], [x for x in munis if not x["ok"] and not x["nod"]]
     rows = ((f'<h3 class="h3">Amb festius del 2027 publicats ({len(pub)})</h3>{ul(pub)}' if pub else "")
+            + (f'<h3 class="h3">Sense data al butlletí ({len(nod)})</h3>{ul(nod)}' if nod else "")
             + (f'<h3 class="h3">Pendents de publicació ({len(pen)})</h3>{ul(pen)}' if pen else ""))
     az = ('<p class="srt" role="group" aria-label="Ordre"><button type="button" class="btn sm on" data-sort="pop" aria-pressed="true">'
           'Per població</button><button type="button" class="btn sm" data-sort="az" aria-pressed="false">A–Z</button></p>')
@@ -828,7 +851,7 @@ def prov_page(p, cat, write, REG, UPDATED):
     crumbs = [(t("spain"), ""), (r["name"], f'{r["slug"]}/'), (prov_label(p), p["path"])]
     upd_date = UPDATED or P.DATA["updated"]
     stats = B.stats_html([(None, f"{n} municipis"), (None, f"{n_ok} publicat{'s' if n_ok != 1 else ''}"),
-                          (None, f"{pend} pendent{'s' if pend != 1 else ''}")])
+                          (None, f"{len(nod)} sense data" if nod and not pend else f"{pend} pendent{'s' if pend != 1 else ''}")])
     meta = (f'<p class="upd">Actualitzat: <time datetime="{upd_date}">{B.dmy(upd_date)}</time> · Comunitat: {src_link()}</p>')
     hero = (f'<div class="hero wrap">{B.crumbs_html(crumbs)}{chip(p["path"])}'
             + B.hero_grid(f'<h1>{E(h1)}</h1><p class="lead">{lead}</p>', stats + B.search_box("q-prov"), meta) + '</div>')

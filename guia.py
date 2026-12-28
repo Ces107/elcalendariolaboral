@@ -278,7 +278,8 @@ def region_notes(r, cities):
             items.append(f'<b>Festivos locales:</b> {"el municipio" if n_all == 1 else f"los {n_all} municipios"} con fecha oficial ({srcs}).{tail}')
         else:
             items.append(f'<b>Festivos locales:</b> {n_ok} de {n_all} municipios con fecha oficial ({srcs}). '
-                         f'Los {n_all - n_ok} restantes, pendientes de publicación oficial.')
+                         f'Los {n_all - n_ok} restantes, '
+                         + ("sin fecha en el boletín." if all(x["ok"] or x["nod"] for x in ms) else "pendientes de publicación oficial."))
     elif mine:
         items.append(f'<b>Festivos locales:</b> {len(mine)} municipios ya publicados, con fecha oficial '
                      f'({join(local_sources(r["slug"], cities))}). El resto, pendiente de publicación oficial.')

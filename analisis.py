@@ -983,8 +983,8 @@ def page_publication(S):
         return E(v["p"]["name"])
 
     lead = (f'<p class="lead">A {dy(S["upd27"])}, <b>{pl(len(with27), "provincia tiene", "provincias tienen")}</b> sus fiestas locales de 2027 '
-            f'en un boletín oficial y <b>{num(len(pending))} siguen pendientes</b>. La primera fue {join(pn(v) for v in firsts)} '
-            f'({dy(first["d27"])}); la última hasta ahora, {join(pn(v) for v in lasts)} ({dy(last["d27"])}).</p>')
+            f'en un boletín oficial' + (f' y <b>{num(len(pending))} siguen pendientes</b>' if pending else ", es decir, todas") + f'. La primera fue {join(pn(v) for v in firsts)} '
+            f'({dy(first["d27"])}); la última{" hasta ahora" if pending else ""}, {join(pn(v) for v in lasts)} ({dy(last["d27"])}).</p>')
     def grp(xs, key):
         xs = sorted(xs, key=key)
         return f' ({few((pn(v) for v in xs), 4)})' if xs else ""
@@ -1045,11 +1045,11 @@ def page_publication(S):
         part_txt = (f'Publicar no siempre es publicarlo todo. En {pl(len(partial), "provincia", "provincias")} con boletín, alguno de sus municipios '
                     f'aún no tiene días de 2027 en nuestros datos; los casos con más hueco son '
                     f'{few((f"{pn(v)} ({num(v["ok"])} de {num(v["all"])})" for v in ps), 4)}. O el boletín no da días para esos '
-                    f'municipios, o nuestra lectura aún no los recoge; mientras tanto sus páginas siguen como pendientes y muestran 2026 '
+                    f'municipios, o nuestra lectura aún no los recoge; mientras tanto sus páginas lo dicen y muestran 2026 '
                     f'como referencia.')
     mean = guide(
-        '<b>Qué significa para ti.</b> Si tu provincia está pendiente, no planifiques con las fechas de otro año ni con lo que adelante '
-        'la prensa: el día cuenta cuando sale en el boletín. Cada página de municipio se actualiza cuando entra su publicación.',
+        '<b>Qué significa para ti.</b> Si tu ' + ("provincia está pendiente" if pending else "municipio no tiene fecha") +
+        ', no planifiques con las fechas de otro año ni con lo que adelante la prensa: el día cuenta cuando sale en el boletín. Cada página de municipio se actualiza cuando entra su publicación.',
         part_txt,
         (f'<b>Las fechas se corrigen.</b> {pl(len(fixes26), "provincia tuvo", "provincias tuvieron")} correcciones o modificaciones de '
          f'su boletín de 2026 después de la primera publicación ({few((pn(v) for v in sorted(fixes26, key=lambda v: fold(v["p"]["name"]))), 6)}). '
@@ -1065,13 +1065,14 @@ def page_publication(S):
         (f'<b>Sin comparación:</b> en {few((pn(v) for v in agg), 4)} las fiestas de 2026 salen de un conjunto de datos abiertos, '
          f'no de un boletín con fecha, así que no calculamos la diferencia.') if agg else "",
         (f'<b>Sin datos de 2026:</b> {few((pn(v) for v in no26), 4)}; aparece con "—".') if no26 else "",
-        '<b>Pendiente:</b> ninguna fiesta de 2027 de la provincia en un boletín. Los acuerdos de pleno publicados por un ayuntamiento '
-        'cuentan para su municipio, no para la provincia.',
+        ('<b>Pendiente:</b> ninguna fiesta de 2027 de la provincia en un boletín. Los acuerdos de pleno publicados por un ayuntamiento '
+         'cuentan para su municipio, no para la provincia.') if pending else "",
         '<b>Esta lista cambia</b> cada vez que entra un boletín nuevo: la fecha de "Actualizado" lo indica.',
     ])
-    title = f"Cuándo publica cada provincia sus festivos locales: {num(len(pending))} pendientes"
-    desc = (f"Fecha del boletín de festivos locales de 2027 en cada provincia frente a 2026: {num(len(with27))} publicadas y "
-            f"{num(len(pending))} pendientes a {B.dmy(S['upd27'])}.")
+    title = (f"Cuándo publica cada provincia sus festivos locales: {num(len(pending))} pendientes" if pending
+             else "Cuándo publicó cada provincia sus festivos locales de 2027")
+    desc = (f"Fecha del boletín de festivos locales de 2027 en cada provincia frente a 2026: {num(len(with27))} publicadas"
+            + (f" y {num(len(pending))} pendientes" if pending else "") + f" a {B.dmy(S['upd27'])}.")
     srcs = sorted({(v["a"]["src"] or {}).get("url") for v in with27 if v["a"] and v["a"]["src"]} - {None, ""})
     page = render(S, path, B.pick(60, title, f"Festivos locales 2027: {num(len(pending))} provincias aún sin publicar",
                                   "Cuándo publica cada provincia sus festivos locales"), fit_desc(desc),
@@ -1079,9 +1080,11 @@ def page_publication(S):
                   [B.section("claves", "Resumen", intro), t1, pend_txt,
                    B.section("para-ti", "Cómo leer estos datos", mean), meth, related(slug)],
                   srcs[:20])
-    summary = (f'{num(len(with27))} provincias ya tienen boletín de 2027 y {num(len(pending))} siguen pendientes. Fechas de 2026 y 2027 '
+    summary = ((f'{num(len(with27))} provincias ya tienen boletín de 2027 y {num(len(pending))} siguen pendientes. ' if pending else
+                f'Las {num(len(with27))} provincias ya tienen boletín de 2027. ') + f'Fechas de 2026 y 2027 '
                f'por provincia.')
-    return path, page, summary, (num(len(pending)), "provincias aún sin festivos locales de 2027")
+    return path, page, summary, ((num(len(pending)), "provincias aún sin festivos locales de 2027") if pending
+                                 else (num(len(with27)), "provincias con sus festivos locales de 2027 publicados"))
 
 
 # ---------------------------------------------------------------- 5. best puentes per comunidad

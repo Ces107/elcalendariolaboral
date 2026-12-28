@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 import build as B
 from build import E
 import guia
-from muni import OFFICIAL, catalogue, fold, load, short_src, wide_and_partial  # noqa: F401
+from muni import offered, OFFICIAL, catalogue, fold, load, short_src, wide_and_partial  # noqa: F401
 
 P = None  # pages module
 REG = {}
@@ -24,7 +24,7 @@ def D(iso):
 
 
 def hname(h):
-    return h.get("name") or "Fiesta local"
+    return h.get("name") or ("Festa local" if B.LANG == "ca" else "Fiesta local")
 
 
 def join(xs):
@@ -164,7 +164,7 @@ def by_pop(xs):
 
 def dates_of(x):
     if not x["ok"]:
-        return "pendiente"
+        return "sin fecha en el boletín" if x["nod"] else "pendiente"
     return " · ".join(B.dmon(h["date"]) for h in wide_of(x)) or "por localidad"
 
 
@@ -262,6 +262,12 @@ def muni_page(x, cat, write):
         lead = (f'El boletín no fija para 2027 un festivo local común a todo {E(name)}: cada localidad tiene los suyos. '
                 f'Con los {len(f["base"])} de {E(rname)}{isl}, {f["blab"]} días laborables antes de los locales.')
         items = [f'<b>Puentes y días laborables</b> de esta página: con los festivos de {E(rname)}; los de cada localidad, abajo.']
+    elif x["nod"]:
+        why = {"no_proposal": f'sin los de {E(name)}: el ayuntamiento no los comunicó',
+               "blank": f'nombra {E(name)} sin sus fechas', "absent": f'no incluye {E(name)}'}[x["nod"]["why"]]
+        lead = (f'El boletín oficial con los festivos locales de 2027 ya ha salido, pero {why}. Con los {len(f["base"])} festivos '
+                f'de {E(rname)}{isl}, {f["blab"]} días laborables antes de restar los locales.')
+        items = ['<b>Para saber los días,</b> pregunta en el ayuntamiento.'] + notes_pending(x, f, p, st, rname)
     else:
         lead = (f'Las fiestas locales de 2027 de {E(name)} aún no se han publicado en el boletín oficial. Con los '
                 f'{len(f["base"])} festivos de {E(rname)}{isl}, {f["blab"]} días laborables antes de restar los locales.')
@@ -280,6 +286,9 @@ def muni_page(x, cat, write):
         stt = " · acuerdo del ayuntamiento, pendiente del boletín" if x["status"] == "ayuntamiento" else ", según el boletín"
         s_html = (f'Locales: <a href="{E(src.get("url") or "")}" rel="noopener" title="{E(src.get("title", ""))}">'
                   f'{E(short_src(src.get("title"), "Ayuntamiento de " + name))}</a>{stt}')
+    elif x["nod"]:
+        s_html = (f'Locales 2027: sin fecha en el <a href="{E(x["nod"]["src"].get("url", ""))}" rel="noopener" '
+                  f'title="{E(x["nod"]["src"].get("title", ""))}">{E(short_src(x["nod"]["src"].get("title")))}</a>')
     else:
         s_html = 'Locales 2027: pendientes de publicación oficial'
     srcline = (f'<p class="src">{s_html} · Comunidad: <a href="{P.DATA["source"]["url"]}" rel="noopener">{P.DATA["source"]["id"]}</a>'
@@ -329,10 +338,10 @@ def muni_page(x, cat, write):
     else:
         title = B.pick(60, f"Calendario laboral {nm_t} 2027", f"Festivos {nm_t} 2027")
         desc = B.pick(155, f'Calendario laboral 2027 de {name} ({p["name"]}): festivos de {rname}, puentes y días laborables. '
-                           f'Locales {"por localidad" if ok else "pendientes de publicación"}.',
+                           f'Locales {"por localidad" if ok else "sin fecha en el boletín" if x["nod"] else "pendientes de publicación"}.',
                       f'Calendario laboral 2027 de {name}: festivos de {rname} y puentes.')
     head = B.head_html(title, desc, x["path"], f'{B.SITE}{B.ASSETS}og/{x["region"]}.png',
-                       P.ld(P.crumbs_ld(crumbs), P.webpage_ld(title, x["path"], upd_date)), langs=B.es_ca(x["path"]), index=ok, ads=False)
+                       P.ld(P.crumbs_ld(crumbs), P.webpage_ld(title, x["path"], upd_date)), langs=B.es_ca(x["path"]), index=ok and offered(x), ads=False)
     write(x["path"], B.page(head, "pg mu", "", main, P.DATA, js=False, lean=True), upd_date, B.es_ca(x["path"]))
 
 
@@ -343,7 +352,8 @@ def prov_page(p, cat, write):
     st = prov_stats(p)
     munis = sorted(p["munis"], key=lambda y: fold(y["name"]))
     n, n_ok = len(munis), len(st["ok"])
-    pend = n - n_ok
+    nod = [x for x in munis if x["nod"]]
+    pend = n - n_ok - len(nod)
     base = B.region_holidays(P.DATA, r["slug"])
     lab = B.workdays(base, 1 if r["slug"] == "canarias" else 0)
     place = ("la Comunidad de Madrid" if r["slug"] == "madrid" else p["name"]) if p["uni"] else f'la provincia de {p["name"]}'
@@ -367,8 +377,11 @@ def prov_page(p, cat, write):
             items.append(f'<b>La capital,</b> {link(cap)}: {join(B.dlong(h["date"]) for h in wide_of(cap))}.')
         items.append(f'<b>Días laborables</b> con los locales: de {st["labs"][0]} a {st["labs"][-1]} según el municipio '
                      f'(mediana {st["med"]}); {lab} con solo los festivos de {E(r["name"])}.')
+    if nod:
+        items.append(f'<b>Sin fecha en el boletín:</b> {len(nod)} municipio{"s" if len(nod) != 1 else ""}, casi siempre porque el '
+                     f'ayuntamiento no comunicó sus días.')
     if pend:
-        y26 = sorted({(x["src26"] or {}).get("published") for x in munis if not x["ok"] and x["src26"]} - {None})
+        y26 = sorted({(x["src26"] or {}).get("published") for x in munis if not x["ok"] and not x["nod"] and x["src26"]} - {None})
         items.append(f'<b>Pendientes:</b> {pend} municipio{"s" if pend != 1 else ""} sin fecha oficial para 2027'
                      + (f'; las de 2026 se publicaron el {B.dmy(y26[0])}' if y26 else "")
                      + ". Sus páginas cambian cuando salga el boletín.")
@@ -377,22 +390,24 @@ def prov_page(p, cat, write):
                                                   f'{E(short_src(s, s.split(",")[0][:60]))}</a>' for s in st["srcs"][:4]) + ".")
     if n_ok:
         lead = (f'<b>{n_ok} de {n} municipios</b> de {E(place)} tienen publicados sus festivos locales de 2027'
-                + (f'; {pend} siguen pendientes.' if pend else ".") + f' A ellos se suman los {len(base)} de {E(r["name"])}.')
+                + (f'; {len(nod)} no tienen fecha en el boletín' if nod else "") + (f'; {pend} siguen pendientes.' if pend else ".") + f' A ellos se suman los {len(base)} de {E(r["name"])}.')
     else:
         lead = (f'Los festivos locales de 2027 de los {n} municipios de {E(place)} aún no se han publicado en el boletín oficial. '
                 f'Mientras, valen los {len(base)} festivos de {E(r["name"])}.')
     def ul(xs):  # biggest first (INE population); app.js re-sorts A-Z with the toggle (data-a = folded name)
         return ('<ul class="links" data-sortable>' + "".join(
             f'<li data-a="{E(fold(x["name"]))}">{link(x)} <span class="m">{dates_of(x)}</span></li>' for x in by_pop(xs)) + "</ul>")
-    pub, pen = [x for x in munis if x["ok"]], [x for x in munis if not x["ok"]]
+    pub, pen = [x for x in munis if x["ok"]], [x for x in munis if not x["ok"] and not x["nod"]]
     rows = ((f'<h3 class="h3">Con festivos de 2027 publicados ({len(pub)})</h3>{ul(pub)}' if pub else "")
+            + (f'<h3 class="h3">Sin fecha en el boletín ({len(nod)})</h3>{ul(nod)}' if nod else "")
             + (f'<h3 class="h3">Pendientes de publicación ({len(pen)})</h3>{ul(pen)}' if pen else ""))
     az = ('<p class="srt" role="group" aria-label="Orden"><button type="button" class="btn sm on" data-sort="pop" aria-pressed="true">'
           'Por población</button><button type="button" class="btn sm" data-sort="az" aria-pressed="false">A–Z</button></p>')
     chips = "".join(f'<li class="k-{h["kind"]}">{B.sw(h["kind"])}{B.dmon(h["date"])} · {E(h["name"])}</li>' for h in base)
     crumbs = [("España", ""), (r["name"], f'{r["slug"]}/'), (p["label"], p["path"])]
     upd_date = UPDATED or P.DATA["updated"]
-    stats = B.stats_html([(None, f"{n} municipios"), (None, f"{n_ok} publicados"), (None, f"{pend} pendientes")])
+    stats = B.stats_html([(None, f"{n} municipios"), (None, f"{n_ok} publicados"),
+                          (None, f"{len(nod)} sin fecha" if nod and not pend else f"{pend} pendientes")])
     meta = (f'<p class="upd">Actualizado: <time datetime="{upd_date}">{B.dmy(upd_date)}</time> · Comunidad: '
             f'<a href="{P.DATA["source"]["url"]}" rel="noopener">{P.DATA["source"]["id"]}</a></p>')
     hero = (f'<div class="hero wrap">{B.crumbs_html(crumbs)}{B.lang_chip(p["path"], B.es_ca(p["path"]))}'

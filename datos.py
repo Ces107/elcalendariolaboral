@@ -123,7 +123,7 @@ def write(b, data, fix):
                   f'Google Sheets o cualquier lenguaje de programación.</p>'),
         B.section("columnas", "Columnas", f'<table class="tbl"><tbody>{cols_tr}</tbody></table>'),
         B.section("cobertura", "Cobertura por comunidad",
-                  f'<p>Solo hay fila cuando existe una publicación oficial. Los demás municipios están pendientes de su boletín y '
+                  f'<p>Solo hay fila cuando existe una publicación oficial. Los demás municipios están pendientes de su boletín, o el boletín no trae sus fechas, y '
                   f'no se rellenan con fechas de prensa ni del año anterior.</p>'
                   f'<div class="tw"><table class="tbl"><thead><tr><th>Comunidad</th><th>Con datos de 2027</th><th>Municipios</th></tr></thead>'
                   f'<tbody>{trs}</tbody></table></div>'),

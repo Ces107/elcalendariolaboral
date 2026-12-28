@@ -1277,6 +1277,14 @@ def privacy_page(data):
     return page(head, "pg", "", main, data, js=False)
 
 
+# Addresses that moved: the Galician and Basque pages were folded into the Spanish ones, and some tools were taken away.
+# The 404 page sends the first to the same page in Spanish, if there is one, and shows the way to the tools for the second.
+OLD_JS = ("<script>(function(){var b='" + lang_base("es") + "',p=location.pathname,m=/^\\/(?:gl|eu)\\/([a-z0-9][a-z0-9\\/-]*)?$/.exec(p),u=b+(m&&m[1]||'');"
+          "if(m)fetch(u,{method:'HEAD'}).then(function(r){location.replace(r.ok?u:b)}).catch(function(){});"
+          "else if(/^\\/utilidades\\/./.test(p)){var h=document.querySelector('h1');h.textContent='Esa herramienta ya no está en la web';"
+          "h.insertAdjacentHTML('afterend','<p><a class=\"btn p\" href=\"'+b+'utilidades/\">Ver las herramientas que hay</a></p>')}})()</script>")
+
+
 def page_404(data):
     """GitHub Pages serves /404.html for every missing path. Absolute links, so it works at any depth."""
     homes = "".join(f'<a class="btn" href="{lang_base(x)}" hreflang="{x}" lang="{x}">{LANG_NAMES[x]}</a>' for x in LANGS)
@@ -1287,6 +1295,7 @@ def page_404(data):
                       f'<p class="more-l"><a href="{BASE}festivos/">Festivos 2027</a> · <a href="{BASE}puentes/">Puentes 2027</a> · '
                       f'<a href="{BASE}festivos-locales/">Festivos locales 2027</a> · <a href="{ASSETS}buscar/">Todas las provincias</a></p>')
             + '</div>')
+    main += OLD_JS
     head = head_html("Página no encontrada · El Calendario Laboral", t("desc_home"), "404.html", f"{SITE}{ASSETS}og/espana.png", hreflang=False, langs=["es"])
     return page(head, "pg", "", main, data, js=False)
 

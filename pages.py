@@ -200,8 +200,9 @@ def muni_directory(r):
     out = []
     for p in sorted(ps, key=lambda p: muni.fold(p["name"])):
         ok = sum(1 for x in p["munis"] if x["ok"])
-        pen = len(p["munis"]) - ok
-        cnt = " · ".join(s for s in (f"{ok} publicado{'s' if ok != 1 else ''}" if ok else "", f"{pen} pendiente{'s' if pen != 1 else ''}" if pen else "") if s)
+        nod = sum(1 for x in p["munis"] if x["nod"])
+        pen = len(p["munis"]) - ok - nod
+        cnt = " · ".join(s for s in (f"{ok} publicado{'s' if ok != 1 else ''}" if ok else "", f"{nod} sin fecha" if nod else "", f"{pen} pendiente{'s' if pen != 1 else ''}" if pen else "") if s)
         li = "".join(f'<li>{MP.link(x)} <span class="m{"" if x["ok"] else " pe"}">{MP.dates_of(x)}</span></li>'
                      for x in MP.by_pop(p["munis"])[:k])
         out.append(f'<h3 class="h3"><a href="{B.BASE}{p["path"]}">{E(p["label"])}</a> <span class="m">{cnt}</span></h3>'
@@ -382,7 +383,7 @@ def hub_locales(loc, regions, cities):
         qas = [("¿Quién fija los festivos locales?",
                 "Cada ayuntamiento propone 2 días al año y la autoridad laboral de la comunidad los publica en el boletín oficial."),
                ("¿Por qué no sale mi ciudad?",
-                "Porque aún no hay publicación oficial. Solo damos fechas de un boletín o de un acuerdo del pleno publicado por el ayuntamiento.")]
+                "Porque aún no hay publicación oficial, o porque el boletín no trae sus fechas. Solo damos fechas de un boletín o de un acuerdo del pleno publicado por el ayuntamiento.")]
         import muni
         cat = muni.catalogue()
         m_ok, m_all = sum(1 for x in cat["munis"] if x["ok"]), len(cat["munis"])
@@ -412,8 +413,9 @@ def hub_locales(loc, regions, cities):
         cat = muni.catalogue()
         m_ok, m_all = sum(1 for x in cat["munis"] if x["ok"]), len(cat["munis"])
         a_ok, a_pen = (m_ok, m_all - m_ok) if m_all else (n_pub, n_pen)
-        lead = guia.lead(f'{a_ok} municipios tienen ya sus <b>festivos locales de 2027</b> en un documento oficial; '
-                         f'{a_pen} siguen pendientes y no les ponemos fecha hasta que salga en el boletín o en el acuerdo del pleno.')
+        nod = sum(1 for x in cat["munis"] if x["nod"])
+        lead = guia.lead(f'{a_ok} municipios tienen ya sus <b>festivos locales de 2027</b> en un documento oficial. '
+                         + (f'En {nod} el boletín no trae fecha. ' if nod else "") + f'{a_pen - nod} siguen pendientes y no les ponemos fecha hasta que salga en el boletín o en el acuerdo del pleno.')
         provs = [p for p in cat["provs"] if p["path"] and p["munis"]]
         if provs:  # every province page: the way to the other 8,000 municipalities
             li = "".join(f'<li><a href="{B.BASE}{p["path"]}">{E(p["label"])}</a> <span class="m">{sum(1 for x in p["munis"] if x["ok"])}'
