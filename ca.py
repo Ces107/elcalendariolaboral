@@ -608,14 +608,17 @@ def notes_official(x, f, p, st):
     import munipages as MP
     items = []
     wide = f["wide"]
-    for h in wide:
-        items.append(f'<b>{cap(B.dlong(h["date"]))}:</b> {effect(h, f)}.')
+    effs = [effect(h, f) for h in wide]
+    if len(wide) == 2 and effs[0] == effs[1] and effs[0].startswith(("pont", "cap de setmana llarg")):  # one break, one line
+        items.append(f'<b>{cap(B.dlong(wide[0]["date"]))} i {B.dlong(wide[1]["date"])}:</b> {effs[0]}.')
+    else:
+        items += [f'<b>{cap(B.dlong(h["date"]))}:</b> {e}.' for h, e in zip(wide, effs)]
     for h in wide:
         sh = [y for y in st["by_date"].get(h["date"], []) if y is not x]
         if sh:
             ex = MP.by_pop(sh)[:3]
             items.append(f'<b>El {B.dm(h["date"])} {in_place(p)}:</b> també és festa local a {len(sh)} '
-                         f'municipi{"s" if len(sh) != 1 else ""} més, com ara {join(link(y) for y in ex)}.')
+                         f'municipi{"s" if len(sh) != 1 else ""} més{", com ara" if len(sh) > 3 else ":"} {join(link(y) for y in ex)}.')
         else:
             items.append(f'<b>El {B.dm(h["date"])} {in_place(p)}:</b> cap altre municipi amb data publicada no el té.')
     mine = sorted(h["date"] for h in wide)
@@ -993,14 +996,14 @@ def trust_pages(write, cities):
     import muni
     src = P.DATA["source"]
     mail = f'<a href="mailto:{B.EMAIL}">{B.EMAIL}</a>'
-    date = max(B.CONTENT_UPDATED, "2026-11-10")
+    date = max(B.CONTENT_UPDATED, "2026-12-28")
     n_pub = sum(1 for x in muni.catalogue()["munis"] if x["ok"]) or len(cities)
     n_all = len(muni.catalogue()["munis"])
     doc_page(write, "sobre/", "Qui fa El Calendario Laboral i d'on surten les dades",
              "El Calendario Laboral és un web independent: festius del 2027 trets del BOE i dels butlletins oficials, amb la "
              "font al costat de cada data.",
              "Qui fa aquest web",
-             f'<p>El Calendario Laboral és un web independent fet a València. No és un web oficial ni depèn de cap '
+             f'<p>El Calendario Laboral és un web de <a href="https://cesio.es/" rel="noopener">Cesio</a>, un projecte independent fet a València. No és un web oficial ni depèn de cap '
              f'administració.</p>'
              f'<h2>D\'on surten les dades</h2><ul>'
              f'<li><b>Festius estatals i de cada comunitat:</b> la resolució del BOE {src_link()} ({E(src["boe"])}).</li>'
@@ -1013,15 +1016,16 @@ def trust_pages(write, cities):
              f'<li><b>Municipis propers:</b> la distància entre les coordenades de cada municipi de '
              f'<a href="https://www.wikidata.org/" rel="noopener">Wikidata</a> (CC0).</li>'
              f'</ul><h2>Com treballem</h2><ul>'
-             f'<li>Cada data es copia del document oficial i s\'hi enllaça. Si una dada no s\'ha publicat, posem «pendent de '
-             f'publicació oficial» i no n\'avancem dates de la premsa ni de l\'any anterior.</li>'
+             f'<li>Cada data es copia del document oficial i s\'hi enllaça. Si una dada no s\'ha publicat, ho diem '
+             f'a la seva pàgina i no n\'avancem dates de la premsa ni de l\'any anterior.</li>'
+             f'<li>Un programa fa amb aquestes dates els calendaris, els comptes i les pàgines de cada municipi.</li>'
              f'<li>Els ponts i els dies feiners es calculen amb aquestes dates; la regla és a '
              f'<a href="{B.BASE}puentes/">ponts 2027</a>.</li>'
              f'<li>De novembre a gener, quan surten els festius locals, revisem els butlletins sovint. Cada pàgina mostra la '
              f'data de la darrera actualització.</li></ul>'
              f'<h2>Errors i avisos</h2><p>Si veus una data malament o el teu municipi ja ha publicat els festius, escriu a '
              f'{mail} amb l\'enllaç al butlletí o a l\'acord del ple. Ho comprovem amb la font i ho corregim.</p>'
-             f'<h2>Com es paga</h2><p>Amb anuncis de Google AdSense. No canvien cap dada. No hi ha comptes ni registre: el que '
+             f'<h2>Com es paga</h2><p>El web pot mostrar anuncis de Google AdSense. No canvien cap dada. No hi ha comptes ni registre: el que '
              f'tries es desa només al teu navegador (<a href="{B.BASE}privacidad/">privadesa</a>).</p>', date)
     doc_page(write, "contacto/", "Contacte · El Calendario Laboral",
              "Escriu a El Calendario Laboral per corregir una data o avisar dels festius locals del teu municipi.",
@@ -1031,12 +1035,12 @@ def trust_pages(write, cities):
              f'comunitat o de la teva província, o acord del ple). Sense font oficial no podem canviar cap data.</p>'
              f'<h2>Per al widget o les dades</h2><p>El <a href="{B.ASSETS}widget/" hreflang="es" lang="es">widget</a> i els '
              f'fitxers CSV i ICS es poden fer servir al teu web enllaçant aquesta pàgina.</p>'
-             f'<h2>Qui respon</h2><p>L\'equip d\'El Calendario Laboral, a València. Responem per correu, normalment en pocs '
+             f'<h2>Qui respon</h2><p>Cesio, a València. Responem per correu, normalment en pocs '
              f'dies; no hi ha formulari ni desem les teves dades.</p>', date)
     doc_page(write, "aviso-legal/", "Avís legal · El Calendario Laboral",
              "Avís legal d'elcalendariolaboral.es: titular, contacte, condicions d'ús i responsabilitat sobre les dades.",
              "Avís legal",
-             f'<h2>Titular</h2><p>{B.HOST} és El Calendario Laboral, projecte independent amb seu a València (Espanya). '
+             f'<h2>Titular</h2><p>{B.HOST} és El Calendario Laboral, projecte independent de Cesio, amb seu a València (Espanya). '
              f'Contacte: {mail}.</p>'
              f'<h2>Objecte</h2><p>Informar dels festius laborals i dels ponts d\'Espanya, amb eines gratuïtes per planificar '
              f'les vacances.</p>'
@@ -1045,8 +1049,8 @@ def trust_pages(write, cities):
              f'aquest web.</p>'
              f'<h2>Propietat intel·lectual</h2><p>Les dates oficials són informació pública. El disseny, els textos i les '
              f'eines d\'aquest web són del titular; els pots enllaçar i fer servir el widget, citant-ne la font.</p>'
-             f'<h2>Enllaços i publicitat</h2><p>El web enllaça a butlletins oficials i a altres llocs que no controlem. Mostra '
-             f'anuncis de Google AdSense; les dades que fa servir Google s\'expliquen a la '
+             f'<h2>Enllaços i publicitat</h2><p>El web enllaça a butlletins oficials i a altres llocs que no controlem. Pot '
+             f'mostrar anuncis de Google AdSense; les dades que fa servir Google s\'expliquen a la '
              f'<a href="{B.BASE}privacidad/">política de privadesa</a>.</p>'
              f'<h2>Llei aplicable</h2><p>Aquest web es regeix per la llei espanyola, inclosa la Llei 34/2002 de serveis de la '
              f'societat de la informació.</p>', date)

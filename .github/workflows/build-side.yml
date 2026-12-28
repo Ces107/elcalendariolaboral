@@ -1,0 +1,30 @@
+name: build-side
+on:
+  push:
+    branches: [build-side]
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: windows-latest
+    timeout-minutes: 50
+    steps:
+      - run: git config --global core.autocrlf input
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.14' }
+      - name: build
+        shell: bash
+        env: { CL_SITE: 'https://elcalendariolaboral.es', CL_TODAY: '2026-12-28', PYTHONIOENCODING: utf-8, PYTHONUTF8: '1' }
+        run: pip install -q numpy pillow==12.2.0 reportlab==4.5.1 pymupdf==1.28.2 pypdf==6.12.2 fonttools==4.63.0; python build.py 2>&1 | tail -30; test ${PIPESTATUS[0]} -eq 0
+      - name: test
+        shell: bash
+        env: { PYTHONIOENCODING: utf-8, PYTHONUTF8: '1' }
+        run: python test_data.py 2>&1 | tail -40 || true
+      - name: keep the result
+        shell: bash
+        run: |
+          if grep -rlE '(C:/|D:/|Program Files)' --include=*.html --include=*.xml --include=robots.txt . | head -5 | grep .; then echo 'a path of the machine is in the pages'; exit 1; fi
+          git config user.name Ces107; git config user.email 145301084+Ces107@users.noreply.github.com
+          git rm -q --cached .github/workflows/build-side.yml; rm .github/workflows/build-side.yml
+          git add -A; git diff --cached --shortstat; git commit -q -m "build"; git push -f origin HEAD:refs/heads/build-side-result

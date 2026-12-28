@@ -35,7 +35,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 PUBLISHED = "2026-11-17"   # first publication of the six pages; bump nothing here for data refreshes
-BYLINE = "Redacción de elcalendariolaboral.es"
+BYLINE = "Cesio"
 HUB = "analisis/"
 ET_URL = "https://www.boe.es/buscar/act.php?id=BOE-A-2015-11430"
 OG = "og/espana.png"
@@ -519,7 +519,7 @@ def upd_date(S):
 
 def byline(S):
     u = upd_date(S)
-    return (f'<p class="upd">{E(BYLINE)} · Publicado: {tm(PUBLISHED, B.dmy(PUBLISHED))} · Actualizado: {tm(u, B.dmy(u))}'
+    return (f'<p class="upd">Hecho por <a href="{B.BASE}sobre/">{E(BYLINE)}</a> · Publicado: {tm(PUBLISHED, B.dmy(PUBLISHED))} · Actualizado: {tm(u, B.dmy(u))}'
             f' · Datos de festivos locales a {tm(S["upd27"], B.dmy(S["upd27"]))}</p>')
 
 
@@ -681,13 +681,14 @@ def page_repeated(S):
         f'<b>Límites.</b> El ranking cambia a medida que se publican más boletines. Hoy faltan comunidades enteras '
         f'({few(pend, 6)}) y provincias sueltas de otras ({few(pend_prov, 4)}), así que las fiestas habituales de esas zonas todavía no pesan en el ranking. '
         f'Tampoco contamos los días que solo valen en una pedanía o un núcleo del municipio.' if pend else
-        '<b>Límites.</b> Tampoco contamos los días que solo valen en una pedanía o un núcleo del municipio.',
+        '<b>Límites.</b> No contamos los días que solo valen en una pedanía o un núcleo del municipio.',
     )
     meth = method_box([
         f'<b>Datos:</b> fiestas locales de 2027 de {num(len(S["ok"]))} municipios con publicación oficial (boletín o acuerdo publicado por el '
         f'ayuntamiento), datos a {dy(S["upd27"])}. Cada municipio enlaza a su boletín en su propia página.',
         f'<b>Qué contamos:</b> los días que valen en todo el término municipal. Los días de una sola parroquia, pedanía o núcleo '
-        f'quedan fuera ({pl(sum(1 for x in S["use"] if x["A"]["loc"] or x["A"]["part"]), "municipio tiene", "municipios tienen")} alguno).',
+        f'quedan fuera ({pl(sum(1 for x in S["use"] if x["A"]["loc"] or x["A"]["part"]), "municipio tiene", "municipios tienen")} alguno). '
+        f'En {num(sum(1 for x in S["use"] if not x["A"]["wide"]))} municipios no hay ningún día común a todo el término y por eso no entran en la tabla.',
         f'<b>Excluidos:</b> {pl(len(S["multi"]), "municipio", "municipios")} cuyo boletín reparte más de dos días por parroquias, sin una pareja común '
         f'a todo el municipio ({few((E(x["name"]) for x in S["multi"]), 6)}).' if S["multi"] else "",
         '<b>Nombres:</b> tal como los imprime el boletín. Para la tabla de santos unimos las variantes en otras lenguas y las fórmulas '

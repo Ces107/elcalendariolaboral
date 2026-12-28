@@ -173,14 +173,17 @@ def dates_of(x):
 def notes_official(x, f, p, st, rname):
     items = []
     wide = f["wide"]
-    for h in wide:
-        items.append(f'<b>{B.dlong(h["date"]).capitalize()}:</b> {effect(h, f)}.')
+    effs = [effect(h, f) for h in wide]
+    if len(wide) == 2 and effs[0] == effs[1] and effs[0].startswith(("puente", "fin de semana largo")):  # one break, one line
+        items.append(f'<b>{B.dlong(wide[0]["date"]).capitalize()} y {B.dlong(wide[1]["date"])}:</b> {effs[0]}.')
+    else:
+        items += [f'<b>{B.dlong(h["date"]).capitalize()}:</b> {e}.' for h, e in zip(wide, effs)]
     for h in wide:
         sh = [y for y in st["by_date"].get(h["date"], []) if y is not x]
         if sh:
             ex = by_pop(sh)[:3]
             items.append(f'<b>El {B.dm(h["date"])} en {E(p["name"])}:</b> también es fiesta local en {len(sh)} '
-                         f'municipio{"s" if len(sh) != 1 else ""} más, como {join(link(y) for y in ex)}.')
+                         f'municipio{"s" if len(sh) != 1 else ""} más{", como" if len(sh) > 3 else ":"} {join(link(y) for y in ex)}.')
         else:
             items.append(f'<b>El {B.dm(h["date"])} en {E(p["name"])}:</b> ningún otro municipio con fecha publicada lo tiene.')
     mine = sorted(h["date"] for h in wide)
