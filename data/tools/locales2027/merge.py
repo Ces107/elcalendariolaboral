@@ -18,7 +18,7 @@ import common
 W = common.workdir_from_argv()
 WRITE = "--write" in sys.argv
 BASE = "--base" in sys.argv
-UPDATED = "2026-12-05"
+UPDATED = "2026-12-28"
 OUT = os.path.join(common.REPO, "data", "locales-2027-all.json")
 OLD = os.path.join(common.REPO, "data", "locales-2027.json")
 PROV_CODE = {v[0]: k for k, v in common.PROVINCES.items()}
@@ -57,6 +57,7 @@ def pub_from_title(title):
 
 sources = {}
 munis = {}
+no_dates = {}  # INE code -> {why, source}: municipalities whose bulletin is out and gives them no days
 log = []
 
 
@@ -71,6 +72,9 @@ def put(key, entry, origin):
         if rank(entry) <= rank(old):
             log.append(f"keep {key} from {old['source']} over {entry['source']}")
             return
+        names = {h["date"]: h.get("name") for h in old["holidays"]} if a == b else {}
+        for h in entry["holidays"]:  # same days, printed without names by the bulletin: keep the names the council gave
+            h["name"] = h.get("name") or names.get(h["date"])
         log.append(f"replace {key}: {old['source']} -> {entry['source']} ({origin})")
     munis[key] = entry
 
@@ -80,12 +84,14 @@ if BASE:
     prev = json.load(open(OUT, encoding="utf-8"))
     sources.update(prev["sources"])
     munis.update(prev["municipios"])
+    no_dates.update(prev.get("no_dates", {}))
 
 # 1) parsed bulletins / council agreements
 for path in sorted(glob.glob(os.path.join(W, "parsed", "*.json"))):
     p = json.load(open(path, encoding="utf-8"))
     sid = p["id"]
     sources[sid] = {"title": p["title"], "url": p["url"], "published": p.get("published")}
+    no_dates.update({c: {"why": why, "source": sid} for c, why in p.get("no_dates", {}).items()})
     for r in p["rows"]:
         src = sid
         if r.get("source_url"):  # one file holding several council sources
@@ -156,7 +162,9 @@ for reg in sorted(regions):
 print("total", len(munis), "of", len(ine.by_code))
 for x in log:
     print(x)
-used = {e["source"] for e in munis.values()}
+no_dates = {c: v for c, v in sorted(no_dates.items()) if c not in munis}  # days from the council or a later bulletin win
+used = {e["source"] for e in munis.values()} | {v["source"] for v in no_dates.values()}
+print("bulletin out, no days:", len(no_dates))
 sources = {k: v for k, v in sorted(sources.items()) if k in used}
 
 doc = {
@@ -169,6 +177,9 @@ doc = {
     "status_values": {"boletin": "publicado en boletín oficial",
                       "ayuntamiento": "acuerdo publicado por el ayuntamiento, pendiente de boletín"},
     "sources": sources,
+    "no_dates_values": {"no_proposal": "el boletín dice que el ayuntamiento no comunicó sus fiestas",
+                        "blank": "el boletín nombra el municipio sin fechas", "absent": "el boletín no incluye el municipio"},
+    "no_dates": no_dates,
     "municipios": dict(sorted(munis.items())),
 }
 if WRITE:
