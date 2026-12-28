@@ -1044,8 +1044,8 @@ def page_publication(S):
         ps = sorted(partial, key=lambda v: v["ok"] / v["all"])
         part_txt = (f'Publicar no siempre es publicarlo todo. En {pl(len(partial), "provincia", "provincias")} con boletín, alguno de sus municipios '
                     f'aún no tiene días de 2027 en nuestros datos; los casos con más hueco son '
-                    f'{few((f"{pn(v)} ({num(v["ok"])} de {num(v["all"])})" for v in ps), 4)}. O el boletín no da días para esos '
-                    f'municipios, o nuestra lectura aún no los recoge; mientras tanto sus páginas lo dicen y muestran 2026 '
+                    f'{few((f"{pn(v)} ({num(v["ok"])} de {num(v["all"])})" for v in ps), 4)}. El boletín no da sus días: el '
+                    f'ayuntamiento no los comunicó o el municipio no aparece en la lista. Sus páginas lo dicen y muestran 2026 '
                     f'como referencia.')
     mean = guide(
         '<b>Qué significa para ti.</b> Si tu ' + ("provincia está pendiente" if pending else "municipio no tiene fecha") +

@@ -162,6 +162,9 @@ for reg in sorted(regions):
 print("total", len(munis), "of", len(ine.by_code))
 for x in log:
     print(x)
+for c, v in no_dates.items():  # the council publishes its days, the bulletin came out without them: the page says both
+    if c in munis and munis[c]["status"] == "ayuntamiento":
+        munis[c]["bulletin"] = v
 no_dates = {c: v for c, v in sorted(no_dates.items()) if c not in munis}  # days from the council or a later bulletin win
 used = {e["source"] for e in munis.values()} | {v["source"] for v in no_dates.values()}
 print("bulletin out, no days:", len(no_dates))
@@ -178,7 +181,8 @@ doc = {
                       "ayuntamiento": "acuerdo publicado por el ayuntamiento, pendiente de boletín"},
     "sources": sources,
     "no_dates_values": {"no_proposal": "el boletín dice que el ayuntamiento no comunicó sus fiestas",
-                        "blank": "el boletín nombra el municipio sin fechas", "absent": "el boletín no incluye el municipio"},
+                        "blank": "el boletín nombra el municipio sin fechas", "absent": "el boletín no incluye el municipio",
+                        "old_year": "el boletín da sus fechas con el año 2026"},
     "no_dates": no_dates,
     "municipios": dict(sorted(munis.items())),
 }

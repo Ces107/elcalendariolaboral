@@ -104,7 +104,7 @@ def write(b, data, fix):
     trs = "".join(f'<tr><th scope="row">{E(c)}</th><td>{by_reg_ok[c]}</td><td>{by_reg_all[c]}</td></tr>'
                   for c in sorted(by_reg_all))
     cols = [("ine", "Código INE de 5 cifras del municipio"), ("municipio, provincia, comunidad", "Nombres en castellano"),
-            ("estado", "«boletín oficial» o «acuerdo del ayuntamiento» (pendiente de boletín)"),
+            ("estado", "«boletín oficial» o «acuerdo del ayuntamiento» (no está en el boletín)"),
             ("fecha_1 … fecha_3, nombre_1 … nombre_3", "Festivos locales de todo el municipio (AAAA-MM-DD) y su nombre, si el documento lo da"),
             ("solo_parte_del_municipio", "Días que el documento limita a una parroquia, pedanía o localidad"),
             ("nota", "Aviso cuando el documento no da dos fechas para todo el municipio o añade días por localidad"),
@@ -114,7 +114,7 @@ def write(b, data, fix):
     title = "Datos abiertos: festivos locales 2027 por municipio (CSV)"
     desc = f"Descarga gratis los festivos locales de 2027 de {len(rows)} municipios, con el boletín oficial de cada uno. Licencia CC BY 4.0."
     lead = (f'<p class="lead">Un archivo CSV con los festivos locales de 2027 de <b>{len(rows)} municipios</b> ({n_boe} con boletín oficial y '
-            f'{n_ayto} con el acuerdo del pleno publicado por el ayuntamiento), de los {total} de España. Cada fila enlaza el documento '
+            f'{n_ayto} con los días que publica su ayuntamiento), de los {total} de España. Cada fila enlaza el documento '
             f'oficial de donde sale. Actualizado el {B.dmy(upd)}.</p>')
     dl = (f'<p><a class="btn p" href="{B.ASSETS}{PATH}{CSV_NAME}" download>Descargar el CSV ({len(rows)} filas)</a></p>')
     sections = [
@@ -123,7 +123,7 @@ def write(b, data, fix):
                   f'Google Sheets o cualquier lenguaje de programación.</p>'),
         B.section("columnas", "Columnas", f'<table class="tbl"><tbody>{cols_tr}</tbody></table>'),
         B.section("cobertura", "Cobertura por comunidad",
-                  f'<p>Solo hay fila cuando existe una publicación oficial. Los demás municipios están pendientes de su boletín, o el boletín no trae sus fechas, y '
+                  f'<p>Solo hay fila cuando existe una publicación oficial. En los demás municipios el boletín no trae sus fechas, y '
                   f'no se rellenan con fechas de prensa ni del año anterior.</p>'
                   f'<div class="tw"><table class="tbl"><thead><tr><th>Comunidad</th><th>Con datos de 2027</th><th>Municipios</th></tr></thead>'
                   f'<tbody>{trs}</tbody></table></div>'),

@@ -415,7 +415,8 @@ def hub_locales(loc, regions, cities):
         a_ok, a_pen = (m_ok, m_all - m_ok) if m_all else (n_pub, n_pen)
         nod = sum(1 for x in cat["munis"] if x["nod"])
         lead = guia.lead(f'{a_ok} municipios tienen ya sus <b>festivos locales de 2027</b> en un documento oficial. '
-                         + (f'En {nod} el boletín no trae fecha. ' if nod else "") + f'{a_pen - nod} siguen pendientes y no les ponemos fecha hasta que salga en el boletín o en el acuerdo del pleno.')
+                         + (f'En {nod} el boletín no trae fecha. ' if nod else "") + (f'{a_pen - nod} siguen pendientes y no les ponemos fecha hasta que salga en el boletín o en el acuerdo del pleno.'
+                            if a_pen - nod else "No les ponemos fecha hasta que salga en un documento oficial."))
         provs = [p for p in cat["provs"] if p["path"] and p["munis"]]
         if provs:  # every province page: the way to the other 8,000 municipalities
             li = "".join(f'<li><a href="{B.BASE}{p["path"]}">{E(p["label"])}</a> <span class="m">{sum(1 for x in p["munis"] if x["ok"])}'

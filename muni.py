@@ -210,6 +210,8 @@ def catalogue():
         x["ok"] = x["status"] in OFFICIAL
         nd = ((all27 or {}).get("no_dates") or {}).get(m["ine"])  # its bulletin is out and gives it no days: not "pending"
         x["nod"] = {"why": nd["why"], "src": cat["src27"].get(nd["source"]) or {}} if nd and not x["ok"] else None
+        nb = (e or {}).get("bulletin")  # days from the council; its bulletin is out and does not carry them
+        x["nob"] = cat["src27"].get(nb["source"]) if nb and x["status"] == "ayuntamiento" else None
         cat["munis"].append(x)
         cat["by_ine"][m["ine"]] = x
         cat["by_path"][path] = x

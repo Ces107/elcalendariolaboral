@@ -237,6 +237,56 @@
    "url": "https://www.araba.eus/botha/Boletines/2026/116/2026_116_02851_C.pdf",
    "published": "2026-10-09"
   },
+  "councils-2026-12-28:abrera": {
+   "title": "Ajuntament d'Abrera. Festius locals per a l'any 2027",
+   "url": "https://www.ajuntamentabrera.cat/serveis/promocio-economica-comerc-i-turisme/festius-amb-obertura-comercial-autoritzada",
+   "published": null
+  },
+  "councils-2026-12-28:cabrera-de-mar": {
+   "title": "Ajuntament de Cabrera de Mar. Resultats de les votacions del Ple de 23-07-2026",
+   "url": "https://www.cabrerademar.cat/actualitat/noticies/resultats-votacions-ple-corporatiu-del-23-7-2026.html",
+   "published": "2026-07-23"
+  },
+  "councils-2026-12-28:capellades": {
+   "title": "Ajuntament de Capellades. El Ple aprova les festes locals per al 2027",
+   "url": "https://www.capellades.cat/actualitat/noticies/el-ple-aprova-les-festes-locals-per-al-2027.html",
+   "published": null
+  },
+  "councils-2026-12-28:les-franqueses-del-valles": {
+   "title": "Ajuntament de les Franqueses del Vallès. Calendari de dies festius 2027",
+   "url": "https://www.lesfranqueses.cat/municipi/calendari-de-dies-festius",
+   "published": null
+  },
+  "councils-2026-12-28:malgrat-de-mar": {
+   "title": "Ajuntament de Malgrat de Mar. Seu electrònica, calendari de dies festius 2027",
+   "url": "https://www.ajmalgrat.cat/informacio-oficial/informacio-de-la-seu-electronica",
+   "published": null
+  },
+  "councils-2026-12-28:manlleu": {
+   "title": "Ajuntament de Manlleu. Aprovat el calendari de festius del 2027 (22-07-2026)",
+   "url": "https://www.manlleu.cat/ope/actualitat/pln48/aprovat-el-calendari-de-festius-del-2027",
+   "published": "2026-07-22"
+  },
+  "councils-2026-12-28:moia": {
+   "title": "Ajuntament de Moià. Acta del Ple de 17 de juny de 2026",
+   "url": "https://www.moia.cat/web/wp-content/uploads/2026/10/20260819_Acta_Acta-ple_ACTA-DE-PLE-2026-0008-20260710_Acta-PLN_2026_6-de-17-de-juny-de-2026_.pdf",
+   "published": "2026-06-17"
+  },
+  "councils-2026-12-28:sant-vicenc-de-castellet": {
+   "title": "Ajuntament de Sant Vicenç de Castellet. Acta del Ple d'1 de juliol de 2026",
+   "url": "https://www.svc.cat/media/uploaded_files/normativa/ACTA_LOPD_PLE06-2026_1_JULIOL.pdf",
+   "published": "2026-07-01"
+  },
+  "councils-2026-12-28:vic": {
+   "title": "Ajuntament de Vic. Calendari escolar 2026-2027, amb les festes locals del 2027",
+   "url": "https://www.vic.cat/serveis/educacio/regidoria-deducacio-1/calendari-escolar-2026-27/calendari-escolar-26_27-1.pdf",
+   "published": "2026-07-31"
+  },
+  "councils-2026-12-28:vilanova-del-valles": {
+   "title": "Ajuntament de Vilanova del Vallès. Festius locals, any 2027",
+   "url": "https://www.vilanovadelvalles.cat/municipi/turisme/festius/locals",
+   "published": "2026-07-30"
+  },
   "doe-2026-207": {
    "title": "Resolución de 15 de octubre de 2026, de la Dirección General de Trabajo, por la que se hace público el calendario laboral oficial de fiestas locales para la Comunidad Autónoma de Extremadura durante el año 2027 (DOE núm. 207, 27-X-2026, 2026062650)",
    "url": "https://doe.juntaex.es/pdfs/doe/2026/2070o/26062650.pdf",
@@ -251,12 +301,189 @@
  "no_dates_values": {
   "no_proposal": "el boletín dice que el ayuntamiento no comunicó sus fiestas",
   "blank": "el boletín nombra el municipio sin fechas",
-  "absent": "el boletín no incluye el municipio"
+  "absent": "el boletín no incluye el municipio",
+  "old_year": "el boletín da sus fechas con el año 2026"
  },
  "no_dates": {
-  "08001": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
+  "03092": {
+   "why": "blank",
+   "source": "bop-alicante-210"
+  },
+  "04005": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "04046": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "04060": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "04070": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "04098": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "05025": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05038": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05051": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05058": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05063": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05070": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05079": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05080": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05081": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05083": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05096": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05103": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05106": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05116": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05119": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05125": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05131": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05136": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05141": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05148": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05151": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05154": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05160": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05192": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05200": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05211": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05213": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05226": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05232": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05233": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05235": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05236": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05246": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05247": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05249": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05251": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05256": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05260": {
+   "why": "absent",
+   "source": "bop-avila-129"
+  },
+  "05263": {
+   "why": "absent",
+   "source": "bop-avila-129"
   },
   "08002": {
    "why": "no_proposal",
@@ -274,15 +501,7 @@
    "why": "no_proposal",
    "source": "dogc-9816"
   },
-  "08029": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
   "08043": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
-  "08044": {
    "why": "no_proposal",
    "source": "dogc-9816"
   },
@@ -310,10 +529,6 @@
    "why": "no_proposal",
    "source": "dogc-9816"
   },
-  "08086": {
-   "why": "absent",
-   "source": "dogc-9816"
-  },
   "08087": {
    "why": "no_proposal",
    "source": "dogc-9816"
@@ -334,19 +549,7 @@
    "why": "no_proposal",
    "source": "dogc-9816"
   },
-  "08110": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
-  "08112": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
   "08122": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
-  "08138": {
    "why": "no_proposal",
    "source": "dogc-9816"
   },
@@ -406,10 +609,6 @@
    "why": "no_proposal",
    "source": "dogc-9816"
   },
-  "08262": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
   "08264": {
    "why": "no_proposal",
    "source": "dogc-9816"
@@ -434,17 +633,749 @@
    "why": "no_proposal",
    "source": "dogc-9816"
   },
-  "08298": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
-  "08902": {
-   "why": "no_proposal",
-   "source": "dogc-9816"
-  },
   "08903": {
    "why": "no_proposal",
    "source": "dogc-9816"
+  },
+  "09006": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09007": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09009": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09014": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09020": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09025": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09026": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09032": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09033": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09035": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09037": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09039": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09041": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09043": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09044": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09046": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09047": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09050": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09052": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09061": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09063": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09065": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09066": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09068": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09071": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09072": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09077": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09079": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09082": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09088": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09090": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09093": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09094": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09100": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09101": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09103": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09105": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09109": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09114": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09115": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09117": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09123": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09127": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09128": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09129": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09130": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09133": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09135": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09136": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09137": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09138": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09139": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09143": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09144": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09148": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09151": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09152": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09155": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09159": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09166": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09167": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09170": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09173": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09174": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09176": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09178": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09183": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09184": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09189": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09190": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09191": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09192": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09195": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09199": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09200": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09201": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09202": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09206": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09216": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09223": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09225": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09226": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09229": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09230": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09231": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09236": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09243": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09244": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09246": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09248": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09257": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09258": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09261": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09265": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09266": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09268": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09269": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09274": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09280": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09294": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09295": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09301": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09302": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09303": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09308": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09309": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09310": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09311": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09316": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09317": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09318": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09323": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09325": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09327": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09329": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09334": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09335": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09338": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09339": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09340": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09343": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09348": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09351": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09352": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09355": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09356": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09358": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09360": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09366": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09374": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09375": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09378": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09381": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09382": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09388": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09389": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09390": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09392": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09396": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09403": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09405": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09407": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09408": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09409": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09410": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09411": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09413": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09414": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09416": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09417": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09418": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09422": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09423": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09424": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09428": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09429": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09430": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09431": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09432": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09433": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09437": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09438": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09440": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09442": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09445": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09446": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09447": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09448": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09449": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09451": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09455": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09464": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09466": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09471": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09472": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09476": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09478": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09482": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09485": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09901": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "09902": {
+   "why": "absent",
+   "source": "bop-burgos-145"
+  },
+  "11003": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "11006": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "11036": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "16159": {
+   "why": "old_year",
+   "source": "bop-cuenca-130"
   },
   "17056": {
    "why": "no_proposal",
@@ -453,6 +1384,234 @@
   "17220": {
    "why": "no_proposal",
    "source": "dogc-9816"
+  },
+  "18015": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "18115": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "19209": {
+   "why": "absent",
+   "source": "bop-guadalajara-221"
+  },
+  "19239": {
+   "why": "absent",
+   "source": "bop-guadalajara-221"
+  },
+  "19243": {
+   "why": "absent",
+   "source": "bop-guadalajara-221"
+  },
+  "19285": {
+   "why": "absent",
+   "source": "bop-guadalajara-221"
+  },
+  "19289": {
+   "why": "absent",
+   "source": "bop-guadalajara-221"
+  },
+  "21048": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "21049": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "21056": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "22004": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22007": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22009": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22018": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22023": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22027": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22037": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22043": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22045": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22046": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22049": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22052": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22063": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22068": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22081": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22082": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22086": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22088": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22107": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22127": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22139": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22143": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22151": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22163": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22173": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22177": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22186": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22201": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22202": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22226": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22230": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22234": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22236": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22247": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22248": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22250": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22253": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22905": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "22908": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "24011": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24050": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24062": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24097": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24104": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24151": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24162": {
+   "why": "absent",
+   "source": "bop-leon-144"
+  },
+  "24902": {
+   "why": "absent",
+   "source": "bop-leon-144"
   },
   "25009": {
    "why": "no_proposal",
@@ -469,6 +1628,42 @@
   "25088": {
    "why": "blank",
    "source": "dogc-9816"
+  },
+  "26041": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26045": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26062": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26083": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26113": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26114": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26126": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26140": {
+   "why": "absent",
+   "source": "bor-160"
+  },
+  "26141": {
+   "why": "absent",
+   "source": "bor-160"
   },
   "28004": {
    "why": "no_proposal",
@@ -498,6 +1693,198 @@
    "why": "no_proposal",
    "source": "bocm-299"
   },
+  "34009": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34012": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34015": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34031": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34039": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34045": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34048": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34050": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34058": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34082": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34089": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34106": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34129": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34149": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34189": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34205": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34221": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34223": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34231": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34240": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34245": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34902": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "34903": {
+   "why": "no_proposal",
+   "source": "bop-palencia-83"
+  },
+  "37002": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37055": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37059": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37061": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37126": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37157": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37177": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37182": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37234": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37248": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37249": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37257": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37262": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37336": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "37363": {
+   "why": "absent",
+   "source": "bop-salamanca-129"
+  },
+  "40039": {
+   "why": "no_proposal",
+   "source": "bop-segovia-80"
+  },
+  "41001": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "41008": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "41013": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "41033": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "41061": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "41088": {
+   "why": "absent",
+   "source": "boja-2026-210"
+  },
+  "42011": {
+   "why": "absent",
+   "source": "bop-soria-81"
+  },
+  "42013": {
+   "why": "absent",
+   "source": "bop-soria-81"
+  },
+  "42024": {
+   "why": "absent",
+   "source": "bop-soria-81"
+  },
   "43032": {
    "why": "no_proposal",
    "source": "dogc-9816"
@@ -513,6 +1900,714 @@
   "43117": {
    "why": "no_proposal",
    "source": "dogc-9816"
+  },
+  "44001": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44003": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44004": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44005": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44008": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44009": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44014": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44016": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44019": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44020": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44021": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44022": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44024": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44027": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44034": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44036": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44039": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44041": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44043": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44045": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44047": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44055": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44056": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44059": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44060": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44062": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44065": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44074": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44075": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44076": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44085": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44087": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44088": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44092": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44096": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44097": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44100": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44101": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44105": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44106": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44107": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44110": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44111": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44113": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44120": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44126": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44129": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44130": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44131": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44136": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44137": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44138": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44141": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44142": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44149": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44150": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44152": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44154": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44156": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44158": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44159": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44169": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44173": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44175": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44176": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44177": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44178": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44179": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44183": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44184": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44185": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44194": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44198": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44199": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44200": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44201": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44204": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44205": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44207": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44211": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44218": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44219": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44223": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44226": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44235": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44236": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44243": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44250": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44256": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44258": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44260": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44261": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44262": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44263": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44264": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44266": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44267": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "44268": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "45080": {
+   "why": "absent",
+   "source": "bop-toledo-203"
+  },
+  "47015": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47021": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47025": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47028": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47032": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47034": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47040": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47079": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47163": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "47168": {
+   "why": "no_proposal",
+   "source": "bop-valladolid-129"
+  },
+  "49059": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49064": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49075": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49078": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49087": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49095": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49103": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49132": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49167": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49191": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49233": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49245": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49267": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "49270": {
+   "why": "absent",
+   "source": "bop-zamora-88"
+  },
+  "50005": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50010": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50020": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50028": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50035": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50036": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50039": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50040": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50055": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50070": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50077": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50080": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50082": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50085": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50088": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50096": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50106": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50110": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50116": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50134": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50139": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50148": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50149": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50161": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50173": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50176": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50183": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50185": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50188": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50191": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50192": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50197": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50198": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50204": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50210": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50214": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50215": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50216": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50220": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50227": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50228": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50238": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50258": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50261": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50265": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50266": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50269": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50274": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50275": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50277": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50278": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50279": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50282": {
+   "why": "absent",
+   "source": "boa-230"
+  },
+  "50289": {
+   "why": "absent",
+   "source": "boa-230"
   }
  },
  "municipios": {
@@ -15195,6 +17290,27 @@
    "status": "boletin",
    "source": "boib-2026-122"
   },
+  "08001": {
+   "name": "Abrera",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": null
+    },
+    {
+     "date": "2027-06-29",
+     "name": null
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:abrera",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
+  },
   "08003": {
    "name": "Alella",
    "province": "Barcelona",
@@ -15660,6 +17776,27 @@
    "status": "boletin",
    "source": "dogc-9816"
   },
+  "08029": {
+   "name": "Cabrera de Mar",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-02-08",
+     "name": null
+    },
+    {
+     "date": "2027-05-17",
+     "name": null
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:cabrera-de-mar",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
+  },
   "08030": {
    "name": "Cabrils",
    "province": "Barcelona",
@@ -15900,6 +18037,27 @@
      ]
     }
    ]
+  },
+  "08044": {
+   "name": "Capellades",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-02-06",
+     "name": "Santa Dorotea"
+    },
+    {
+     "date": "2027-08-16",
+     "name": "Festa Major"
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:capellades",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
   },
   "08045": {
    "name": "Capolat",
@@ -16633,6 +18791,70 @@
    "status": "boletin",
    "source": "dogc-9816"
   },
+  "08086": {
+   "name": "Les Franqueses del Vallès",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-05-07",
+     "name": "L'Ascensió"
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:les-franqueses-del-valles",
+   "localities": [
+    {
+     "name": "Bellavista",
+     "holidays": [
+      {
+       "date": "2027-07-02",
+       "name": "Festa Major"
+      }
+     ]
+    },
+    {
+     "name": "Corró d'Amunt",
+     "holidays": [
+      {
+       "date": "2027-07-10",
+       "name": "Festa Major"
+      }
+     ]
+    },
+    {
+     "name": "Marata",
+     "holidays": [
+      {
+       "date": "2027-07-31",
+       "name": "Festa Major"
+      }
+     ]
+    },
+    {
+     "name": "Llerona",
+     "holidays": [
+      {
+       "date": "2027-09-08",
+       "name": "Festa Major"
+      }
+     ]
+    },
+    {
+     "name": "Corró d'Avall",
+     "holidays": [
+      {
+       "date": "2027-09-17",
+       "name": "Festa Major"
+      }
+     ]
+    }
+   ],
+   "bulletin": {
+    "why": "absent",
+    "source": "dogc-9816"
+   }
+  },
   "08088": {
    "name": "La Garriga",
    "province": "Barcelona",
@@ -16954,6 +19176,27 @@
    "status": "boletin",
    "source": "dogc-9816"
   },
+  "08110": {
+   "name": "Malgrat de Mar",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-08-16",
+     "name": null
+    },
+    {
+     "date": "2027-12-07",
+     "name": null
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:malgrat-de-mar",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
+  },
   "08111": {
    "name": "Malla",
    "province": "Barcelona",
@@ -16970,6 +19213,27 @@
    ],
    "status": "boletin",
    "source": "dogc-9816"
+  },
+  "08112": {
+   "name": "Manlleu",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-03-25",
+     "name": "Dijous Sant"
+    },
+    {
+     "date": "2027-05-17",
+     "name": "Dilluns de Pasqua Granada"
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:manlleu",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
   },
   "08113": {
    "name": "Manresa",
@@ -17393,6 +19657,27 @@
    ],
    "status": "boletin",
    "source": "dogc-9816"
+  },
+  "08138": {
+   "name": "Moià",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-08-17",
+     "name": null
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:moia",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
   },
   "08139": {
    "name": "Mura",
@@ -19445,6 +21730,27 @@
    "status": "boletin",
    "source": "dogc-9816"
   },
+  "08262": {
+   "name": "Sant Vicenç de Castellet",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-01-22",
+     "name": "Festa Major d'Hivern"
+    },
+    {
+     "date": "2027-07-12",
+     "name": "Festa Major d'Estiu"
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:sant-vicenc-de-castellet",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
+  },
   "08263": {
    "name": "Sant Vicenç dels Horts",
    "province": "Barcelona",
@@ -20155,6 +22461,27 @@
    "status": "boletin",
    "source": "dogc-9816"
   },
+  "08298": {
+   "name": "Vic",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": "Dilluns de Pasqua Granada"
+    },
+    {
+     "date": "2027-07-05",
+     "name": "Sant Miquel dels Sants"
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:vic",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
+  },
   "08299": {
    "name": "Vilada",
    "province": "Barcelona",
@@ -20374,6 +22701,27 @@
    ],
    "status": "boletin",
    "source": "dogc-9816"
+  },
+  "08902": {
+   "name": "Vilanova del Vallès",
+   "province": "Barcelona",
+   "region": "cataluna",
+   "holidays": [
+    {
+     "date": "2027-05-17",
+     "name": "Aplec de Santa Quitèria"
+    },
+    {
+     "date": "2027-08-23",
+     "name": "Dilluns de Festa Major"
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:vilanova-del-valles",
+   "bulletin": {
+    "why": "no_proposal",
+    "source": "dogc-9816"
+   }
   },
   "08904": {
    "name": "Badia del Vallès",

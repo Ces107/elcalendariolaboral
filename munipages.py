@@ -258,13 +258,17 @@ def muni_page(x, cat, write):
                 f'{"son el" if len(wide) > 1 else "es el"} {join(ds)}. Con los {len(f["base"])} de {E(rname)}{isl}, '
                 f'{len(f["hols"])} festivos y {f["lab"]} días laborables.')
         items = notes_official(x, f, p, st, rname)
+        if x["nob"]:
+            items.insert(0, f'<b>Ojo:</b> {"los publica" if len(wide) > 1 else "lo publica"} el ayuntamiento, pero la lista oficial de la comunidad ya ha salido '
+                            f'y no {"los" if len(wide) > 1 else "lo"} trae. Confírmalo en el ayuntamiento antes de hacer planes.')
     elif ok:
         lead = (f'El boletín no fija para 2027 un festivo local común a todo {E(name)}: cada localidad tiene los suyos. '
                 f'Con los {len(f["base"])} de {E(rname)}{isl}, {f["blab"]} días laborables antes de los locales.')
         items = [f'<b>Puentes y días laborables</b> de esta página: con los festivos de {E(rname)}; los de cada localidad, abajo.']
     elif x["nod"]:
         why = {"no_proposal": f'sin los de {E(name)}: el ayuntamiento no los comunicó',
-               "blank": f'nombra {E(name)} sin sus fechas', "absent": f'no incluye {E(name)}'}[x["nod"]["why"]]
+               "blank": f'nombra {E(name)} sin sus fechas', "absent": f'no incluye {E(name)}',
+               "old_year": f'da los de {E(name)} con fechas de 2026'}[x["nod"]["why"]]
         lead = (f'El boletín oficial con los festivos locales de 2027 ya ha salido, pero {why}. Con los {len(f["base"])} festivos '
                 f'de {E(rname)}{isl}, {f["blab"]} días laborables antes de restar los locales.')
         items = ['<b>Para saber los días,</b> pregunta en el ayuntamiento.'] + notes_pending(x, f, p, st, rname)
@@ -283,7 +287,8 @@ def muni_page(x, cat, write):
 
     src = x["src27"] or {}
     if ok and src:
-        stt = " · acuerdo del ayuntamiento, pendiente del boletín" if x["status"] == "ayuntamiento" else ", según el boletín"
+        stt = (", según el ayuntamiento; no está en la lista de la comunidad" if x["nob"] else
+               " · acuerdo del ayuntamiento, pendiente del boletín" if x["status"] == "ayuntamiento" else ", según el boletín")
         s_html = (f'Locales: <a href="{E(src.get("url") or "")}" rel="noopener" title="{E(src.get("title", ""))}">'
                   f'{E(short_src(src.get("title"), "Ayuntamiento de " + name))}</a>{stt}')
     elif x["nod"]:
@@ -347,6 +352,15 @@ def muni_page(x, cat, write):
 
 # ---------------------------------------------------------------- province
 
+def nod_why(nod):
+    """Why the bulletin gives these municipalities no days, counted: only what the bulletin itself shows."""
+    c = Counter("no_proposal" if x["nod"]["why"] == "no_proposal" else "absent" if x["nod"]["why"] == "absent" else "bad" for x in nod)
+    s = [t for t in (f'{c["no_proposal"]} porque el ayuntamiento no comunicó sus días' if c["no_proposal"] else "",
+                     f'{c["absent"]} no {"aparecen" if c["absent"] != 1 else "aparece"} en la lista' if c["absent"] else "",
+                     f'{c["bad"]} {"aparecen" if c["bad"] != 1 else "aparece"} sin un día válido' if c["bad"] else "") if t]
+    return join(s).capitalize() + "." if s else ""
+
+
 def prov_page(p, cat, write):
     r = REG[p["region"]]
     st = prov_stats(p)
@@ -378,8 +392,7 @@ def prov_page(p, cat, write):
         items.append(f'<b>Días laborables</b> con los locales: de {st["labs"][0]} a {st["labs"][-1]} según el municipio '
                      f'(mediana {st["med"]}); {lab} con solo los festivos de {E(r["name"])}.')
     if nod:
-        items.append(f'<b>Sin fecha en el boletín:</b> {len(nod)} municipio{"s" if len(nod) != 1 else ""}, casi siempre porque el '
-                     f'ayuntamiento no comunicó sus días.')
+        items.append(f'<b>Sin fecha en el boletín:</b> {len(nod)} municipio{"s" if len(nod) != 1 else ""}. ' + nod_why(nod))
     if pend:
         y26 = sorted({(x["src26"] or {}).get("published") for x in munis if not x["ok"] and not x["nod"] and x["src26"]} - {None})
         items.append(f'<b>Pendientes:</b> {pend} municipio{"s" if pend != 1 else ""} sin fecha oficial para 2027'
