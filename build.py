@@ -1109,8 +1109,8 @@ def gcal_event(date, name, place):
     return f"https://calendar.google.com/calendar/render?{q}"
 
 
-def actions_html(ics_url, ics_name, title, gcal=None):
-    """Hero actions: Google Calendar, .ics, print, share. gcal: [(label, url)] for a menu of single events (municipio
+def actions_html(ics_url, ics_name, title, gcal=None, pdf=None):
+    """Hero actions: Google Calendar, the PDF (pdf: its key) or else the .ics, print, share. gcal: [(label, url)] for a menu of single events (municipio
     pages); default, the subscription to the same .ics (cid=webcal://…). Never next to an ad unit (the hero has none)."""
     webcal = f"webcal://{HOST}{ics_url}"
     if gcal:
@@ -1120,8 +1120,10 @@ def actions_html(ics_url, ics_name, title, gcal=None):
     else:
         g = (f'<a class="btn act" data-x="gc" href="https://calendar.google.com/calendar/r?cid={quote(webcal, safe="")}" rel="noopener" '
              f'target="_blank">{GCAL_I}<span>{t("gcal")}</span></a>')
-    return (f'<div class="acts">{g}'
-            f'<a class="btn act" data-x="dl" href="{ics_url}" download="{ics_name}">{DLOAD}<span>.ics</span></a>'
+    fn = f"calendario-laboral-2027-{pdf}.pdf"
+    file = (f'<a class="btn act" data-pdf="" href="{ASSETS}pdf/{pdf}/{fn}" download="{fn}" type="application/pdf">{DLOAD}<span>PDF</span></a>'
+            if pdf else f'<a class="btn act" data-x="dl" href="{ics_url}" download="{ics_name}">{DLOAD}<span>.ics</span></a>')
+    return (f'<div class="acts">{g}{file}'
             f'<button class="btn act" type="button" data-print>{PRINT_I}<span>{t("print")}</span></button>'
             f'<button class="btn act" type="button" data-share data-title="{E(title)}" data-copied="{E(t("copied"))}">{SHARE_I}'
             f'<span>{t("share")}</span></button></div>')
@@ -1223,7 +1225,7 @@ def app_main(data, r, city=None, hero_extra="", more="", cities=(), pending=(), 
             f'<option value="{o["slug"]}">{E(t("zone_general") if o["slug"] == "general" else o["name"])}</option>' for o in zone["options"])
         sel += f'<div class="field"><label for="zone">{t("island") if is_can else t("zone")}</label><select id="zone">{zopts}</select></div>'
     stats = stats_html([("c-n", tn("n_hol", n)), ("c-l", tn("n_lab", lab)), ("c-p", tn("n_pts", len(puentes(hols))))])
-    acts = actions_html(f'{ASSETS}ics/{key}.ics', f'{t("ics_file")}-{key}.ics', h1)
+    acts = actions_html(f'{ASSETS}ics/{key}.ics', f'{t("ics_file")}-{key}.ics', h1, pdf=key)
     ans, _, meta = lead.partition('<p class="upd">')
     meta = ('<p class="upd">' + meta if meta else "") + hero_extra
     hero = (f'<div class="hero wrap">{crumbs}{hero_grid(f"<h1>{E(h1)}</h1>{ans}", next_card(hols, prev=prev26(slug, city["zone"] if city else None, (city or {}).get("ref26") or ())) + stats + acts, meta)}'

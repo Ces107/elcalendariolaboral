@@ -135,8 +135,9 @@ def region_lead(r):
     nat = sum(1 for h in s["hols"] if h["kind"] == "n")
     own = s["n"] - nat
     extra = ", más la fiesta de cada isla y los 2 locales de cada municipio" if s["can"] else ", más los 2 locales de cada municipio"
-    return lead(f'{E(r["name"])} tiene <b>{s["n"]} festivos</b> laborales en 2027: {nat} comunes a toda España y {own} que '
-                f'elige la comunidad{extra}.')
+    days = [f'<b>{B.dm(h["date"])}</b>' for h in s["hols"] if h["kind"] == "r"]
+    return lead(f'{E(r["name"])} tiene <a href="#festivos"><b>{s["n"]} festivos</b></a> laborales en 2027: {nat} comunes a toda España y {own} que '
+                f'elige la comunidad{" (" + join(days) + ")" if days else ""}{extra}.')
 
 
 def home_lead():
@@ -150,7 +151,7 @@ def city_lead(x):
     h1, h2 = x["holidays"]
     nm = lambda h: "" if h["name"].startswith("Fiesta local") else f' ({E(h["name"])})'  # noqa: E731
     return lead(f'Festivos locales de {E(x["title_name"])} en 2027: <b>{dl(h1["date"])}</b>{nm(h1)} y '
-                f'<b>{dl(h2["date"])}</b>{nm(h2)}. Con los {x["boe"]} de {E(x["r"]["name"])}, {x["n"]} festivos en total.')
+                f'<b>{dl(h2["date"])}</b>{nm(h2)}. Con los {x["boe"]} de {E(x["r"]["name"])}, <a href="#festivos">{x["n"]} festivos en total</a>.')
 
 
 # ---------------------------------------------------------------- home

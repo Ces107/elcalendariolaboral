@@ -567,7 +567,8 @@ def home_page():
     hero = ('<div class="hero wrap">' + (B.lang_chip("", ["es", "ca"]) if CA else "")
             + B.hero_grid(f'<h1>{E(t("h1"))}</h1>{guia.home_lead() if ES else CAT.home_lead() if CA else ""}{B.search_box("q-home", big=True)}'
                           f'<div class="pickers">{B.region_select(None)}{B.home_city_select()}</div>',
-                          B.next_card(nat, prev=B.prev26()) + stats,
+                          B.next_card(nat, prev=B.prev26()) + stats + (
+                              f'<div class="acts"><a class="btn act" href="{B.BASE}calendario-laboral-2027-pdf/">{B.PRINT_I}<span>Calendario 2027 para imprimir (PDF)</span></a></div>' if ES else ""),
                           f'<p class="ctx">{E(n_regions)} · <a href="{DATA["source"]["url"]}" rel="noopener">{t("data_source")}</a></p>{upd}')
             + '</div>')
     cal_sec = B.section("calendario", t("h_cal"), B.legend_html(["n"]) + B.year_html(nat), B.tools_html(), "cal")

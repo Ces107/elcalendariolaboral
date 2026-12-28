@@ -1,4 +1,5 @@
-"""Ten Catalan municipalities that Ordre EMT/252/2026 (DOGC 9816) leaves without days, whose council publishes them itself (28-12-2026).
+"""Municipalities that their bulletin leaves without days, whose council publishes them itself (28-12-2026): ten of the
+DOGC 9816 (Ordre EMT/252/2026) and Pedrola (BOA 230).
 
 python -I councils_2026-12-28.py <W>   writes <W>/parsed/councils-2026-12-28.json; then merge.py <W> --base --write
 
@@ -43,6 +44,8 @@ ROWS = [
     ("08029", "Cabrera de Mar", "Ajuntament de Cabrera de Mar. Resultats de les votacions del Ple de 23-07-2026", "2026-07-23",
      "https://www.cabrerademar.cat/actualitat/noticies/resultats-votacions-ple-corporatiu-del-23-7-2026.html",
      [d("02-08"), d("05-17")]),
+    ("50204", "Pedrola", "Ayuntamiento de Pedrola. Acta del Pleno de 29 de septiembre de 2026", "2026-09-29",
+     "https://www.pedrola.es/wp-content/uploads/2026/10/29-09-2026.pdf", [d("01-20"), d("10-11")]),
     ("08086", "Les Franqueses del Vallès", "Ajuntament de les Franqueses del Vallès. Calendari de dies festius 2027", None,
      "https://www.lesfranqueses.cat/municipi/calendari-de-dies-festius", [d("05-07", "L'Ascensió")]),
 ]

@@ -21,7 +21,8 @@ def school_file(slug):
 
 def entries(data, cities, school_slugs=()):
     """[(file, page path, label, holidays or None)]: every PDF the build writes."""
-    out = []
+    nat = [h for h in B.region_holidays(data, "madrid") if h["kind"] == "n"]
+    out = [(file_of("espana", k), "", f"España · {lab}", nat) for k, lab in KINDS]
     for r in data["regions"]:
         slug = r["slug"]
         keys = [(slug, r["name"], B.region_holidays(data, slug))]
@@ -61,7 +62,7 @@ def write_page(data, write, cities):
         blocks.append(f'<section class="sec" id="{slug}" aria-labelledby="h-{slug}"><div class="sec-h"><h2 id="h-{slug}">'
                       f'<a href="{B.BASE}{slug}/">{E(r["name"])}</a></h2></div>'
                       f'<table class="tbl hub"><tbody>{"".join(rows)}</tbody></table></section>')
-    h1 = "Calendario laboral 2027 PDF"
+    h1 = "Calendario laboral 2027 para imprimir (PDF)"
     title = B.pick(60, "Calendario laboral 2027 PDF para imprimir, por comunidad", "Calendario laboral 2027 PDF para imprimir")
     desc = B.pick(155, f"Calendario laboral 2027 en PDF para imprimir: A4 horizontal, vertical y mensual de las 19 comunidades "
                        f"y {len(cities)} ciudades con sus festivos locales. Según el BOE.",
@@ -69,9 +70,11 @@ def write_page(data, write, cities):
     crumbs = [(B.t("spain"), ""), (h1, PATH)]
     chips = "".join(f'<li><a href="#{r["slug"]}">{E(r["name"])}</a></li>' for r in data["regions"])
     src = data["source"]
-    ctx = f'<p class="ctx">{n_files} PDF · A4 · <a href="{src["url"]}" rel="noopener">{src["id"]}</a></p>'
+    spain = "".join(f'<li><a href="{B.ASSETS}{file_of("espana", k)}" type="application/pdf"><b>{lab}</b>{d}</a></li>'
+                    for (k, lab), d in zip(KINDS, ("un año, A4", "un año, A4", "un mes por hoja")))
+    ctx = f'<p class="lead">Toda España, con los 9 festivos comunes. Con los de tu comunidad o tu ciudad, más abajo.</p><p class="ctx">{n_files} PDF · A4 · <a href="{src["url"]}" rel="noopener">{src["id"]}</a></p>'
     main = (f'<div class="hero wrap">{B.crumbs_html(crumbs)}<h1>{E(h1)}</h1>{ctx}</div>'
-            f'<div class="wrap body narrow">{B.section("comunidades", B.t("pick_region"), f"<ul class=chips>{chips}</ul>")}'
+            f'<div class="wrap body narrow"><ul class="stats pdf3">{spain}</ul>{B.section("comunidades", B.t("pick_region"), f"<ul class=chips>{chips}</ul>")}'
             f'{"".join(blocks[:3])}{B.ad("hub", topic="pdf")}{"".join(blocks[3:])}</div>')
     docs = {"@type": "ItemList", "name": h1, "numberOfItems": len(data["regions"]), "itemListElement": [
         {"@type": "ListItem", "position": k + 1, "name": f'Calendario laboral 2027 {r["name"]} PDF',

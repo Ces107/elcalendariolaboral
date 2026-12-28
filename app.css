@@ -684,3 +684,7 @@ select:disabled { opacity: .6; cursor: default; }
 .cb-i:focus { border-color: var(--brand); }
 @media (pointer: coarse) { .cb-i, .dd-q { font-size: 16px; } .cb-l [role="option"] { min-height: 44px; } }
 @media print { .cb-l, .dd-q { display: none !important; } }
+@media (max-width: 400px) { .stats li { padding: 9px 8px; } .stats b { font-size: 18px; letter-spacing: -.02em; } }
+.pdf3 { max-width: 560px; margin: 4px 0 24px; }
+.pdf3 a { display: block; margin: -9px -10px; padding: 11px 10px; text-decoration: none; color: var(--mut); }
+.pdf3 b { font-size: 16px; color: var(--brand); text-decoration: underline; }

@@ -156,8 +156,9 @@ def region_lead(r):
     own = s["n"] - nat
     sj, pl = subj(r)
     extra = ", més la festa de cada illa i els 2 locals de cada municipi" if s["can"] else ", més els 2 locals de cada municipi"
-    return guia.lead(f'{E(sj)} {"tenen" if pl else "té"} <b>{s["n"]} festius</b> laborals el 2027: {nat} de comuns a tot Espanya '
-                     f'i {own} de propis{extra}.')
+    days = [f'<b>{B.dm(h["date"])}</b>' for h in s["hols"] if h["kind"] == "r"]
+    return guia.lead(f'{E(sj)} {"tenen" if pl else "té"} <a href="#festivos"><b>{s["n"]} festius</b></a> laborals el 2027: {nat} de comuns a tot Espanya '
+                     f'i {own} de propis{" (" + join(days) + ")" if days else ""}{extra}.')
 
 
 def _zone_note(slug):
@@ -469,7 +470,7 @@ def city_lead(x):
     h1, h2 = x["holidays"]
     return guia.lead(f'Festius locals {de(x["title_name"])} el 2027: <b>{B.dlong(h1["date"])}</b>{E(paren(h1))} i '
                      f'<b>{B.dlong(h2["date"])}</b>{E(paren(h2))}. Amb els {x["boe"]} {rn(x["r"])["region_of"]}, '
-                     f'{x["n"]} festius en total.')
+                     f'<a href="#festivos">{x["n"]} festius en total</a>.')
 
 
 def city_notes(x, cities):
@@ -727,7 +728,7 @@ def muni_page(x, cat, write, REG, UPDATED):
         loc_html = f'<h3 class="h3">Només a cada localitat</h3><ul class="links">{li}</ul>'
     src = x["src27"] or {}
     if ok and src:
-        stt = (", segons l'ajuntament; no és a la llista de la Generalitat" if x["nob"] else
+        stt = (" (l'ordre de la Generalitat no els inclou)" if x["nob"] else
                " · acord de l'ajuntament, pendent del butlletí" if x["status"] == "ayuntamiento" else ", segons el butlletí")
         s_html = (f'Locals: <a href="{E(src.get("url") or "")}" rel="noopener" title="{E(src.get("title", ""))}">'
                   f'{E(short_src(src.get("title"), "Ajuntament " + de(name)))}</a>{stt}')

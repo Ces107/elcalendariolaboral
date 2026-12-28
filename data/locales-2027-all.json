@@ -272,6 +272,11 @@
    "url": "https://www.moia.cat/web/wp-content/uploads/2026/10/20260819_Acta_Acta-ple_ACTA-DE-PLE-2026-0008-20260710_Acta-PLN_2026_6-de-17-de-juny-de-2026_.pdf",
    "published": "2026-06-17"
   },
+  "councils-2026-12-28:pedrola": {
+   "title": "Ayuntamiento de Pedrola. Acta del Pleno de 29 de septiembre de 2026",
+   "url": "https://www.pedrola.es/wp-content/uploads/2026/10/29-09-2026.pdf",
+   "published": "2026-09-29"
+  },
   "councils-2026-12-28:sant-vicenc-de-castellet": {
    "title": "Ajuntament de Sant Vicenç de Castellet. Acta del Ple d'1 de juliol de 2026",
    "url": "https://www.svc.cat/media/uploaded_files/normativa/ACTA_LOPD_PLE06-2026_1_JULIOL.pdf",
@@ -2522,10 +2527,6 @@
    "source": "boa-230"
   },
   "50198": {
-   "why": "absent",
-   "source": "boa-230"
-  },
-  "50204": {
    "why": "absent",
    "source": "boa-230"
   },
@@ -153384,6 +153385,27 @@
    ],
    "status": "boletin",
    "source": "boa-230"
+  },
+  "50204": {
+   "name": "Pedrola",
+   "province": "Zaragoza",
+   "region": "aragon",
+   "holidays": [
+    {
+     "date": "2027-01-20",
+     "name": null
+    },
+    {
+     "date": "2027-10-11",
+     "name": null
+    }
+   ],
+   "status": "ayuntamiento",
+   "source": "councils-2026-12-28:pedrola",
+   "bulletin": {
+    "why": "absent",
+    "source": "boa-230"
+   }
   },
   "50205": {
    "name": "Las Pedrosas",

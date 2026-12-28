@@ -311,12 +311,25 @@ def zone_source(data, slug):
     return m.group(1) if m else "boletín autonómico"
 
 
+def write_spain(data):
+    """The three PDFs with only the days common to all of Spain."""
+    fonts()
+    src = data["source"]
+    nat = [h for h in B.region_holidays(data, "madrid") if h["kind"] == "n"]
+    ttl, sub = "Calendario laboral 2027 de España", f"{len(nat)} festivos comunes a toda España · faltan los de tu comunidad y los locales"
+    boe = f'Fuente: {src["id"]} ({src["boe"]})'
+    for kind, portrait in (("", False), ("-vertical", True)):
+        annual(file_of("espana", kind), ttl, sub, nat, ["n"], boe, "", portrait)
+    monthly(file_of("espana", "-mensual"), ttl, sub, nat, ["n"], boe, "")
+    return [(file_of("espana", k), "", k or "-horizontal", "España", nat) for k in ("", "-vertical", "-mensual")]
+
+
 def write_all(data, cities, progress=print):
     """Every PDF. Returns [(file path, page path, kind, label, hols)] for the hub and the tests."""
     fonts()
     src = data["source"]
     boe = f'Fuente: {src["id"]} ({src["boe"]})'
-    out = []
+    out = write_spain(data)
     regions = data["regions"]
     for r in regions:
         slug = r["slug"]

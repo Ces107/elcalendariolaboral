@@ -287,9 +287,9 @@ def muni_page(x, cat, write):
 
     src = x["src27"] or {}
     if ok and src:
-        stt = (", según el ayuntamiento; no está en la lista de la comunidad" if x["nob"] else
+        stt = (" (la lista oficial no los trae)" if x["nob"] else
                " · acuerdo del ayuntamiento, pendiente del boletín" if x["status"] == "ayuntamiento" else ", según el boletín")
-        s_html = (f'Locales: <a href="{E(src.get("url") or "")}" rel="noopener" title="{E(src.get("title", ""))}">'
+        s_html = (f'{"Locales, según el" if x["nob"] else "Locales:"} <a href="{E(src.get("url") or "")}" rel="noopener" title="{E(src.get("title", ""))}">'
                   f'{E(short_src(src.get("title"), "Ayuntamiento de " + name))}</a>{stt}')
     elif x["nod"]:
         s_html = (f'Locales 2027: sin fecha en el <a href="{E(x["nod"]["src"].get("url", ""))}" rel="noopener" '
