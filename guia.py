@@ -545,7 +545,7 @@ def doc_page(write, path, title, desc, h1, body, date):
 def trust_pages(write, cities, loc):
     src = P.DATA["source"]
     mail = f'<a href="mailto:{B.EMAIL}">{B.EMAIL}</a>'
-    date = max(B.CONTENT_UPDATED, "2026-11-10")  # owner line, counts and the cookies page changed on 10 Nov 2026
+    date = max(B.CONTENT_UPDATED, "2026-12-28")  # owner line and counts changed on 28 Dec 2026
     import muni
     n_pub = sum(1 for x in muni.catalogue()["munis"] if x["ok"]) or len(cities)
     n_all = len(muni.catalogue()["munis"])
@@ -553,7 +553,7 @@ def trust_pages(write, cities, loc):
              "El Calendario Laboral es una web independiente: festivos 2027 sacados del BOE y de los boletines oficiales, "
              "con la fuente al lado de cada fecha.",
              "Quién hace esta web",
-             f'<p>El Calendario Laboral es una web independiente hecha en Valencia (España). No es una web oficial ni '
+             f'<p>El Calendario Laboral es una web de <a href="https://cesio.es/" rel="noopener">Cesio</a>, un proyecto independiente hecho en Valencia (España). No es una web oficial ni '
              f'depende de ninguna administración.</p>'
              f'<h2>De dónde salen los datos</h2><ul>'
              f'<li><b>Festivos nacionales y de cada comunidad:</b> la resolución del BOE '
@@ -570,8 +570,9 @@ def trust_pages(write, cities, loc):
              f'<li><b>Municipios cercanos:</b> distancia entre las coordenadas de cada municipio de '
              f'<a href="https://www.wikidata.org/" rel="noopener">Wikidata</a> (CC0).</li>'
              f'</ul><h2>Cómo trabajamos</h2><ul>'
-             f'<li>Cada fecha se copia del documento oficial y se enlaza. Si un dato no está publicado, ponemos «pendiente de '
-             f'publicación oficial» y no adelantamos fechas de prensa ni del año anterior.</li>'
+             f'<li>Cada fecha se copia del documento oficial y se enlaza. Si un dato no está publicado, lo decimos '
+             f'en su página y no adelantamos fechas de prensa ni del año anterior.</li>'
+             f'<li>Un programa hace con esas fechas los calendarios, las cuentas y las páginas de cada municipio.</li>'
              f'<li>Los puentes, días laborables y planes de vacaciones se calculan con esas fechas; la regla está en '
              f'<a href="{B.BASE}puentes/">puentes 2027</a>.</li>'
              f'<li>De noviembre a enero, cuando salen los festivos locales, revisamos los boletines con frecuencia. Cada página '
@@ -579,8 +580,8 @@ def trust_pages(write, cities, loc):
              f''
              f'<h2>Errores y avisos</h2><p>Si ves una fecha mal o tu municipio ya publicó sus festivos, escribe a {mail} con el '
              f'enlace al boletín o al acuerdo del pleno. Lo comprobamos con la fuente y lo corregimos.</p>'
-             f'<h2>Cómo se paga</h2><p>Con publicidad de Google AdSense, cuando está activa en el sitio. Sin anuncios la '
-             f'web sigue igual: es un proyecto independiente que se mantiene por cuenta propia. La publicidad no cambia ningún dato. No hay cuentas ni registro: lo que eliges se guarda solo en tu navegador '
+             f'<h2>Cómo se paga</h2><p>La web puede mostrar anuncios de Google AdSense. Cuando no los hay, los gastos '
+             f'los paga Cesio. La publicidad no cambia ningún dato. No hay cuentas ni registro: lo que eliges se guarda solo en tu navegador '
              f'(<a href="{B.BASE}privacidad/">privacidad</a>).</p>', date)
     doc_page(write, "contacto/", "Contacto · El Calendario Laboral",
              "Escribe a El Calendario Laboral para corregir una fecha o avisar de los festivos locales de tu municipio.",
@@ -590,7 +591,7 @@ def trust_pages(write, cities, loc):
              f'o de tu provincia, o acuerdo del pleno). Sin fuente oficial no podemos cambiar una fecha.</p>'
              f'<h2>Para el widget o los datos</h2><p>El <a href="{B.ASSETS}widget/">widget</a> y los archivos CSV e ICS se '
              f'pueden usar en tu web enlazando a esta página.</p>'
-             f'<h2>Quién responde</h2><p>El equipo de El Calendario Laboral, en Valencia (España). Respondemos por correo, '
+             f'<h2>Quién responde</h2><p>Cesio, en Valencia (España). Respondemos por correo, '
              f'normalmente en unos días; no hay formulario ni guardamos tus datos.</p>', date)
     doc_page(write, "aviso-legal/", "Aviso legal · El Calendario Laboral",
              "Aviso legal de elcalendariolaboral.es: titular, contacto, condiciones de uso y responsabilidad sobre los datos.",
@@ -604,7 +605,7 @@ def trust_pages(write, cities, loc):
              f'<h2>Propiedad intelectual</h2><p>Las fechas oficiales son información pública. El diseño, los textos y las '
              f'herramientas de esta web son de su titular; puedes enlazarlos y usar el widget, citando la fuente.</p>'
              f'<h2>Enlaces y publicidad</h2><p>La web enlaza a boletines oficiales y a otros sitios que no controlamos. '
-             f'Muestra anuncios de Google AdSense; los datos que usa Google se explican en la '
+             f'Puede mostrar anuncios de Google AdSense; los datos que usa Google se explican en la '
              f'<a href="{B.BASE}privacidad/">política de privacidad</a>.</p>'
              f'<h2>Ley aplicable</h2><p>Esta web se rige por la ley española, incluida la Ley 34/2002 de servicios de la '
              f'sociedad de la información.</p>', date)

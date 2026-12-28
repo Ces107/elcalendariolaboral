@@ -108,7 +108,7 @@ ES = {
     "title_privacy": "Privacidad · El Calendario Laboral",
     "desc_privacy": "Privacidad de El Calendario Laboral: no guardamos datos tuyos en servidores.",
     "privacy_p1": "No guardamos ningún dato tuyo en servidores. Tu comunidad, tus festivos locales y tus vacaciones se quedan en tu navegador o en tu móvil, y puedes borrarlos cuando quieras.",
-    "privacy_ads": "No hay cuentas, ni cookies propias, ni analítica. La web muestra anuncios de Google AdSense. Google puede usar cookies o identificadores para servir y medir anuncios. En la UE, el EEE y el Reino Unido, un aviso de consentimiento de Google te pregunta antes de mostrar anuncios personalizados.",
+    "privacy_ads": "No hay cuentas, ni cookies propias, ni analítica. La web puede mostrar anuncios de Google AdSense. Google puede usar cookies o identificadores para servir y medir anuncios. En la UE, el EEE y el Reino Unido, un aviso de consentimiento de Google te pregunta antes de mostrar anuncios personalizados.",
     "privacy_p3": "La tipografía se sirve desde esta misma web. «Añadir a Google Calendar» te lleva a Google, con su propia política de privacidad. El archivo .ics se crea en tu dispositivo.",
     "privacy_links": 'Cómo usa Google los datos: <a href="https://policies.google.com/technologies/partner-sites" rel="noopener">policies.google.com</a>. Tus preferencias de anuncios: <a href="https://adssettings.google.com" rel="noopener">adssettings.google.com</a>.',
     "og_l1": "Calendario laboral 2027", "og_home": "Festivos y puentes", "og_home_sub": "19 comunidades · BOE 13-10-2026",
@@ -514,7 +514,7 @@ PROMOS_ON = False
 ADS_PAGE = True  # set by head_html(): False on noindex, legal, tool and listing pages (no loader, no units)
 # Site owner and contact (sobre, contacto, aviso legal, privacidad, cookies). Semi-anonymous brand: no personal name, ID
 # number, address or photo; the place is "Valencia (España)" at most.
-OWNER = "El Calendario Laboral, proyecto independiente con sede en Valencia (España)"
+OWNER = "El Calendario Laboral, proyecto independiente de Cesio, con sede en Valencia (España)"
 EMAIL = "helping.info.agent@gmail.com"
 # Last substantive change of the page text (home, comunidades, ciudades, guides). Bump only with real content changes:
 # it is the visible "Actualizado", dateModified and the sitemap lastmod (never the build date).

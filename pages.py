@@ -618,7 +618,7 @@ def home_page():
                             f'<li>Si un municipio aún no ha publicado sus fechas, lo decimos y no adelantamos fechas de prensa.</li>'
                             f'<li>Los puentes, los días laborables y los planes de vacaciones se calculan con esas fechas: '
                             f'<a href="{B.BASE}puentes/">cómo se cuentan los puentes</a>.</li>'
-                            f'<li>Es un proyecto independiente con sede en Valencia, sin vínculo con ninguna administración. '
+                            f'<li>Es un proyecto independiente de Cesio, con sede en Valencia, sin vínculo con ninguna administración. '
                             f'<a href="{B.BASE}sobre/">Quién lo hace y cómo corregir un error</a>.</li></ul>')
     main = f'{hero}<div class="wrap body">{cal_sec}{B.ad("cal")}{reg_sec}{ana_sec}{hol_sec}{cmp_sec}{pts_sec}{notes}{how_sec}{faq_html(qas)}</div>{B.POP}'
     org = f"{B.SITE}{B.ASSETS}#org"

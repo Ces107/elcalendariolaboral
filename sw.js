@@ -1,6 +1,6 @@
 /* Calendario laboral 2027 - service worker (generado por build.py desde sw.src.js) */
 'use strict';
-var VERSION = 'cl27-v4-0e3356b582';
+var VERSION = 'cl27-v4-31425193c4';
 var SHELL = ["/app.css?v=01e42722c6", "/app.min.js?v=43f77d6afd", "/manifest.webmanifest", "/icons/icon-192.png", "/icons/icon-512.png"];
 var SCOPE = self.registration.scope;
 
