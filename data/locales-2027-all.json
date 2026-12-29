@@ -68682,11 +68682,15 @@
     {
      "date": "2027-05-15",
      "name": "San Isidro Labrador"
+    },
+    {
+     "date": "2027-10-04",
+     "name": null
     }
    ],
    "status": "boletin",
    "source": "bop-leon-144",
-   "note": "The bulletin lists only one local day. The bulletin gives 'primer lunes después del primer domingo de octubre' instead of a date; that day is left out. One day is set for the whole municipality ('Para todo el Municipio'); the other listed day is that of the main town. The bulletin also lists other localities of the municipality with their own days: Banecidas 2027-09-18; Castellanos 2027-08-16; Villacintor 2027-02-12; Villamizar 2027-06-29.",
+   "note": "4 October = 'primer lunes después del primer domingo de octubre', as printed for the main town. One day is set for the whole municipality ('Para todo el Municipio'); the other listed day is that of the main town. The bulletin also lists other localities of the municipality with their own days: Banecidas 2027-09-18; Castellanos 2027-08-16; Villacintor 2027-02-12; Villamizar 2027-06-29.",
    "localities": [
     {
      "name": "Banecidas",
@@ -69148,13 +69152,17 @@
    "region": "castilla-y-leon",
    "holidays": [
     {
+     "date": "2027-05-28",
+     "name": "Corpus"
+    },
+    {
      "date": "2027-12-09",
      "name": "La Inmaculada"
     }
    ],
    "status": "boletin",
    "source": "bop-leon-144",
-   "note": "The bulletin lists only one local day. The bulletin also lists other localities of the municipality with their own days: Bobia 2027-09-29; Camposalinas 2027-01-07; Canales-La Magdalena 2027-07-22; Carrizal de Luna 2027-12-13; Garaño 2027-01-28; Irián 2027-02-03; Lago de Omaña 2027-08-24; Quintanilla 2027-08-05; Santovenia San Marcos 2027-08-10; Villaceid 2027-09-16; Villayuste 2027-08-17.",
+   "note": "28 May is the day 'Para todo el Municipio', printed on the next page of the bulletin. The bulletin also lists other localities of the municipality with their own days: Bobia 2027-09-29; Camposalinas 2027-01-07; Canales-La Magdalena 2027-07-22; Carrizal de Luna 2027-12-13; Garaño 2027-01-28; Irián 2027-02-03; Lago de Omaña 2027-08-24; Quintanilla 2027-08-05; Santovenia San Marcos 2027-08-10; Villaceid 2027-09-16; Villayuste 2027-08-17.",
    "localities": [
     {
      "name": "Bobia",
@@ -69282,11 +69290,15 @@
     {
      "date": "2027-06-24",
      "name": "San Juan Bautista"
+    },
+    {
+     "date": "2027-12-07",
+     "name": "Santa Bárbara"
     }
    ],
    "status": "boletin",
    "source": "bop-leon-144",
-   "note": "The bulletin lists only one local day. The bulletin also lists other localities of the municipality with their own days: Librán 2027-07-26; Matarrosa del Sil 2027-05-10; Pardamaza 2027-08-17; Pradilla 2027-07-22; San Pedro Mallo 2027-06-30; Santa Leocadia del Sil 2027-09-15; Santa Marina del Sil 2027-07-19; Tombrio de Abajo 2027-08-09; Tombrio de Arriba 2027-07-26; Valdelaloba 2027-08-09; Villar de las Traviesas 2027-07-26, 2027-12-07.",
+   "note": "7 December is the day 'Para todo el municipio', printed after its localities. The bulletin also lists other localities of the municipality with their own days: Librán 2027-07-26; Matarrosa del Sil 2027-05-10; Pardamaza 2027-08-17; Pradilla 2027-07-22; San Pedro Mallo 2027-06-30; Santa Leocadia del Sil 2027-09-15; Santa Marina del Sil 2027-07-19; Tombrio de Abajo 2027-08-09; Tombrio de Arriba 2027-07-26; Valdelaloba 2027-08-09; Villar de las Traviesas 2027-07-26, 2027-12-07.",
    "localities": [
     {
      "name": "Librán",
